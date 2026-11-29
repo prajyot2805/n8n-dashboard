@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:31:55.697474Z",
+ "generated_at": "2026-11-29T02:48:14.268527Z",
  "ps5": {
   "now": [
    {
@@ -19,17 +19,32 @@
      "game": "GTA 6",
      "at": "2026-11-28T21:30:20.072000Z",
      "url": "https://youtube.com/shorts/MPNIexeIdw0",
-     "views": 0,
+     "views": 34,
      "score": 92,
      "duration": 12,
      "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
      "ig": false,
      "fb_url": ""
+    },
+    {
+     "id": "tip_T63_1_3571",
+     "title": "Does the Eagle 500kg Bomb Clear Bug Nests? Helldivers 2",
+     "game": "Helldivers 2",
+     "at": "2026-11-28T22:27:35.432000Z",
+     "url": "https://youtube.com/shorts/OT7MlXo1f_k",
+     "views": 269,
+     "score": "",
+     "duration": 24,
+     "from": "Reinforce Glitch Made Me Quit Early | Helldivers 2 PS5 4K",
+     "ig": true,
+     "fb_url": ""
     }
    ],
    "uploads": [],
-   "shorts_made": 0,
-   "clipped": []
+   "shorts_made": 1,
+   "clipped": [
+    "Reinforce Glitch Made Me Quit Early | Helldivers 2 PS5 4K"
+   ]
   },
   "up_next": [
    {
@@ -193,7 +208,7 @@
     "status": "clipped",
     "shorts_made": 4,
     "shorts_posted": "",
-    "views": 1
+    "views": 3
    },
    {
     "title": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
@@ -233,7 +248,7 @@
     "status": "not_needed",
     "shorts_made": "",
     "shorts_posted": "",
-    "views": 300
+    "views": 303
    },
    {
     "title": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
@@ -271,10 +286,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 66,
-   "shorts_views": 64311,
+   "shorts_posted": 67,
+   "shorts_views": 64750,
    "videos": 37,
-   "video_views": 1447
+   "video_views": 1457
   },
   "per_day": [
    {
@@ -331,24 +346,24 @@
    },
    {
     "day": "2026-11-29",
-    "posted": 1
+    "posted": 2
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 66,
-    "views": 64311,
+    "posted": 67,
+    "views": 64750,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 64,
+    "posted": 65,
     "waiting": 1,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 63,
-    "waiting": 1,
+    "waiting": 2,
     "failed": 2,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -360,7 +375,7 @@
     "game": "GTA 6",
     "at": "2026-11-22T04:00:27.347000Z",
     "url": "https://youtube.com/shorts/zTLAoLn6blo",
-    "views": 1468,
+    "views": 1470,
     "score": 74,
     "duration": 18,
     "from": "Chapter 1's Ending Hits Way Too Hard | GTA 6 PS5",
@@ -381,25 +396,12 @@
     "fb_url": "https://www.facebook.com/reel/1536990388259032"
    },
    {
-    "id": "x6tnvdd_BCg_03",
-    "title": "Let's take it outside tiny bro #barfight #GTA6",
-    "game": "GTA 6",
-    "at": "2026-11-22T00:30:21.701000Z",
-    "url": "https://youtube.com/shorts/Ea_2u5g1NQA",
-    "views": 1083,
-    "score": 74,
-    "duration": 30,
-    "from": "Lucia Steals the Show From Prison to the Bar | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1656276699612325"
-   },
-   {
     "id": "tip_T48_1_8cb0",
     "title": "GTA 6 Fishing: How to Catch a Stoplight Parrotfish",
     "game": "GTA 6",
     "at": "2026-11-25T13:07:45.225000Z",
     "url": "https://youtube.com/shorts/Z6EL8f1oW4w",
-    "views": 1044,
+    "views": 1062,
     "score": "",
     "duration": 26,
     "from": "Looting Bodies Is Weirdly Addictive | GTA 6 PS5",
@@ -407,12 +409,25 @@
     "fb_url": "https://www.facebook.com/reel/1684894716691965"
    },
    {
+    "id": "6o5GZ3asbBE_07",
+    "title": "Finding Andy using an aromatherapy Manifestick in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-11-28T07:30:21.266000Z",
+    "url": "https://youtube.com/shorts/ytX9zD08n-Q",
+    "views": 988,
+    "score": 93,
+    "duration": 35,
+    "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": ""
+   },
+   {
     "id": "tip_T46_1_6ee2",
     "title": "GTA 6: Lose the Cops by Climbing Over Obstacles",
     "game": "GTA 6",
     "at": "2026-11-27T06:22:49.109000Z",
     "url": "https://youtube.com/shorts/N60lR8pEwhg",
-    "views": 986,
+    "views": 988,
     "score": "",
     "duration": 21,
     "from": "Rooftop Parkour Is the Best Way to Lose Cops | GTA 6 PS5 4K",
@@ -623,11 +638,11 @@
   "JY5Gays_MfQ": 657,
   "Xl5h0OnkN74": 228,
   "2-wNg1d5mvU": 1142,
-  "JavkYpp_WSo": 221,
+  "JavkYpp_WSo": 287,
   "d2dqCcDgHDo": 1047,
   "CdoYaivQ-6g": 287,
   "TMISUcXKju0": 280,
-  "ZUnaB_uRHbw": 268,
+  "ZUnaB_uRHbw": 267,
   "7muW9nuzBqM": 323,
   "G-lFBOoijAE": 35,
   "zgX33pMgAF0": 600,
@@ -635,37 +650,38 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1681,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 23154,
+  "hFKKqp4URkA": 23172,
   "6yDBHnQN7Tw": 164,
   "Lo4ewxWzn18": 279,
-  "cOlK11j-8lc": 376,
+  "cOlK11j-8lc": 377,
   "MC4y5ZYRO3w": 1117,
   "BBrCI5sVRUY": 321,
   "zh9x3Jg0Uxs": 558,
-  "HDrn8iS6MyU": 232,
+  "HDrn8iS6MyU": 234,
   "OsI_r7G_WsI": 1192,
   "-UhIaH95dhs": 98,
   "Ea_2u5g1NQA": 1083,
   "08S4R_4k-s4": 96,
   "1AcbgLBQeCw": 1225,
-  "QfSO1UXKkwU": 471,
+  "QfSO1UXKkwU": 473,
   "qMA1R4vHCWs": 13,
-  "-irOEWAmzaA": 1330,
-  "zTLAoLn6blo": 1468,
+  "-irOEWAmzaA": 1334,
+  "zTLAoLn6blo": 1470,
   "25MVUMhaLEc": 1737,
   "i8kqIJiEwe4": 1523,
   "UYnx9kufBvE": 326,
-  "f-xZGpy8EkE": 538,
+  "f-xZGpy8EkE": 541,
   "z4xVd8EoXw8": 4,
   "7nSocWH7sz0": 41,
-  "F5NfeWwub0E": 10,
-  "KNAcM9F2tUI": 84,
-  "ytX9zD08n-Q": 977,
-  "MPNIexeIdw0": 0,
-  "Z6EL8f1oW4w": 1044,
-  "yofz293U4d4": 779,
-  "N60lR8pEwhg": 986,
-  "ydWLSGs5KcU": 47,
+  "F5NfeWwub0E": 11,
+  "KNAcM9F2tUI": 87,
+  "ytX9zD08n-Q": 988,
+  "MPNIexeIdw0": 34,
+  "Z6EL8f1oW4w": 1062,
+  "yofz293U4d4": 780,
+  "N60lR8pEwhg": 988,
+  "ydWLSGs5KcU": 50,
+  "OT7MlXo1f_k": 269,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -681,9 +697,9 @@
   "gTX0z2q4rXw": 8,
   "LB8-bROhsBA": 9,
   "0U7r2RVi1TI": 8,
-  "IVZI7UfJkH4": 918,
+  "IVZI7UfJkH4": 920,
   "Kpe0srbAOZc": 17,
-  "x6tnvdd_BCg": 31,
+  "x6tnvdd_BCg": 33,
   "AqVZGcqdjoI": 3,
   "-3izYF6h_z8": 18,
   "D9IwOx0XqNM": 4,
@@ -692,16 +708,16 @@
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 2,
   "TBCnWiMPW8w": 2,
-  "lJFbQ-MwiN0": 1,
+  "lJFbQ-MwiN0": 2,
   "2nHYkY6wCog": 0,
   "k8wR7j19Zoo": 1,
   "Q24sdQY1_Tk": 0,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 300,
+  "rkWNpsjlNNw": 303,
   "boGdpefjrVE": 7,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 1,
-  "cQrHJVNURAs": 1,
+  "cQrHJVNURAs": 3,
   "3OAzMSdZzg8": 2
  }
 }
