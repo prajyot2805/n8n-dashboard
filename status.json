@@ -1,7 +1,11 @@
 {
- "generated_at": "2026-11-30T01:47:24.500693Z",
+ "generated_at": "2026-11-30T11:02:06.494591Z",
  "ps5": {
   "now": [
+   {
+    "kind": "you",
+    "text": "Title check waiting for you: “Warning: Eagle Strike Mid-Mission, Helldivers 2” (posts Mon 20:00)"
+   },
    {
     "kind": "you",
     "text": "Issue: Sheets read quota hit repeatedly (needs claude)"
@@ -19,9 +23,22 @@
      "game": "GTA 6",
      "at": "2026-11-29T21:30:21.197000Z",
      "url": "https://youtube.com/shorts/6Q4v1WNrlFA",
-     "views": 47,
+     "views": 104,
      "score": 81,
      "duration": 12,
+     "from": "Rooftop Parkour Is the Best Way to Lose Cops | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": ""
+    },
+    {
+     "id": "2nHYkY6wCog_06",
+     "title": "Getting evasive answers about the missing statue in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-11-30T07:30:20.799000Z",
+     "url": "https://youtube.com/shorts/hFHgg8WgA78",
+     "views": 57,
+     "score": 74,
+     "duration": 30,
      "from": "Rooftop Parkour Is the Best Way to Lose Cops | GTA 6 PS5 4K",
      "ig": true,
      "fb_url": ""
@@ -33,10 +50,26 @@
   },
   "up_next": [
    {
+    "id": "NxiTPVTcvY0_02",
+    "title": "Warning: Eagle Strike Mid-Mission, Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-11-30T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 48,
+    "duration": 21,
+    "from": "The Game Keeps Throwing Me Out, WHY | Helldivers 2 PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": false,
+    "note": "",
+    "title_state": "check_sent"
+   },
+   {
     "id": "ePh0EqtZRf4_05",
     "title": "Police ordering a stop as the chase escalates in GTA 6",
     "game": "GTA 6",
-    "at": "2026-11-30T07:30:00Z",
+    "at": "2026-11-30T21:30:00Z",
     "url": "",
     "views": null,
     "score": 91,
@@ -49,26 +82,10 @@
     "title_state": "claude"
    },
    {
-    "id": "y0DrBXmTtlg_03",
-    "title": "Helldivers 2: Orbital strikes called, then reversed",
-    "game": "Helldivers 2",
-    "at": "2026-11-30T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 70,
-    "duration": 15,
-    "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
     "id": "3OAzMSdZzg8_08",
     "title": "Scanning for points of interest near cops in GTA 6",
     "game": "GTA 6",
-    "at": "2026-11-30T21:30:00Z",
+    "at": "2026-12-01T07:30:00Z",
     "url": "",
     "views": null,
     "score": 91,
@@ -81,10 +98,26 @@
     "title_state": "claude"
    },
    {
+    "id": "y0DrBXmTtlg_03",
+    "title": "Helldivers 2: Orbital strikes called, then reversed",
+    "game": "Helldivers 2",
+    "at": "2026-12-01T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 70,
+    "duration": 15,
+    "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
     "id": "6o5GZ3asbBE_04",
     "title": "Police dispatch hunting a stolen hypercar in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-01T07:30:00Z",
+    "at": "2026-12-01T21:30:00Z",
     "url": "",
     "views": null,
     "score": 90,
@@ -97,26 +130,10 @@
     "title_state": "claude"
    },
    {
-    "id": "XR8hMT8dmuQ_03",
-    "title": "Helldivers 2: if bugs charge in a line, burn them",
-    "game": "Helldivers 2",
-    "at": "2026-12-01T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 64,
-    "duration": 27,
-    "from": "Fire Is the Best Weapon Against Bugs | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
     "id": "ePh0EqtZRf4_04",
     "title": "Running the highway to shake police air support in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-01T21:30:00Z",
+    "at": "2026-12-02T07:30:00Z",
     "url": "",
     "views": null,
     "score": 89,
@@ -129,31 +146,15 @@
     "title_state": "claude"
    },
    {
-    "id": "TBCnWiMPW8w_05",
-    "title": "GTA 6: If you're pinned, clear patrols from the roof",
-    "game": "GTA 6",
-    "at": "2026-12-02T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 88,
-    "duration": 16,
-    "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "y0DrBXmTtlg_04",
-    "title": "Helldivers 2: Can a grenade stop a Heavy up close?",
+    "id": "XR8hMT8dmuQ_03",
+    "title": "Helldivers 2: if bugs charge in a line, burn them",
     "game": "Helldivers 2",
     "at": "2026-12-02T14:30:00Z",
     "url": "",
     "views": null,
-    "score": 62,
-    "duration": 22,
-    "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
+    "score": 64,
+    "duration": 27,
+    "from": "Fire Is the Best Weapon Against Bugs | Helldivers 2 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -162,16 +163,16 @@
    }
   ],
   "test": {
-   "S": 4,
+   "S": 5,
    "G": 4
   },
   "queue": {
-   "total": 120,
+   "total": 119,
    "by_game": {
-    "GTA 6": 90,
+    "GTA 6": 89,
     "Helldivers 2": 30
    },
-   "days_left": 40.0,
+   "days_left": 39.7,
    "per_day": 3
   },
   "videos": [
@@ -233,7 +234,7 @@
     "status": "not_needed",
     "shorts_made": "",
     "shorts_posted": "",
-    "views": 310
+    "views": 311
    },
    {
     "title": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
@@ -271,10 +272,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 70,
-   "shorts_views": 67166,
+   "shorts_posted": 71,
+   "shorts_views": 67609,
    "videos": 37,
-   "video_views": 1545
+   "video_views": 1549
   },
   "per_day": [
    {
@@ -331,17 +332,17 @@
    },
    {
     "day": "2026-11-30",
-    "posted": 1
+    "posted": 2
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 70,
-    "views": 67166,
+    "posted": 71,
+    "views": 67609,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 69,
+    "posted": 70,
     "waiting": 0,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
@@ -349,11 +350,24 @@
    "facebook": {
     "posted": 63,
     "waiting": 1,
-    "failed": 6,
+    "failed": 7,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
   },
   "top_week": [
+   {
+    "id": "tip_T63_1_3571",
+    "title": "Does the Eagle 500kg Bomb Clear Bug Nests? Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-11-28T22:27:35.432000Z",
+    "url": "https://youtube.com/shorts/OT7MlXo1f_k",
+    "views": 1284,
+    "score": "",
+    "duration": 24,
+    "from": "Reinforce Glitch Made Me Quit Early | Helldivers 2 PS5 4K",
+    "ig": true,
+    "fb_url": ""
+   },
    {
     "id": "x6tnvdd_BCg_05",
     "title": "GTA 6: Who gets thrown out of the bar first?",
@@ -368,25 +382,12 @@
     "fb_url": "https://www.facebook.com/reel/1536990388259032"
    },
    {
-    "id": "tip_T63_1_3571",
-    "title": "Does the Eagle 500kg Bomb Clear Bug Nests? Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-11-28T22:27:35.432000Z",
-    "url": "https://youtube.com/shorts/OT7MlXo1f_k",
-    "views": 1201,
-    "score": "",
-    "duration": 24,
-    "from": "Reinforce Glitch Made Me Quit Early | Helldivers 2 PS5 4K",
-    "ig": true,
-    "fb_url": ""
-   },
-   {
     "id": "tip_T48_1_8cb0",
     "title": "GTA 6 Fishing: How to Catch a Stoplight Parrotfish",
     "game": "GTA 6",
     "at": "2026-11-25T13:07:45.225000Z",
     "url": "https://youtube.com/shorts/Z6EL8f1oW4w",
-    "views": 1100,
+    "views": 1118,
     "score": "",
     "duration": 26,
     "from": "Looting Bodies Is Weirdly Addictive | GTA 6 PS5",
@@ -399,7 +400,7 @@
     "game": "GTA 6",
     "at": "2026-11-28T07:30:21.266000Z",
     "url": "https://youtube.com/shorts/ytX9zD08n-Q",
-    "views": 1017,
+    "views": 1030,
     "score": 93,
     "duration": 35,
     "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
@@ -444,12 +445,12 @@
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1297,
   "lfx64AWbC9s": 429,
-  "8I9h6Bq48vY": 692,
+  "8I9h6Bq48vY": 693,
   "VNBRgawVmE8": 988,
   "JY5Gays_MfQ": 661,
   "Xl5h0OnkN74": 228,
   "2-wNg1d5mvU": 1142,
-  "JavkYpp_WSo": 404,
+  "JavkYpp_WSo": 440,
   "MfSj3tgaFpU": 0,
   "d2dqCcDgHDo": 1047,
   "CdoYaivQ-6g": 287,
@@ -462,40 +463,41 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1682,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 23868,
+  "hFKKqp4URkA": 24017,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 285,
   "cOlK11j-8lc": 378,
   "MC4y5ZYRO3w": 1117,
   "BBrCI5sVRUY": 329,
-  "zh9x3Jg0Uxs": 558,
+  "zh9x3Jg0Uxs": 560,
   "HDrn8iS6MyU": 234,
   "OsI_r7G_WsI": 1194,
   "-UhIaH95dhs": 98,
-  "Ea_2u5g1NQA": 1084,
+  "Ea_2u5g1NQA": 1085,
   "08S4R_4k-s4": 96,
   "1AcbgLBQeCw": 1226,
-  "QfSO1UXKkwU": 476,
+  "QfSO1UXKkwU": 477,
   "qMA1R4vHCWs": 13,
-  "-irOEWAmzaA": 1339,
+  "-irOEWAmzaA": 1340,
   "zTLAoLn6blo": 1472,
   "25MVUMhaLEc": 1743,
   "i8kqIJiEwe4": 1525,
-  "UYnx9kufBvE": 327,
-  "f-xZGpy8EkE": 555,
-  "6Q4v1WNrlFA": 47,
+  "UYnx9kufBvE": 335,
+  "f-xZGpy8EkE": 558,
+  "6Q4v1WNrlFA": 104,
+  "hFHgg8WgA78": 57,
   "z4xVd8EoXw8": 4,
-  "wJIiPD2TsEw": 458,
+  "wJIiPD2TsEw": 460,
   "7nSocWH7sz0": 43,
   "F5NfeWwub0E": 11,
-  "KNAcM9F2tUI": 94,
-  "ytX9zD08n-Q": 1017,
-  "MPNIexeIdw0": 45,
-  "Z6EL8f1oW4w": 1100,
-  "yofz293U4d4": 783,
+  "KNAcM9F2tUI": 97,
+  "ytX9zD08n-Q": 1030,
+  "MPNIexeIdw0": 49,
+  "Z6EL8f1oW4w": 1118,
+  "yofz293U4d4": 787,
   "N60lR8pEwhg": 1001,
   "ydWLSGs5KcU": 52,
-  "OT7MlXo1f_k": 1201,
+  "OT7MlXo1f_k": 1284,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -508,17 +510,17 @@
   "XR8hMT8dmuQ": 5,
   "iQcVhO4fyH0": 6,
   "NxiTPVTcvY0": 5,
-  "gTX0z2q4rXw": 8,
+  "gTX0z2q4rXw": 9,
   "LB8-bROhsBA": 9,
   "0U7r2RVi1TI": 8,
   "IVZI7UfJkH4": 983,
   "Kpe0srbAOZc": 17,
   "x6tnvdd_BCg": 44,
-  "AqVZGcqdjoI": 3,
+  "AqVZGcqdjoI": 4,
   "-3izYF6h_z8": 18,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 31,
+  "p-VmW5hTenM": 32,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 2,
   "TBCnWiMPW8w": 2,
@@ -527,7 +529,7 @@
   "k8wR7j19Zoo": 2,
   "Q24sdQY1_Tk": 0,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 310,
+  "rkWNpsjlNNw": 311,
   "boGdpefjrVE": 7,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 3,
