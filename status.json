@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-11-29T19:30:51.037279Z",
+ "generated_at": "2026-11-30T01:47:24.500693Z",
  "ps5": {
   "now": [
-   {
-    "kind": "you",
-    "text": "Title check waiting for you: “Running into oncoming traffic and getting hit in GTA 6” (posts Mon 03:00)"
-   },
    {
     "kind": "you",
     "text": "Issue: Sheets read quota hit repeatedly (needs claude)"
@@ -16,28 +12,26 @@
    }
   ],
   "today": {
-   "posted": [],
+   "posted": [
+    {
+     "id": "2nHYkY6wCog_05",
+     "title": "Running into oncoming traffic and getting hit in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-11-29T21:30:21.197000Z",
+     "url": "https://youtube.com/shorts/6Q4v1WNrlFA",
+     "views": 47,
+     "score": 81,
+     "duration": 12,
+     "from": "Rooftop Parkour Is the Best Way to Lose Cops | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": ""
+    }
+   ],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "2nHYkY6wCog_05",
-    "title": "Running into oncoming traffic and getting hit in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-11-29T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 81,
-    "duration": 12,
-    "from": "Rooftop Parkour Is the Best Way to Lose Cops | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
    {
     "id": "ePh0EqtZRf4_05",
     "title": "Police ordering a stop as the chase escalates in GTA 6",
@@ -169,15 +163,15 @@
   ],
   "test": {
    "S": 4,
-   "G": 3
+   "G": 4
   },
   "queue": {
-   "total": 121,
+   "total": 120,
    "by_game": {
-    "GTA 6": 91,
+    "GTA 6": 90,
     "Helldivers 2": 30
    },
-   "days_left": 40.3,
+   "days_left": 40.0,
    "per_day": 3
   },
   "videos": [
@@ -209,7 +203,7 @@
     "status": "clipped",
     "shorts_made": 6,
     "shorts_posted": 1,
-    "views": 2
+    "views": 3
    },
    {
     "title": "Stealing a Police Car Is Almost Impossible | GTA 6 PS5 4K",
@@ -239,7 +233,7 @@
     "status": "not_needed",
     "shorts_made": "",
     "shorts_posted": "",
-    "views": 308
+    "views": 310
    },
    {
     "title": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
@@ -277,10 +271,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 69,
-   "shorts_views": 66865,
+   "shorts_posted": 70,
+   "shorts_views": 67166,
    "videos": 37,
-   "video_views": 1524
+   "video_views": 1545
   },
   "per_day": [
    {
@@ -337,17 +331,17 @@
    },
    {
     "day": "2026-11-30",
-    "posted": 0
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 69,
-    "views": 66865,
+    "posted": 70,
+    "views": 67166,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 68,
+    "posted": 69,
     "waiting": 0,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
@@ -355,7 +349,7 @@
    "facebook": {
     "posted": 63,
     "waiting": 1,
-    "failed": 5,
+    "failed": 6,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
   },
@@ -374,25 +368,12 @@
     "fb_url": "https://www.facebook.com/reel/1536990388259032"
    },
    {
-    "id": "tip_T48_1_8cb0",
-    "title": "GTA 6 Fishing: How to Catch a Stoplight Parrotfish",
-    "game": "GTA 6",
-    "at": "2026-11-25T13:07:45.225000Z",
-    "url": "https://youtube.com/shorts/Z6EL8f1oW4w",
-    "views": 1086,
-    "score": "",
-    "duration": 26,
-    "from": "Looting Bodies Is Weirdly Addictive | GTA 6 PS5",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1684894716691965"
-   },
-   {
     "id": "tip_T63_1_3571",
     "title": "Does the Eagle 500kg Bomb Clear Bug Nests? Helldivers 2",
     "game": "Helldivers 2",
     "at": "2026-11-28T22:27:35.432000Z",
     "url": "https://youtube.com/shorts/OT7MlXo1f_k",
-    "views": 1071,
+    "views": 1201,
     "score": "",
     "duration": 24,
     "from": "Reinforce Glitch Made Me Quit Early | Helldivers 2 PS5 4K",
@@ -400,12 +381,25 @@
     "fb_url": ""
    },
    {
+    "id": "tip_T48_1_8cb0",
+    "title": "GTA 6 Fishing: How to Catch a Stoplight Parrotfish",
+    "game": "GTA 6",
+    "at": "2026-11-25T13:07:45.225000Z",
+    "url": "https://youtube.com/shorts/Z6EL8f1oW4w",
+    "views": 1100,
+    "score": "",
+    "duration": 26,
+    "from": "Looting Bodies Is Weirdly Addictive | GTA 6 PS5",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1684894716691965"
+   },
+   {
     "id": "6o5GZ3asbBE_07",
     "title": "Finding Andy using an aromatherapy Manifestick in GTA 6",
     "game": "GTA 6",
     "at": "2026-11-28T07:30:21.266000Z",
     "url": "https://youtube.com/shorts/ytX9zD08n-Q",
-    "views": 1008,
+    "views": 1017,
     "score": 93,
     "duration": 35,
     "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
@@ -418,7 +412,7 @@
     "game": "GTA 6",
     "at": "2026-11-27T06:22:49.109000Z",
     "url": "https://youtube.com/shorts/N60lR8pEwhg",
-    "views": 999,
+    "views": 1001,
     "score": "",
     "duration": 21,
     "from": "Rooftop Parkour Is the Best Way to Lose Cops | GTA 6 PS5 4K",
@@ -429,181 +423,7 @@
   "ok": true
  },
  "sl": {
-  "ok": true,
-  "now": [
-   {
-    "kind": "you",
-    "text": "Reel #10 is due Thu 26 Nov, 18:00: turn on the laptop (SL → Turn ON)"
-   }
-  ],
-  "today": [],
-  "up_next": [
-   {
-    "at": "2026-11-30T04:30:00Z",
-    "title": "THE WEAKEST HUNTER · Part 7/8: The Soul That Resisted",
-    "state": "planned"
-   },
-   {
-    "at": "2026-12-01T12:30:00Z",
-    "title": "THE WEAKEST HUNTER · Part 8/8: Toward Sovereign",
-    "state": "planned"
-   },
-   {
-    "at": "2026-12-02T04:30:00Z",
-    "title": "HUNTER'S MANUAL · Part 1/8: One Thumb Each",
-    "state": "planned"
-   },
-   {
-    "at": "2026-12-03T12:30:00Z",
-    "title": "HUNTER'S MANUAL · Part 2/8: Unlock the Dead",
-    "state": "planned"
-   },
-   {
-    "at": "2026-12-04T04:30:00Z",
-    "title": "HUNTER'S MANUAL · Part 3/8: Raising a Boss",
-    "state": "planned"
-   }
-  ],
-  "budget": {
-   "used": 8,
-   "limit": 20,
-   "from": "2026-11-14",
-   "to": "2026-12-13"
-  },
-  "reels": [
-   {
-    "id": "r09",
-    "title": "THE WEAKEST HUNTER · Part 5/8: The Dead Rise (story-first, live mass-rise cold open, army counter 3/5/8)",
-    "at": "2026-11-24T12:30:00Z",
-    "status": "posted",
-    "url": "https://www.instagram.com/reel/DgH9nuGDBt3/",
-    "views": 114.0,
-    "reach": 104.0,
-    "likes": 3.0,
-    "comments": 1.0,
-    "shares": 0.0,
-    "skip_rate": 58.7,
-    "avg_watch": 5.787,
-    "score": 48.1
-   },
-   {
-    "id": "r08",
-    "title": "THE WEAKEST HUNTER · Part 4/8: Six Kills (story-first, live kill-counter cold open)",
-    "at": "2026-11-23T04:30:00Z",
-    "status": "posted",
-    "url": "https://www.instagram.com/reel/DgEhrzlFexQ/",
-    "views": 172.0,
-    "reach": 148.0,
-    "likes": 5.0,
-    "comments": 1.0,
-    "shares": 0.0,
-    "skip_rate": 49.7,
-    "avg_watch": 11.339,
-    "score": 60.8
-   },
-   {
-    "id": "r07",
-    "title": "THE WEAKEST HUNTER · Part 3/8: Left for Dead (story-first, live-action low-HP cold open)",
-    "at": "2026-11-20T04:30:00Z",
-    "status": "posted",
-    "url": "https://www.instagram.com/reel/Df8zS8TD1RF/",
-    "views": 132.0,
-    "reach": 112.0,
-    "likes": 3.0,
-    "comments": 1.0,
-    "shares": 0.0,
-    "skip_rate": 50.4,
-    "avg_watch": 5.759,
-    "score": 44.6
-   },
-   {
-    "id": "r06",
-    "title": "THE WEAKEST HUNTER · Part 2/8: Rank Is Destiny (story-first, live-action cold open)",
-    "at": "2026-11-19T12:30:00Z",
-    "status": "posted",
-    "url": "https://www.instagram.com/reel/Df7Fh9XEiVE/",
-    "views": 172.0,
-    "reach": 137.0,
-    "likes": 5.0,
-    "comments": 2.0,
-    "shares": 0.0,
-    "skip_rate": 48.6,
-    "avg_watch": 7.676,
-    "score": 65.7
-   },
-   {
-    "id": "r05",
-    "title": "THE WEAKEST HUNTER · Part 1/8: The Gates Opened (story-first, illustrated)",
-    "at": "2026-11-18T04:30:00Z",
-    "status": "posted",
-    "url": "https://www.instagram.com/reel/Df3ptbLAkuV/",
-    "views": 330.0,
-    "reach": 250.0,
-    "likes": 4.0,
-    "comments": 1.0,
-    "shares": 1.0,
-    "skip_rate": 69.0,
-    "avg_watch": 7.081,
-    "score": 36.0
-   },
-   {
-    "id": "r03",
-    "title": "Ladder: Lv 10 / 20 / 30 bosses, one attack each, then the Lv 34 return and raise",
-    "at": "2026-11-17T12:30:00Z",
-    "status": "posted",
-    "url": "https://www.instagram.com/reel/Df1767qjtpl/",
-    "views": 146.0,
-    "reach": 135.0,
-    "likes": 2.0,
-    "comments": 1.0,
-    "shares": 0.0,
-    "skip_rate": 52.2,
-    "avg_watch": 4.997,
-    "score": 29.6
-   },
-   {
-    "id": "r02",
-    "title": "Problem → idea → solution → gameplay: one tap, no install (v2 launch)",
-    "at": "2026-11-16T04:30:00Z",
-    "status": "posted",
-    "url": "https://www.instagram.com/reel/DfygIIYDtCD/",
-    "views": 135.0,
-    "reach": 115.0,
-    "likes": 4.0,
-    "comments": 1.0,
-    "shares": 0.0,
-    "skip_rate": 64.2,
-    "avg_watch": 4.271,
-    "score": 52.2
-   },
-   {
-    "id": "r01",
-    "title": "Rise close-up",
-    "at": "2026-11-15T14:00:00Z",
-    "status": "posted",
-    "url": "https://www.instagram.com/reel/Dfw87JDEZXG/",
-    "views": 160.0,
-    "reach": 138.0,
-    "likes": 6.0,
-    "comments": 1.0,
-    "shares": 0.0,
-    "skip_rate": 56.8,
-    "avg_watch": 4.914,
-    "score": 58.0
-   }
-  ],
-  "totals": {
-   "posted": 8,
-   "views": 1361.0,
-   "reach": 1139.0,
-   "likes": 32.0
-  },
-  "episodes_left": 10,
-  "lessons": [
-   "Reach: r05 (Part 1) 250, r06 137, r07 112, r08 148, r09 104. Later parts reach mostly new viewers; say who he is in one short line early.",
-   "Hour: 10:00 scored 36.0-60.8 (r02, r05, r07, r08: 4 reels), 18:00 scored 29.6-65.7 (r03, r06, r09: 3 reels). Averages are close; no clear winner yet.",
-   "Maker story: the user's own non-campaign reels hold 10.0 s and 10.5 s; a first-person maker beat may fit a later single reel, not this series."
-  ]
+  "ok": false
  },
  "views": {
   "VZkMukyJZh4": 1436,
@@ -626,10 +446,10 @@
   "lfx64AWbC9s": 429,
   "8I9h6Bq48vY": 692,
   "VNBRgawVmE8": 988,
-  "JY5Gays_MfQ": 659,
+  "JY5Gays_MfQ": 661,
   "Xl5h0OnkN74": 228,
   "2-wNg1d5mvU": 1142,
-  "JavkYpp_WSo": 378,
+  "JavkYpp_WSo": 404,
   "MfSj3tgaFpU": 0,
   "d2dqCcDgHDo": 1047,
   "CdoYaivQ-6g": 287,
@@ -642,12 +462,12 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1682,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 23815,
+  "hFKKqp4URkA": 23868,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 285,
   "cOlK11j-8lc": 378,
   "MC4y5ZYRO3w": 1117,
-  "BBrCI5sVRUY": 328,
+  "BBrCI5sVRUY": 329,
   "zh9x3Jg0Uxs": 558,
   "HDrn8iS6MyU": 234,
   "OsI_r7G_WsI": 1194,
@@ -655,26 +475,27 @@
   "Ea_2u5g1NQA": 1084,
   "08S4R_4k-s4": 96,
   "1AcbgLBQeCw": 1226,
-  "QfSO1UXKkwU": 475,
+  "QfSO1UXKkwU": 476,
   "qMA1R4vHCWs": 13,
-  "-irOEWAmzaA": 1338,
-  "zTLAoLn6blo": 1471,
-  "25MVUMhaLEc": 1741,
+  "-irOEWAmzaA": 1339,
+  "zTLAoLn6blo": 1472,
+  "25MVUMhaLEc": 1743,
   "i8kqIJiEwe4": 1525,
   "UYnx9kufBvE": 327,
-  "f-xZGpy8EkE": 551,
+  "f-xZGpy8EkE": 555,
+  "6Q4v1WNrlFA": 47,
   "z4xVd8EoXw8": 4,
-  "wJIiPD2TsEw": 454,
+  "wJIiPD2TsEw": 458,
   "7nSocWH7sz0": 43,
   "F5NfeWwub0E": 11,
-  "KNAcM9F2tUI": 93,
-  "ytX9zD08n-Q": 1008,
-  "MPNIexeIdw0": 42,
-  "Z6EL8f1oW4w": 1086,
+  "KNAcM9F2tUI": 94,
+  "ytX9zD08n-Q": 1017,
+  "MPNIexeIdw0": 45,
+  "Z6EL8f1oW4w": 1100,
   "yofz293U4d4": 783,
-  "N60lR8pEwhg": 999,
+  "N60lR8pEwhg": 1001,
   "ydWLSGs5KcU": 52,
-  "OT7MlXo1f_k": 1071,
+  "OT7MlXo1f_k": 1201,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -690,14 +511,14 @@
   "gTX0z2q4rXw": 8,
   "LB8-bROhsBA": 9,
   "0U7r2RVi1TI": 8,
-  "IVZI7UfJkH4": 969,
+  "IVZI7UfJkH4": 983,
   "Kpe0srbAOZc": 17,
-  "x6tnvdd_BCg": 41,
+  "x6tnvdd_BCg": 44,
   "AqVZGcqdjoI": 3,
   "-3izYF6h_z8": 18,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 30,
+  "p-VmW5hTenM": 31,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 2,
   "TBCnWiMPW8w": 2,
@@ -706,10 +527,10 @@
   "k8wR7j19Zoo": 2,
   "Q24sdQY1_Tk": 0,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 308,
+  "rkWNpsjlNNw": 310,
   "boGdpefjrVE": 7,
   "QG0axa1AAx8": 2,
-  "ePh0EqtZRf4": 2,
+  "ePh0EqtZRf4": 3,
   "cQrHJVNURAs": 3,
   "3OAzMSdZzg8": 2
  }
