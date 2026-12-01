@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-11-30T11:02:06.494591Z",
+ "generated_at": "2026-12-01T00:14:11.813597Z",
  "ps5": {
   "now": [
-   {
-    "kind": "you",
-    "text": "Title check waiting for you: “Warning: Eagle Strike Mid-Mission, Helldivers 2” (posts Mon 20:00)"
-   },
    {
     "kind": "you",
     "text": "Issue: Sheets read quota hit repeatedly (needs claude)"
@@ -18,27 +14,14 @@
   "today": {
    "posted": [
     {
-     "id": "2nHYkY6wCog_05",
-     "title": "Running into oncoming traffic and getting hit in GTA 6",
+     "id": "2nHYkY6wCog_04",
+     "title": "Escaping police across rooftops and fences in GTA 6",
      "game": "GTA 6",
-     "at": "2026-11-29T21:30:21.197000Z",
-     "url": "https://youtube.com/shorts/6Q4v1WNrlFA",
-     "views": 104,
-     "score": 81,
-     "duration": 12,
-     "from": "Rooftop Parkour Is the Best Way to Lose Cops | GTA 6 PS5 4K",
-     "ig": true,
-     "fb_url": ""
-    },
-    {
-     "id": "2nHYkY6wCog_06",
-     "title": "Getting evasive answers about the missing statue in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-11-30T07:30:20.799000Z",
-     "url": "https://youtube.com/shorts/hFHgg8WgA78",
-     "views": 57,
-     "score": 74,
-     "duration": 30,
+     "at": "2026-11-30T21:30:22.010000Z",
+     "url": "https://youtube.com/shorts/Imw0ApNXlCY",
+     "views": 9,
+     "score": 70,
+     "duration": 35,
      "from": "Rooftop Parkour Is the Best Way to Lose Cops | GTA 6 PS5 4K",
      "ig": true,
      "fb_url": ""
@@ -50,47 +33,15 @@
   },
   "up_next": [
    {
-    "id": "NxiTPVTcvY0_02",
-    "title": "Warning: Eagle Strike Mid-Mission, Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-11-30T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 48,
-    "duration": 21,
-    "from": "The Game Keeps Throwing Me Out, WHY | Helldivers 2 PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
-   {
     "id": "ePh0EqtZRf4_05",
     "title": "Police ordering a stop as the chase escalates in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-11-30T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 91,
-    "duration": 24,
-    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "3OAzMSdZzg8_08",
-    "title": "Scanning for points of interest near cops in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-01T07:30:00Z",
     "url": "",
     "views": null,
     "score": 91,
-    "duration": 33,
-    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+    "duration": 24,
+    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -114,15 +65,15 @@
     "title_state": "claude"
    },
    {
-    "id": "6o5GZ3asbBE_04",
-    "title": "Police dispatch hunting a stolen hypercar in GTA 6",
+    "id": "3OAzMSdZzg8_08",
+    "title": "Scanning for points of interest near cops in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-01T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 90,
-    "duration": 16,
-    "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
+    "score": 91,
+    "duration": 33,
+    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -130,15 +81,15 @@
     "title_state": "claude"
    },
    {
-    "id": "ePh0EqtZRf4_04",
-    "title": "Running the highway to shake police air support in GTA 6",
+    "id": "6o5GZ3asbBE_04",
+    "title": "Police dispatch hunting a stolen hypercar in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-02T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 89,
-    "duration": 31,
-    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
+    "score": 90,
+    "duration": 16,
+    "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -160,19 +111,67 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "ePh0EqtZRf4_04",
+    "title": "Running the highway to shake police air support in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-02T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 89,
+    "duration": 31,
+    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "TBCnWiMPW8w_05",
+    "title": "GTA 6: If you're pinned, clear patrols from the roof",
+    "game": "GTA 6",
+    "at": "2026-12-03T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 88,
+    "duration": 16,
+    "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "y0DrBXmTtlg_04",
+    "title": "Helldivers 2: Can a grenade stop a Heavy up close?",
+    "game": "Helldivers 2",
+    "at": "2026-12-03T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 62,
+    "duration": 22,
+    "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
    "S": 5,
-   "G": 4
+   "G": 5
   },
   "queue": {
-   "total": 119,
+   "total": 117,
    "by_game": {
-    "GTA 6": 89,
-    "Helldivers 2": 30
+    "GTA 6": 88,
+    "Helldivers 2": 29
    },
-   "days_left": 39.7,
+   "days_left": 39.0,
    "per_day": 3
   },
   "videos": [
@@ -234,7 +233,7 @@
     "status": "not_needed",
     "shorts_made": "",
     "shorts_posted": "",
-    "views": 311
+    "views": 312
    },
    {
     "title": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
@@ -272,16 +271,12 @@
    }
   ],
   "totals": {
-   "shorts_posted": 71,
-   "shorts_views": 67609,
+   "shorts_posted": 73,
+   "shorts_views": 68947,
    "videos": 37,
-   "video_views": 1549
+   "video_views": 1550
   },
   "per_day": [
-   {
-    "day": "2026-11-17",
-    "posted": 3
-   },
    {
     "day": "2026-11-18",
     "posted": 4
@@ -332,25 +327,29 @@
    },
    {
     "day": "2026-11-30",
-    "posted": 2
+    "posted": 3
+   },
+   {
+    "day": "2026-12-01",
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 71,
-    "views": 67609,
+    "posted": 73,
+    "views": 68947,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 70,
+    "posted": 72,
     "waiting": 0,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 63,
-    "waiting": 1,
-    "failed": 7,
+    "waiting": 2,
+    "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
   },
@@ -361,7 +360,7 @@
     "game": "Helldivers 2",
     "at": "2026-11-28T22:27:35.432000Z",
     "url": "https://youtube.com/shorts/OT7MlXo1f_k",
-    "views": 1284,
+    "views": 1320,
     "score": "",
     "duration": 24,
     "from": "Reinforce Glitch Made Me Quit Early | Helldivers 2 PS5 4K",
@@ -387,7 +386,7 @@
     "game": "GTA 6",
     "at": "2026-11-25T13:07:45.225000Z",
     "url": "https://youtube.com/shorts/Z6EL8f1oW4w",
-    "views": 1118,
+    "views": 1158,
     "score": "",
     "duration": 26,
     "from": "Looting Bodies Is Weirdly Addictive | GTA 6 PS5",
@@ -400,7 +399,7 @@
     "game": "GTA 6",
     "at": "2026-11-28T07:30:21.266000Z",
     "url": "https://youtube.com/shorts/ytX9zD08n-Q",
-    "views": 1030,
+    "views": 1042,
     "score": 93,
     "duration": 35,
     "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
@@ -413,7 +412,7 @@
     "game": "GTA 6",
     "at": "2026-11-27T06:22:49.109000Z",
     "url": "https://youtube.com/shorts/N60lR8pEwhg",
-    "views": 1001,
+    "views": 1007,
     "score": "",
     "duration": 21,
     "from": "Rooftop Parkour Is the Best Way to Lose Cops | GTA 6 PS5 4K",
@@ -450,8 +449,9 @@
   "JY5Gays_MfQ": 661,
   "Xl5h0OnkN74": 228,
   "2-wNg1d5mvU": 1142,
-  "JavkYpp_WSo": 440,
+  "JavkYpp_WSo": 475,
   "MfSj3tgaFpU": 0,
+  "caSyk-Vxkas": 24,
   "d2dqCcDgHDo": 1047,
   "CdoYaivQ-6g": 287,
   "TMISUcXKju0": 280,
@@ -463,7 +463,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1682,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 24017,
+  "hFKKqp4URkA": 25125,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 285,
   "cOlK11j-8lc": 378,
@@ -476,28 +476,29 @@
   "Ea_2u5g1NQA": 1085,
   "08S4R_4k-s4": 96,
   "1AcbgLBQeCw": 1226,
-  "QfSO1UXKkwU": 477,
+  "QfSO1UXKkwU": 478,
   "qMA1R4vHCWs": 13,
-  "-irOEWAmzaA": 1340,
+  "-irOEWAmzaA": 1343,
   "zTLAoLn6blo": 1472,
-  "25MVUMhaLEc": 1743,
-  "i8kqIJiEwe4": 1525,
+  "25MVUMhaLEc": 1744,
+  "i8kqIJiEwe4": 1526,
   "UYnx9kufBvE": 335,
-  "f-xZGpy8EkE": 558,
-  "6Q4v1WNrlFA": 104,
-  "hFHgg8WgA78": 57,
-  "z4xVd8EoXw8": 4,
-  "wJIiPD2TsEw": 460,
+  "f-xZGpy8EkE": 562,
+  "Imw0ApNXlCY": 9,
+  "6Q4v1WNrlFA": 133,
+  "hFHgg8WgA78": 68,
+  "z4xVd8EoXw8": 5,
+  "wJIiPD2TsEw": 462,
   "7nSocWH7sz0": 43,
   "F5NfeWwub0E": 11,
-  "KNAcM9F2tUI": 97,
-  "ytX9zD08n-Q": 1030,
-  "MPNIexeIdw0": 49,
-  "Z6EL8f1oW4w": 1118,
+  "KNAcM9F2tUI": 108,
+  "ytX9zD08n-Q": 1042,
+  "MPNIexeIdw0": 53,
+  "Z6EL8f1oW4w": 1158,
   "yofz293U4d4": 787,
-  "N60lR8pEwhg": 1001,
+  "N60lR8pEwhg": 1007,
   "ydWLSGs5KcU": 52,
-  "OT7MlXo1f_k": 1284,
+  "OT7MlXo1f_k": 1320,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -529,7 +530,7 @@
   "k8wR7j19Zoo": 2,
   "Q24sdQY1_Tk": 0,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 311,
+  "rkWNpsjlNNw": 312,
   "boGdpefjrVE": 7,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 3,
