@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:14:43.670183Z",
+ "generated_at": "2026-12-05T01:11:41.665003Z",
  "ps5": {
   "now": [
    {
@@ -28,119 +28,30 @@
    },
    {
     "kind": "work",
-    "text": "Issue: Instagram Reel upload rejected with 400 (retry wait)"
-   },
-   {
-    "kind": "work",
     "text": "Issue: SupoClip clip generation failed once (waiting)"
    }
   ],
   "today": {
    "posted": [
     {
-     "id": "ePh0EqtZRf4_04",
-     "title": "Running the highway to shake police air support in GTA 6",
+     "id": "6o5GZ3asbBE_04",
+     "title": "Police dispatch hunting a stolen hypercar in GTA 6",
      "game": "GTA 6",
-     "at": "2026-12-03T21:30:20.197000Z",
-     "url": "https://youtube.com/shorts/fImGGJrCEP0",
-     "views": 1033,
-     "score": 89,
-     "duration": 31,
-     "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
-     "ig": true,
-     "fb_url": "https://www.facebook.com/reel/1479688850794193"
-    },
-    {
-     "id": "TBCnWiMPW8w_05",
-     "title": "GTA 6: If you're pinned, clear patrols from the roof",
-     "game": "GTA 6",
-     "at": "2026-12-04T07:30:18.783000Z",
-     "url": "https://youtube.com/shorts/RTlvJk9OgUA",
-     "views": 1202,
-     "score": 88,
+     "at": "2026-12-04T21:30:19.115000Z",
+     "url": "https://youtube.com/shorts/7FcgHgp2fxU",
+     "views": 37,
+     "score": 90,
      "duration": 16,
-     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
+     "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
      "ig": true,
-     "fb_url": ""
-    },
-    {
-     "id": "PcrODRe1Tig_05",
-     "title": "Dying mid-fight to Terminids in Helldivers 2",
-     "game": "Helldivers 2",
-     "at": "2026-12-04T14:30:22.758000Z",
-     "url": "https://youtube.com/shorts/FSGaZmL3Xtk",
-     "views": 160,
-     "score": 85,
-     "duration": 24,
-     "from": "Flamethrower and Shotgun Combo Melts Bugs | Helldivers 2 PS5",
-     "ig": true,
-     "fb_url": ""
+     "fb_url": "https://www.facebook.com/reel/1044697358672757"
     }
    ],
-   "uploads": [
-    {
-     "title": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-     "game": "Helldivers 2",
-     "url": "https://youtu.be/83BGmGgnGDw",
-     "at": "2026-12-04T08:49:58Z",
-     "status": "failed"
-    },
-    {
-     "title": "The Cremator Makes Up for the Arbitrator | Helldivers 2 PS5 4K",
-     "game": "Helldivers 2",
-     "url": "https://youtu.be/tP-Y6jHL640",
-     "at": "2026-12-04T09:05:27Z",
-     "status": "failed"
-    },
-    {
-     "title": "Grand Theft Auto VI just stealth gameplay",
-     "game": "GTA 6",
-     "url": "https://youtu.be/kq3YwzxkAu0",
-     "at": "2026-12-04T12:40:03Z",
-     "status": "awaiting_brief"
-    },
-    {
-     "title": "Grand Theft Auto VI modifying a low rider car",
-     "game": "GTA 6",
-     "url": "https://youtu.be/lPlS7e9NScY",
-     "at": "2026-12-04T16:25:42Z",
-     "status": "brief_queued"
-    },
-    {
-     "title": "Grand Theft Auto VI chill back and relax And enjoy this cinematic bike ride",
-     "game": "GTA 6",
-     "url": "https://youtu.be/Oq6WUFqmdp0",
-     "at": "2026-12-04T17:16:29Z",
-     "status": "brief_queued"
-    },
-    {
-     "title": "Grand Theft Auto VI suppressed pistol = no cops",
-     "game": "GTA 6",
-     "url": "https://youtu.be/1GtJzNEr6hw",
-     "at": "2026-12-04T17:19:21Z",
-     "status": "brief_queued"
-    }
-   ],
+   "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "6o5GZ3asbBE_04",
-    "title": "Police dispatch hunting a stolen hypercar in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-04T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 90,
-    "duration": 16,
-    "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "QG0axa1AAx8_01",
     "title": "Getting caught stealing a cop car in GTA 6",
@@ -174,15 +85,15 @@
     "title_state": "claude"
    },
    {
-    "id": "lJFbQ-MwiN0_03",
-    "title": "GTA 6: Jay goes from distracted to 'my mind is clear'",
+    "id": "ePh0EqtZRf4_02",
+    "title": "Stealing a Pegassi Infernus from the police lot in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-05T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 86,
-    "duration": 24,
-    "from": "Lucia's Jungle Meditation Is Weirdly Relaxing | GTA 6 PS5 4K",
+    "score": 83,
+    "duration": 18,
+    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -190,15 +101,15 @@
     "title_state": "claude"
    },
    {
-    "id": "ePh0EqtZRf4_02",
-    "title": "Stealing a Pegassi Infernus from the police lot in GTA 6",
+    "id": "3OAzMSdZzg8_04",
+    "title": "Planning a highway escape from cops in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-06T07:30:00Z",
     "url": "",
     "views": null,
     "score": 83,
-    "duration": 18,
-    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
+    "duration": 32,
+    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -220,19 +131,67 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "TBCnWiMPW8w_01",
+    "title": "GTA 6: Can Lucia crack the safe before cops arrive?",
+    "game": "GTA 6",
+    "at": "2026-12-06T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 79,
+    "duration": 18,
+    "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "TBCnWiMPW8w_06",
+    "title": "GTA 6: Why is the safe code hidden in a laptop email?",
+    "game": "GTA 6",
+    "at": "2026-12-07T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 78,
+    "duration": 12,
+    "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "PcrODRe1Tig_01",
+    "title": "Recovering from a teammate's mistake in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-07T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 78,
+    "duration": 19,
+    "from": "Flamethrower and Shotgun Combo Melts Bugs | Helldivers 2 PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
    "S": 11,
-   "G": 7
+   "G": 8
   },
   "queue": {
-   "total": 104,
+   "total": 95,
    "by_game": {
-    "GTA 6": 73,
+    "GTA 6": 64,
     "Helldivers 2": 31
    },
-   "days_left": 34.7,
+   "days_left": 31.7,
    "per_day": 3
   },
   "videos": [
@@ -254,7 +213,7 @@
     "status": "brief_queued",
     "shorts_made": "",
     "shorts_posted": "",
-    "views": 0
+    "views": 1
    },
    {
     "title": "Grand Theft Auto VI modifying a low rider car",
@@ -343,12 +302,6 @@
     "at": "2026-12-04T12:54:00.012Z"
    },
    {
-    "id": "ISS-261204145054-wj1",
-    "title": "Instagram Reel upload rejected with 400",
-    "status": "retry_wait",
-    "at": "2026-12-04T14:50:54.365Z"
-   },
-   {
     "id": "ISS-261204172838-x2h",
     "title": "SupoClip clip generation failed once",
     "status": "waiting",
@@ -356,16 +309,12 @@
    }
   ],
   "totals": {
-   "shorts_posted": 84,
-   "shorts_views": 74351,
+   "shorts_posted": 85,
+   "shorts_views": 74550,
    "videos": 45,
-   "video_views": 1606
+   "video_views": 1611
   },
   "per_day": [
-   {
-    "day": "2026-11-21",
-    "posted": 6
-   },
    {
     "day": "2026-11-22",
     "posted": 7
@@ -417,23 +366,27 @@
    {
     "day": "2026-12-04",
     "posted": 3
+   },
+   {
+    "day": "2026-12-05",
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 84,
-    "views": 74351,
+    "posted": 85,
+    "views": 74550,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 83,
+    "posted": 84,
     "waiting": 0,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 73,
-    "waiting": 3,
+    "posted": 76,
+    "waiting": 1,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -458,12 +411,12 @@
     "game": "GTA 6",
     "at": "2026-12-04T07:30:18.783000Z",
     "url": "https://youtube.com/shorts/RTlvJk9OgUA",
-    "views": 1202,
+    "views": 1231,
     "score": 88,
     "duration": 16,
     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
     "ig": true,
-    "fb_url": ""
+    "fb_url": "https://www.facebook.com/reel/29264097086581033"
    },
    {
     "id": "6o5GZ3asbBE_07",
@@ -471,7 +424,7 @@
     "game": "GTA 6",
     "at": "2026-11-28T07:30:21.266000Z",
     "url": "https://youtube.com/shorts/ytX9zD08n-Q",
-    "views": 1103,
+    "views": 1105,
     "score": 93,
     "duration": 35,
     "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
@@ -484,7 +437,7 @@
     "game": "GTA 6",
     "at": "2026-12-03T21:30:20.197000Z",
     "url": "https://youtube.com/shorts/fImGGJrCEP0",
-    "views": 1033,
+    "views": 1045,
     "score": 89,
     "duration": 31,
     "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
@@ -529,11 +482,11 @@
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1297,
   "lfx64AWbC9s": 429,
-  "8I9h6Bq48vY": 693,
+  "8I9h6Bq48vY": 695,
   "VNBRgawVmE8": 989,
   "JY5Gays_MfQ": 661,
-  "Kk_Tzm_5roU": 331,
-  "L0panz385uc": 147,
+  "Kk_Tzm_5roU": 334,
+  "L0panz385uc": 166,
   "Xl5h0OnkN74": 228,
   "2-wNg1d5mvU": 1142,
   "JavkYpp_WSo": 482,
@@ -556,7 +509,7 @@
   "Lo4ewxWzn18": 286,
   "cOlK11j-8lc": 378,
   "MC4y5ZYRO3w": 1118,
-  "BBrCI5sVRUY": 332,
+  "BBrCI5sVRUY": 333,
   "zh9x3Jg0Uxs": 561,
   "HDrn8iS6MyU": 239,
   "OsI_r7G_WsI": 1195,
@@ -566,35 +519,36 @@
   "1AcbgLBQeCw": 1227,
   "QfSO1UXKkwU": 479,
   "qMA1R4vHCWs": 13,
-  "-irOEWAmzaA": 1353,
-  "zTLAoLn6blo": 1474,
+  "-irOEWAmzaA": 1354,
+  "zTLAoLn6blo": 1475,
   "25MVUMhaLEc": 1747,
   "i8kqIJiEwe4": 1526,
   "UYnx9kufBvE": 337,
-  "f-xZGpy8EkE": 574,
-  "RTlvJk9OgUA": 1202,
+  "f-xZGpy8EkE": 576,
+  "RTlvJk9OgUA": 1231,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
   "jFU953S7xJ8": 36,
   "Imw0ApNXlCY": 19,
-  "6Q4v1WNrlFA": 154,
-  "hFHgg8WgA78": 82,
-  "z4xVd8EoXw8": 30,
+  "6Q4v1WNrlFA": 158,
+  "hFHgg8WgA78": 83,
+  "z4xVd8EoXw8": 31,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
+  "7FcgHgp2fxU": 37,
   "F5NfeWwub0E": 11,
   "KNAcM9F2tUI": 140,
-  "ytX9zD08n-Q": 1103,
+  "ytX9zD08n-Q": 1105,
   "MPNIexeIdw0": 53,
-  "fImGGJrCEP0": 1033,
-  "XfgaSwbNONE": 35,
-  "Z6EL8f1oW4w": 1308,
+  "fImGGJrCEP0": 1045,
+  "XfgaSwbNONE": 39,
+  "Z6EL8f1oW4w": 1312,
   "yofz293U4d4": 788,
-  "cbZhpFzSUxQ": 208,
+  "cbZhpFzSUxQ": 210,
   "N60lR8pEwhg": 1016,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1362,
-  "FSGaZmL3Xtk": 160,
+  "FSGaZmL3Xtk": 234,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -607,7 +561,7 @@
   "XR8hMT8dmuQ": 5,
   "iQcVhO4fyH0": 6,
   "NxiTPVTcvY0": 5,
-  "gTX0z2q4rXw": 9,
+  "gTX0z2q4rXw": 10,
   "LB8-bROhsBA": 9,
   "0U7r2RVi1TI": 8,
   "IVZI7UfJkH4": 983,
@@ -617,7 +571,7 @@
   "-3izYF6h_z8": 18,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 43,
+  "p-VmW5hTenM": 45,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 2,
   "TBCnWiMPW8w": 2,
@@ -626,7 +580,7 @@
   "k8wR7j19Zoo": 2,
   "Q24sdQY1_Tk": 0,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 342,
+  "rkWNpsjlNNw": 343,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 7,
@@ -638,7 +592,7 @@
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 2,
   "lPlS7e9NScY": 0,
-  "Oq6WUFqmdp0": 0,
+  "Oq6WUFqmdp0": 1,
   "1GtJzNEr6hw": 0
  }
 }
