@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T00:46:14.746011Z",
+ "generated_at": "2026-12-06T08:31:01.142118Z",
  "ps5": {
   "now": [
    {
@@ -15,35 +15,47 @@
      "game": "GTA 6",
      "at": "2026-12-05T21:30:20.407000Z",
      "url": "https://youtube.com/shorts/lT135MrV5Ok",
-     "views": 864,
+     "views": 1177,
      "score": 94,
      "duration": 12,
      "from": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
      "ig": true,
      "fb_url": "https://www.facebook.com/reel/2252008762380143"
+    },
+    {
+     "id": "tip_T89_1_196b",
+     "title": "Running into a moving motorcycle in GTA 6",
+     "game": "Any",
+     "at": "2026-12-06T01:26:21.810000Z",
+     "url": "https://youtube.com/shorts/TdqGMi3JAOo",
+     "views": 1042,
+     "score": "",
+     "duration": 20,
+     "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": ""
+    },
+    {
+     "id": "Oq6WUFqmdp0_03",
+     "title": "Finding Randy's Pegassi Infernus in a police garage in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-06T07:30:45.970000Z",
+     "url": "https://youtube.com/shorts/LNcQvgERH7A",
+     "views": 4,
+     "score": 93,
+     "duration": 16,
+     "from": "Jason and Lucia's Night Drive Through Vice City Streets | GTA 6 PS5 4K",
+     "ig": false,
+     "fb_url": ""
     }
    ],
    "uploads": [],
-   "shorts_made": 0,
-   "clipped": []
+   "shorts_made": 1,
+   "clipped": [
+    "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K"
+   ]
   },
   "up_next": [
-   {
-    "id": "Oq6WUFqmdp0_03",
-    "title": "GTA 6: Lucia points out Randy's Infernus garage in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-06T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 93,
-    "duration": 16,
-    "from": "Jason and Lucia's Night Drive Through Vice City Streets | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "9Ly23rGrqTw_04",
     "title": "Airburst rockets clear Illuminate crowds in Helldivers 2",
@@ -158,16 +170,16 @@
    }
   ],
   "test": {
-   "S": 12,
+   "S": 13,
    "G": 10
   },
   "queue": {
-   "total": 112,
+   "total": 111,
    "by_game": {
-    "GTA 6": 68,
+    "GTA 6": 67,
     "Helldivers 2": 44
    },
-   "days_left": 37.3,
+   "days_left": 37.0,
    "per_day": 3
   },
   "videos": [
@@ -188,7 +200,7 @@
     "at": "2026-12-04T17:16:29Z",
     "status": "clipped",
     "shorts_made": 3,
-    "shorts_posted": "",
+    "shorts_posted": 1,
     "views": 2
    },
    {
@@ -261,10 +273,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 89,
-   "shorts_views": 79000,
+   "shorts_posted": 91,
+   "shorts_views": 80894,
    "videos": 45,
-   "video_views": 1620
+   "video_views": 1621
   },
   "per_day": [
    {
@@ -321,24 +333,24 @@
    },
    {
     "day": "2026-12-06",
-    "posted": 1
+    "posted": 3
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 89,
-    "views": 79000,
+    "posted": 91,
+    "views": 80894,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 88,
-    "waiting": 0,
+    "posted": 89,
+    "waiting": 1,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 79,
-    "waiting": 2,
+    "waiting": 4,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -350,7 +362,7 @@
     "game": "GTA 6",
     "at": "2026-12-04T07:30:18.783000Z",
     "url": "https://youtube.com/shorts/RTlvJk9OgUA",
-    "views": 1237,
+    "views": 1242,
     "score": 88,
     "duration": 16,
     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
@@ -358,12 +370,25 @@
     "fb_url": "https://www.facebook.com/reel/29264097086581033"
    },
    {
+    "id": "kq3YwzxkAu0_06",
+    "title": "Sneaking up on a headphone-wearing guard in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-05T21:30:20.407000Z",
+    "url": "https://youtube.com/shorts/lT135MrV5Ok",
+    "views": 1177,
+    "score": 94,
+    "duration": 12,
+    "from": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/2252008762380143"
+   },
+   {
     "id": "ePh0EqtZRf4_04",
     "title": "Running the highway to shake police air support in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-03T21:30:20.197000Z",
     "url": "https://youtube.com/shorts/fImGGJrCEP0",
-    "views": 1051,
+    "views": 1056,
     "score": 89,
     "duration": 31,
     "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
@@ -371,43 +396,30 @@
     "fb_url": "https://www.facebook.com/reel/1479688850794193"
    },
    {
-    "id": "tip_T18_1_0f42",
-    "title": "Driving a pickup truck into swamp water in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-05T05:24:20.922000Z",
-    "url": "https://youtube.com/shorts/fSQC8WcUPt0",
-    "views": 989,
+    "id": "tip_T89_1_196b",
+    "title": "Running into a moving motorcycle in GTA 6",
+    "game": "Any",
+    "at": "2026-12-06T01:26:21.810000Z",
+    "url": "https://youtube.com/shorts/TdqGMi3JAOo",
+    "views": 1042,
     "score": "",
     "duration": 20,
-    "from": "Looting Bodies Is Weirdly Addictive | GTA 6 PS5",
+    "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
     "ig": true,
     "fb_url": ""
    },
    {
-    "id": "QG0axa1AAx8_01",
-    "title": "Getting caught stealing a cop car in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-05T07:30:19.460000Z",
-    "url": "https://youtube.com/shorts/ec6hZrtXKmY",
-    "views": 910,
-    "score": 88,
-    "duration": 26,
-    "from": "Stealing a Police Car Is Almost Impossible | GTA 6 PS5 4K",
+    "id": "9Ly23rGrqTw_06",
+    "title": "Can an Airburst rocket clear a city street in Helldivers 2?",
+    "game": "Helldivers 2",
+    "at": "2026-12-05T14:30:20.976000Z",
+    "url": "https://youtube.com/shorts/p2rwGz0V3yo",
+    "views": 1004,
+    "score": 95,
+    "duration": 10,
+    "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
     "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1193268066469506"
-   },
-   {
-    "id": "kq3YwzxkAu0_06",
-    "title": "Sneaking up on a headphone-wearing guard in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-05T21:30:20.407000Z",
-    "url": "https://youtube.com/shorts/lT135MrV5Ok",
-    "views": 864,
-    "score": 94,
-    "duration": 12,
-    "from": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/2252008762380143"
+    "fb_url": "https://www.facebook.com/reel/1885200582930036"
    }
   ],
   "ok": true
@@ -434,10 +446,10 @@
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1297,
   "lfx64AWbC9s": 429,
-  "8I9h6Bq48vY": 695,
+  "8I9h6Bq48vY": 696,
   "VNBRgawVmE8": 990,
   "JY5Gays_MfQ": 661,
-  "Kk_Tzm_5roU": 336,
+  "Kk_Tzm_5roU": 333,
   "L0panz385uc": 207,
   "Xl5h0OnkN74": 228,
   "2-wNg1d5mvU": 1142,
@@ -456,7 +468,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1682,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26496,
+  "hFKKqp4URkA": 26501,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 286,
   "cOlK11j-8lc": 378,
@@ -471,13 +483,13 @@
   "1AcbgLBQeCw": 1227,
   "QfSO1UXKkwU": 479,
   "qMA1R4vHCWs": 13,
-  "-irOEWAmzaA": 1357,
+  "-irOEWAmzaA": 1358,
   "zTLAoLn6blo": 1476,
   "25MVUMhaLEc": 1749,
   "i8kqIJiEwe4": 1526,
   "UYnx9kufBvE": 338,
-  "f-xZGpy8EkE": 589,
-  "RTlvJk9OgUA": 1237,
+  "f-xZGpy8EkE": 590,
+  "RTlvJk9OgUA": 1242,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
   "jFU953S7xJ8": 36,
@@ -487,24 +499,26 @@
   "z4xVd8EoXw8": 31,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
-  "7FcgHgp2fxU": 307,
+  "7FcgHgp2fxU": 417,
   "F5NfeWwub0E": 11,
   "KNAcM9F2tUI": 144,
-  "ytX9zD08n-Q": 1109,
-  "ec6hZrtXKmY": 910,
+  "ytX9zD08n-Q": 1110,
+  "ec6hZrtXKmY": 914,
   "MPNIexeIdw0": 53,
-  "fImGGJrCEP0": 1051,
+  "fImGGJrCEP0": 1056,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1325,
+  "Z6EL8f1oW4w": 1342,
   "yofz293U4d4": 788,
-  "cbZhpFzSUxQ": 215,
+  "cbZhpFzSUxQ": 216,
   "N60lR8pEwhg": 1017,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1363,
-  "FSGaZmL3Xtk": 772,
-  "fSQC8WcUPt0": 989,
-  "lT135MrV5Ok": 864,
-  "p2rwGz0V3yo": 761,
+  "FSGaZmL3Xtk": 912,
+  "fSQC8WcUPt0": 993,
+  "lT135MrV5Ok": 1177,
+  "p2rwGz0V3yo": 1004,
+  "LNcQvgERH7A": 4,
+  "TdqGMi3JAOo": 1042,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -527,7 +541,7 @@
   "-3izYF6h_z8": 18,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 49,
+  "p-VmW5hTenM": 50,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 2,
   "TBCnWiMPW8w": 2,
