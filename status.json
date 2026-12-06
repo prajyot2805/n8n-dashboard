@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-06T17:38:56.339941Z",
+ "generated_at": "2026-12-06T23:54:31.379992Z",
  "ps5": {
   "now": [
-   {
-    "kind": "you",
-    "text": "Title check waiting for you: “GTA 6: Can Lucia crack the safe before cops arrive?” (posts Mon 03:00)"
-   },
    {
     "kind": "you",
     "text": "Issue: Sheets read quota hit repeatedly (needs you)"
@@ -14,81 +10,39 @@
   "today": {
    "posted": [
     {
-     "id": "kq3YwzxkAu0_06",
-     "title": "Sneaking up on a headphone-wearing guard in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-05T21:30:20.407000Z",
-     "url": "https://youtube.com/shorts/lT135MrV5Ok",
-     "views": 1354,
-     "score": 94,
-     "duration": 12,
-     "from": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
-     "ig": true,
-     "fb_url": "https://www.facebook.com/reel/2252008762380143"
-    },
-    {
-     "id": "tip_T89_1_196b",
-     "title": "Running into a moving motorcycle in GTA 6",
-     "game": "Any",
-     "at": "2026-12-06T01:26:21.810000Z",
-     "url": "https://youtube.com/shorts/TdqGMi3JAOo",
-     "views": 1068,
-     "score": "",
-     "duration": 20,
-     "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
-     "ig": true,
-     "fb_url": ""
-    },
-    {
-     "id": "Oq6WUFqmdp0_03",
-     "title": "Finding Randy's Pegassi Infernus in a police garage in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-06T07:30:45.970000Z",
-     "url": "https://youtube.com/shorts/LNcQvgERH7A",
-     "views": 1185,
-     "score": 93,
-     "duration": 16,
-     "from": "Jason and Lucia's Night Drive Through Vice City Streets | GTA 6 PS5 4K",
-     "ig": true,
-     "fb_url": ""
-    },
-    {
-     "id": "PcrODRe1Tig_03",
-     "title": "Dropping a 500kg bomb on a bug breach in Helldivers 2",
+     "id": "tip_T72_1_bbf0",
+     "title": "Helldivers 2: Airburst launcher fights ending Eliminated",
      "game": "Helldivers 2",
-     "at": "2026-12-06T14:30:22.579000Z",
-     "url": "https://youtube.com/shorts/5HlOpjFfI7k",
-     "views": 319,
-     "score": 79,
-     "duration": 20,
-     "from": "Flamethrower and Shotgun Combo Melts Bugs | Helldivers 2 PS5",
-     "ig": true,
+     "at": "2026-12-06T21:29:30.794000Z",
+     "url": "https://youtube.com/shorts/r38PQ1jw-xU",
+     "views": 176,
+     "score": "",
+     "duration": 23,
+     "from": "Extraction Plane Jumping Is the Worst Bug Yet | Helldivers 2 PS5 4K",
+     "ig": false,
      "fb_url": ""
+    },
+    {
+     "id": "TBCnWiMPW8w_01",
+     "title": "Can Lucia crack the safe before cops arrive in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-06T21:30:32.618000Z",
+     "url": "https://youtube.com/shorts/4bPgsO2Zt-M",
+     "views": null,
+     "score": 79,
+     "duration": 18,
+     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": "https://www.facebook.com/reel/2603472396831073"
     }
    ],
    "uploads": [],
    "shorts_made": 1,
    "clipped": [
-    "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K"
+    "Extraction Plane Jumping Is the Worst Bug Yet | Helldivers 2 PS5 4K"
    ]
   },
   "up_next": [
-   {
-    "id": "TBCnWiMPW8w_01",
-    "title": "GTA 6: Can Lucia crack the safe before cops arrive?",
-    "game": "GTA 6",
-    "at": "2026-12-06T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 79,
-    "duration": 18,
-    "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
    {
     "id": "kq3YwzxkAu0_01",
     "title": "Cracking a warehouse safe code for loot in GTA 6",
@@ -168,19 +122,67 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "3OAzMSdZzg8_04",
+    "title": "Planning a highway escape from cops in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-08T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 83,
+    "duration": 32,
+    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "TBCnWiMPW8w_06",
+    "title": "GTA 6: Why is the safe code hidden in a laptop email?",
+    "game": "GTA 6",
+    "at": "2026-12-09T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 78,
+    "duration": 12,
+    "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "9Ly23rGrqTw_03",
+    "title": "Encampment cleared, then a friendly Eagle in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-09T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 89,
+    "duration": 10,
+    "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
    "S": 13,
-   "G": 11
+   "G": 12
   },
   "queue": {
-   "total": 110,
+   "total": 99,
    "by_game": {
-    "GTA 6": 67,
+    "GTA 6": 56,
     "Helldivers 2": 43
    },
-   "days_left": 36.7,
+   "days_left": 33.0,
    "per_day": 3
   },
   "videos": [
@@ -212,7 +214,7 @@
     "status": "clipped",
     "shorts_made": 2,
     "shorts_posted": "",
-    "views": 1
+    "views": 2
    },
    {
     "title": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
@@ -274,16 +276,12 @@
    }
   ],
   "totals": {
-   "shorts_posted": 92,
-   "shorts_views": 83288,
+   "shorts_posted": 94,
+   "shorts_views": 83740,
    "videos": 45,
-   "video_views": 1623
+   "video_views": 1628
   },
   "per_day": [
-   {
-    "day": "2026-11-23",
-    "posted": 1
-   },
    {
     "day": "2026-11-24",
     "posted": 4
@@ -335,23 +333,27 @@
    {
     "day": "2026-12-06",
     "posted": 4
+   },
+   {
+    "day": "2026-12-07",
+    "posted": 2
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 92,
-    "views": 83288,
+    "posted": 94,
+    "views": 83740,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 91,
-    "waiting": 0,
+    "posted": 92,
+    "waiting": 1,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 79,
-    "waiting": 5,
+    "posted": 82,
+    "waiting": 4,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -363,12 +365,25 @@
     "game": "GTA 6",
     "at": "2026-12-05T21:30:20.407000Z",
     "url": "https://youtube.com/shorts/lT135MrV5Ok",
-    "views": 1354,
+    "views": 1381,
     "score": 94,
     "duration": 12,
     "from": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/2252008762380143"
+   },
+   {
+    "id": "9Ly23rGrqTw_06",
+    "title": "Can an Airburst rocket clear a city street in Helldivers 2?",
+    "game": "Helldivers 2",
+    "at": "2026-12-05T14:30:20.976000Z",
+    "url": "https://youtube.com/shorts/p2rwGz0V3yo",
+    "views": 1310,
+    "score": 95,
+    "duration": 10,
+    "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1885200582930036"
    },
    {
     "id": "TBCnWiMPW8w_05",
@@ -384,19 +399,6 @@
     "fb_url": "https://www.facebook.com/reel/29264097086581033"
    },
    {
-    "id": "9Ly23rGrqTw_06",
-    "title": "Can an Airburst rocket clear a city street in Helldivers 2?",
-    "game": "Helldivers 2",
-    "at": "2026-12-05T14:30:20.976000Z",
-    "url": "https://youtube.com/shorts/p2rwGz0V3yo",
-    "views": 1204,
-    "score": 95,
-    "duration": 10,
-    "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1885200582930036"
-   },
-   {
     "id": "Oq6WUFqmdp0_03",
     "title": "Finding Randy's Pegassi Infernus in a police garage in GTA 6",
     "game": "GTA 6",
@@ -407,7 +409,7 @@
     "duration": 16,
     "from": "Jason and Lucia's Night Drive Through Vice City Streets | GTA 6 PS5 4K",
     "ig": true,
-    "fb_url": ""
+    "fb_url": "https://www.facebook.com/reel/1676346607607330"
    },
    {
     "id": "tip_T89_1_196b",
@@ -415,7 +417,7 @@
     "game": "Any",
     "at": "2026-12-06T01:26:21.810000Z",
     "url": "https://youtube.com/shorts/TdqGMi3JAOo",
-    "views": 1068,
+    "views": 1075,
     "score": "",
     "duration": 20,
     "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
@@ -476,7 +478,7 @@
   "MC4y5ZYRO3w": 1118,
   "BBrCI5sVRUY": 333,
   "zh9x3Jg0Uxs": 561,
-  "HDrn8iS6MyU": 239,
+  "HDrn8iS6MyU": 240,
   "OsI_r7G_WsI": 1195,
   "-UhIaH95dhs": 98,
   "Ea_2u5g1NQA": 1085,
@@ -497,30 +499,31 @@
   "Imw0ApNXlCY": 19,
   "6Q4v1WNrlFA": 159,
   "hFHgg8WgA78": 83,
-  "z4xVd8EoXw8": 31,
+  "z4xVd8EoXw8": 32,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
-  "7FcgHgp2fxU": 804,
+  "7FcgHgp2fxU": 914,
   "F5NfeWwub0E": 11,
   "KNAcM9F2tUI": 144,
   "ytX9zD08n-Q": 1112,
-  "ec6hZrtXKmY": 916,
+  "ec6hZrtXKmY": 914,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1057,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1357,
+  "Z6EL8f1oW4w": 1380,
   "yofz293U4d4": 788,
-  "cbZhpFzSUxQ": 216,
+  "cbZhpFzSUxQ": 219,
   "N60lR8pEwhg": 1017,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1363,
   "5HlOpjFfI7k": 319,
   "FSGaZmL3Xtk": 969,
   "fSQC8WcUPt0": 1001,
-  "lT135MrV5Ok": 1354,
-  "p2rwGz0V3yo": 1204,
+  "lT135MrV5Ok": 1381,
+  "p2rwGz0V3yo": 1310,
   "LNcQvgERH7A": 1185,
-  "TdqGMi3JAOo": 1068,
+  "TdqGMi3JAOo": 1075,
+  "r38PQ1jw-xU": 176,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -552,7 +555,7 @@
   "k8wR7j19Zoo": 2,
   "Q24sdQY1_Tk": 0,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 344,
+  "rkWNpsjlNNw": 348,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 7,
@@ -563,7 +566,7 @@
   "83BGmGgnGDw": 1,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 3,
-  "lPlS7e9NScY": 1,
+  "lPlS7e9NScY": 2,
   "Oq6WUFqmdp0": 2,
   "1GtJzNEr6hw": 1
  }
