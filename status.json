@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:18:22.489978Z",
+ "generated_at": "2026-12-09T04:14:07.899690Z",
  "ps5": {
   "now": [
    {
@@ -13,35 +13,29 @@
    {
     "kind": "you",
     "text": "Issue: Sheets read quota hit repeatedly (needs you)"
-   },
-   {
-    "kind": "work",
-    "text": "Issue: Haiku Brief (retry wait)"
    }
   ],
   "today": {
-   "posted": [],
+   "posted": [
+    {
+     "id": "uTLh6sSOSFk_05",
+     "title": "Bogeying after Jason's trash talk at mini golf in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-08T21:30:37.928000Z",
+     "url": "https://youtube.com/shorts/WdhRkS2rK3M",
+     "views": 8,
+     "score": 86,
+     "duration": 24,
+     "from": "Jason Answers Lucia's Ace at King Gator | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": "https://www.facebook.com/reel/1145296311812525"
+    }
+   ],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "uTLh6sSOSFk_05",
-    "title": "Jason's trash talk backfires with a bogey in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-08T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 86,
-    "duration": 24,
-    "from": "Jason Answers Lucia's Ace at King Gator | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "uTLh6sSOSFk_03",
     "title": "Jason answers Lucia's hole in one with his own in GTA 6",
@@ -173,15 +167,15 @@
   ],
   "test": {
    "S": 13,
-   "G": 17
+   "G": 18
   },
   "queue": {
-   "total": 100,
+   "total": 99,
    "by_game": {
-    "GTA 6": 59,
+    "GTA 6": 58,
     "Helldivers 2": 41
    },
-   "days_left": 33.3,
+   "days_left": 33.0,
    "per_day": 3
   },
   "videos": [
@@ -193,7 +187,7 @@
     "status": "brief_queued",
     "shorts_made": "",
     "shorts_posted": "",
-    "views": 0
+    "views": 1
    },
    {
     "title": "Grand Theft Auto VI white water kayaking",
@@ -232,7 +226,7 @@
     "at": "2026-12-07T08:03:49Z",
     "status": "clipped",
     "shorts_made": 6,
-    "shorts_posted": "",
+    "shorts_posted": 1,
     "views": 0
    },
    {
@@ -272,19 +266,13 @@
     "title": "Sheets read quota hit repeatedly",
     "status": "needs_you",
     "at": "2026-11-25T05:32:06.229Z"
-   },
-   {
-    "id": "ISS-261208170746-ceo",
-    "title": "Haiku Brief",
-    "status": "retry_wait",
-    "at": "2026-12-08T17:07:46.925Z"
    }
   ],
   "totals": {
-   "shorts_posted": 100,
-   "shorts_views": 93119,
+   "shorts_posted": 101,
+   "shorts_views": 93928,
    "videos": 51,
-   "video_views": 1644
+   "video_views": 1649
   },
   "per_day": [
    {
@@ -341,24 +329,24 @@
    },
    {
     "day": "2026-12-09",
-    "posted": 0
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 100,
-    "views": 93119,
+    "posted": 101,
+    "views": 93928,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 99,
+    "posted": 100,
     "waiting": 0,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 86,
-    "waiting": 6,
+    "posted": 88,
+    "waiting": 5,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -370,7 +358,7 @@
     "game": "Helldivers 2",
     "at": "2026-12-05T14:30:20.976000Z",
     "url": "https://youtube.com/shorts/p2rwGz0V3yo",
-    "views": 1507,
+    "views": 1509,
     "score": 95,
     "duration": 10,
     "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
@@ -383,7 +371,7 @@
     "game": "GTA 6",
     "at": "2026-12-06T07:30:45.970000Z",
     "url": "https://youtube.com/shorts/LNcQvgERH7A",
-    "views": 1442,
+    "views": 1449,
     "score": 93,
     "duration": 16,
     "from": "Jason and Lucia's Night Drive Through Vice City Streets | GTA 6 PS5 4K",
@@ -396,7 +384,7 @@
     "game": "GTA 6",
     "at": "2026-12-05T21:30:20.407000Z",
     "url": "https://youtube.com/shorts/lT135MrV5Ok",
-    "views": 1439,
+    "views": 1442,
     "score": 94,
     "duration": 12,
     "from": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
@@ -409,7 +397,7 @@
     "game": "GTA 6",
     "at": "2026-12-07T07:30:42.367000Z",
     "url": "https://youtube.com/shorts/avEK-LPYTC0",
-    "views": 1288,
+    "views": 1312,
     "score": 78,
     "duration": 12,
     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
@@ -417,17 +405,17 @@
     "fb_url": ""
    },
    {
-    "id": "TBCnWiMPW8w_05",
-    "title": "GTA 6: If you're pinned, clear patrols from the roof",
+    "id": "1GtJzNEr6hw_01",
+    "title": "Alerting the gang compound from a roof in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-04T07:30:18.783000Z",
-    "url": "https://youtube.com/shorts/RTlvJk9OgUA",
-    "views": 1270,
-    "score": 88,
-    "duration": 16,
-    "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
+    "at": "2026-12-08T07:30:37.691000Z",
+    "url": "https://youtube.com/shorts/6K5T6jU9QnM",
+    "views": 1281,
+    "score": 87,
+    "duration": 8,
+    "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
     "ig": true,
-    "fb_url": "https://www.facebook.com/reel/29264097086581033"
+    "fb_url": "https://www.facebook.com/reel/1526354536023196"
    }
   ],
   "ok": true
@@ -452,13 +440,13 @@
   "YM7R8U3VR9o": 813,
   "qpcaqb9wPhE": 1288,
   "0fm5Jqik_gU": 328,
-  "YTVhAYM3Ftg": 1297,
+  "YTVhAYM3Ftg": 1298,
   "lfx64AWbC9s": 429,
   "8I9h6Bq48vY": 696,
-  "VNBRgawVmE8": 991,
+  "VNBRgawVmE8": 992,
   "JY5Gays_MfQ": 661,
   "Kk_Tzm_5roU": 333,
-  "L0panz385uc": 206,
+  "L0panz385uc": 207,
   "Xl5h0OnkN74": 228,
   "2-wNg1d5mvU": 1142,
   "JavkYpp_WSo": 483,
@@ -476,14 +464,14 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1682,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26518,
+  "hFKKqp4URkA": 26523,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
   "MC4y5ZYRO3w": 1118,
-  "BBrCI5sVRUY": 333,
+  "BBrCI5sVRUY": 334,
   "zh9x3Jg0Uxs": 561,
-  "HDrn8iS6MyU": 241,
+  "HDrn8iS6MyU": 242,
   "OsI_r7G_WsI": 1198,
   "-UhIaH95dhs": 98,
   "Ea_2u5g1NQA": 1085,
@@ -496,10 +484,10 @@
   "25MVUMhaLEc": 1749,
   "i8kqIJiEwe4": 1526,
   "UYnx9kufBvE": 338,
-  "f-xZGpy8EkE": 593,
-  "4bPgsO2Zt-M": 1143,
+  "f-xZGpy8EkE": 597,
+  "4bPgsO2Zt-M": 1145,
   "RTlvJk9OgUA": 1270,
-  "avEK-LPYTC0": 1288,
+  "avEK-LPYTC0": 1312,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
   "jFU953S7xJ8": 38,
@@ -509,33 +497,34 @@
   "z4xVd8EoXw8": 32,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
-  "7FcgHgp2fxU": 919,
+  "7FcgHgp2fxU": 920,
   "F5NfeWwub0E": 11,
   "KNAcM9F2tUI": 146,
   "ytX9zD08n-Q": 1121,
   "ec6hZrtXKmY": 969,
   "MPNIexeIdw0": 53,
-  "fImGGJrCEP0": 1060,
+  "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1463,
+  "Z6EL8f1oW4w": 1480,
   "yofz293U4d4": 788,
-  "cbZhpFzSUxQ": 219,
+  "cbZhpFzSUxQ": 221,
   "N60lR8pEwhg": 1019,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1364,
-  "5HlOpjFfI7k": 1192,
+  "5HlOpjFfI7k": 1221,
   "FSGaZmL3Xtk": 972,
   "fSQC8WcUPt0": 1016,
-  "9XUMRuh26s4": 1128,
-  "lT135MrV5Ok": 1439,
-  "u216DqIol1s": 586,
-  "rEa_Dx0Tztw": 947,
-  "p2rwGz0V3yo": 1507,
-  "LNcQvgERH7A": 1442,
-  "6K5T6jU9QnM": 1255,
-  "TdqGMi3JAOo": 1087,
-  "r38PQ1jw-xU": 1003,
-  "4DhYTNm7syA": 588,
+  "9XUMRuh26s4": 1148,
+  "lT135MrV5Ok": 1442,
+  "u216DqIol1s": 1139,
+  "rEa_Dx0Tztw": 950,
+  "p2rwGz0V3yo": 1509,
+  "LNcQvgERH7A": 1449,
+  "6K5T6jU9QnM": 1281,
+  "TdqGMi3JAOo": 1088,
+  "r38PQ1jw-xU": 1010,
+  "4DhYTNm7syA": 677,
+  "WdhRkS2rK3M": 8,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -558,7 +547,7 @@
   "-3izYF6h_z8": 18,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 55,
+  "p-VmW5hTenM": 57,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -567,7 +556,7 @@
   "k8wR7j19Zoo": 2,
   "Q24sdQY1_Tk": 0,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 350,
+  "rkWNpsjlNNw": 351,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 8,
@@ -578,7 +567,7 @@
   "83BGmGgnGDw": 2,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 3,
-  "lPlS7e9NScY": 6,
+  "lPlS7e9NScY": 7,
   "Oq6WUFqmdp0": 2,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 0,
@@ -586,6 +575,6 @@
   "RvWOInQz4NE": 0,
   "CE5Rl4V_BAY": 2,
   "seXIa5UwWT4": 1,
-  "IlpbfVVB1gw": 0
+  "IlpbfVVB1gw": 1
  }
 }
