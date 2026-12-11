@@ -1,116 +1,47 @@
 {
- "generated_at": "2026-12-10T11:48:43.345462Z",
+ "generated_at": "2026-12-11T01:04:51.002732Z",
  "ps5": {
   "now": [
    {
     "kind": "you",
-    "text": "Title check waiting for you: “Recovering from a teammate's mistake in Helldivers 2” (posts Thu 20:00)"
+    "text": "Issue: Sheets read quota hit repeatedly (needs you)"
    },
    {
     "kind": "you",
-    "text": "Issue: Sheets read quota hit repeatedly (needs you)"
+    "text": "Issue: Haiku Comments (needs you)"
    }
   ],
   "today": {
    "posted": [
     {
-     "id": "tip_T200_1_cd35",
-     "title": "Testing the Airburst launcher on enemy packs in Helldivers 2",
-     "game": "Helldivers 2",
-     "at": "2026-12-09T19:41:19.207000Z",
-     "url": "https://youtube.com/shorts/Ory7pmzz17E",
-     "views": 1024,
-     "score": "",
-     "duration": 22,
-     "from": "Green Bugs Are Breaking Helldivers 2 Squads | PS5 4K",
-     "ig": true,
-     "fb_url": "https://www.facebook.com/reel/1165027459788397"
-    },
-    {
-     "id": "TBCnWiMPW8w_03",
-     "title": "Looting a Duke 556 after a melee takedown in GTA 6",
+     "id": "ePh0EqtZRf4_02",
+     "title": "Stealing a Pegassi Infernus from the police lot in GTA 6",
      "game": "GTA 6",
-     "at": "2026-12-09T21:30:39.879000Z",
-     "url": "https://youtube.com/shorts/DJu2psXa-Qo",
-     "views": 421,
-     "score": 74,
-     "duration": 12,
-     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
+     "at": "2026-12-10T21:30:23.041000Z",
+     "url": "https://youtube.com/shorts/HzYEELZ4aNU",
+     "views": 28,
+     "score": 83,
+     "duration": 18,
+     "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
      "ig": true,
-     "fb_url": "https://www.facebook.com/reel/29610666098565083"
-    },
-    {
-     "id": "TBCnWiMPW8w_04",
-     "title": "Sniping a guard near the booth from a rooftop in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-10T07:30:39.882000Z",
-     "url": "https://youtube.com/shorts/mT3BqtNXmfE",
-     "views": 1265,
-     "score": 64,
-     "duration": 12,
-     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
-     "ig": true,
-     "fb_url": ""
+     "fb_url": "https://www.facebook.com/reel/2874474712948811"
     }
    ],
-   "uploads": [
-    {
-     "title": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
-     "game": "GTA 6",
-     "url": "https://youtu.be/BWeiIPRBsX0",
-     "at": "2026-12-10T07:50:58Z",
-     "status": "clipped"
-    }
-   ],
-   "shorts_made": 9,
-   "clipped": [
-    "Green Bugs Are Breaking Helldivers 2 Squads | PS5 4K",
-    "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K"
-   ]
+   "uploads": [],
+   "shorts_made": 0,
+   "clipped": []
   },
   "up_next": [
    {
-    "id": "PcrODRe1Tig_01",
-    "title": "Recovering from a teammate's mistake in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-10T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 78,
-    "duration": 19,
-    "from": "Flamethrower and Shotgun Combo Melts Bugs | Helldivers 2 PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
-   {
     "id": "IveXmflX5oM_02",
     "title": "Biker pack floods the highway as police chase in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-10T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 93,
-    "duration": 26,
-    "from": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "BWeiIPRBsX0_02",
-    "title": "Where to find the Final Chapter Shortstraw Shotgun in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-11T07:30:00Z",
     "url": "",
     "views": null,
     "score": 93,
-    "duration": 16,
-    "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
+    "duration": 26,
+    "from": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -134,14 +65,14 @@
     "title_state": "claude"
    },
    {
-    "id": "BWeiIPRBsX0_08",
-    "title": "Picking a black suit jacket for the look in GTA 6",
+    "id": "BWeiIPRBsX0_02",
+    "title": "Where to find the Final Chapter Shortstraw Shotgun in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-11T21:30:00Z",
     "url": "",
     "views": null,
     "score": 93,
-    "duration": 31,
+    "duration": 16,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
@@ -150,15 +81,15 @@
     "title_state": "claude"
    },
    {
-    "id": "uTLh6sSOSFk_03",
-    "title": "Jason answers Lucia's hole in one with his own in GTA 6",
+    "id": "BWeiIPRBsX0_08",
+    "title": "Picking a black suit jacket for the look in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-12T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 85,
-    "duration": 8,
-    "from": "Jason Answers Lucia's Ace at King Gator | GTA 6 PS5 4K",
+    "score": 93,
+    "duration": 31,
+    "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -180,19 +111,67 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "uTLh6sSOSFk_03",
+    "title": "Jason answers Lucia's hole in one with his own in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-12T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 85,
+    "duration": 8,
+    "from": "Jason Answers Lucia's Ace at King Gator | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "IveXmflX5oM_03",
+    "title": "Everybody still alive?' Billy leads the cop chase in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-13T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 84,
+    "duration": 26,
+    "from": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "83BGmGgnGDw_06",
+    "title": "MD-8 Gas Mines catch our own diver in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-13T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 88,
+    "duration": 13,
+    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
-   "S": 13,
-   "G": 22
+   "S": 14,
+   "G": 23
   },
   "queue": {
-   "total": 113,
+   "total": 111,
    "by_game": {
-    "GTA 6": 73,
-    "Helldivers 2": 40
+    "GTA 6": 72,
+    "Helldivers 2": 39
    },
-   "days_left": 37.7,
+   "days_left": 37.0,
    "per_day": 3
   },
   "videos": [
@@ -283,19 +262,21 @@
     "title": "Sheets read quota hit repeatedly",
     "status": "needs_you",
     "at": "2026-11-25T05:32:06.229Z"
+   },
+   {
+    "id": "ISS-261210190709-dpj",
+    "title": "Haiku Comments",
+    "status": "needs_you",
+    "at": "2026-12-10T19:07:09.147Z"
    }
   ],
   "totals": {
-   "shorts_posted": 106,
-   "shorts_views": 98625,
+   "shorts_posted": 109,
+   "shorts_views": 100695,
    "videos": 55,
-   "video_views": 1669
+   "video_views": 1680
   },
   "per_day": [
-   {
-    "day": "2026-11-27",
-    "posted": 4
-   },
    {
     "day": "2026-11-28",
     "posted": 4
@@ -346,23 +327,27 @@
    },
    {
     "day": "2026-12-10",
-    "posted": 3
+    "posted": 5
+   },
+   {
+    "day": "2026-12-11",
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 106,
-    "views": 98625,
+    "posted": 109,
+    "views": 100695,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 105,
+    "posted": 108,
     "waiting": 0,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 91,
+    "posted": 94,
     "waiting": 7,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
@@ -375,12 +360,25 @@
     "game": "Helldivers 2",
     "at": "2026-12-08T14:30:40.387000Z",
     "url": "https://youtube.com/shorts/u216DqIol1s",
-    "views": 2123,
+    "views": 2128,
     "score": 89,
     "duration": 16,
     "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/1137383292527331"
+   },
+   {
+    "id": "TBCnWiMPW8w_04",
+    "title": "Sniping a guard near the booth from a rooftop in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-10T07:30:39.882000Z",
+    "url": "https://youtube.com/shorts/mT3BqtNXmfE",
+    "views": 1805,
+    "score": 64,
+    "duration": 12,
+    "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": ""
    },
    {
     "id": "9Ly23rGrqTw_06",
@@ -401,7 +399,7 @@
     "game": "GTA 6",
     "at": "2026-12-06T07:30:45.970000Z",
     "url": "https://youtube.com/shorts/LNcQvgERH7A",
-    "views": 1460,
+    "views": 1465,
     "score": 93,
     "duration": 16,
     "from": "Jason and Lucia's Night Drive Through Vice City Streets | GTA 6 PS5 4K",
@@ -414,25 +412,12 @@
     "game": "GTA 6",
     "at": "2026-12-05T21:30:20.407000Z",
     "url": "https://youtube.com/shorts/lT135MrV5Ok",
-    "views": 1450,
+    "views": 1454,
     "score": 94,
     "duration": 12,
     "from": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/2252008762380143"
-   },
-   {
-    "id": "1GtJzNEr6hw_01",
-    "title": "Alerting the gang compound from a roof in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-08T07:30:37.691000Z",
-    "url": "https://youtube.com/shorts/6K5T6jU9QnM",
-    "views": 1362,
-    "score": 87,
-    "duration": 8,
-    "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1526354536023196"
    }
   ],
   "ok": true
@@ -461,7 +446,7 @@
   "lfx64AWbC9s": 429,
   "8I9h6Bq48vY": 696,
   "VNBRgawVmE8": 992,
-  "JY5Gays_MfQ": 661,
+  "JY5Gays_MfQ": 662,
   "Kk_Tzm_5roU": 333,
   "L0panz385uc": 209,
   "Xl5h0OnkN74": 228,
@@ -477,11 +462,11 @@
   "7muW9nuzBqM": 324,
   "G-lFBOoijAE": 37,
   "zgX33pMgAF0": 603,
-  "6_EZFFO1cc0": 663,
+  "6_EZFFO1cc0": 664,
   "xm3TQqlVM2c": 69,
-  "DS9wb5_E3Cc": 1682,
+  "DS9wb5_E3Cc": 1683,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26530,
+  "hFKKqp4URkA": 26537,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -500,17 +485,17 @@
   "zTLAoLn6blo": 1477,
   "25MVUMhaLEc": 1749,
   "i8kqIJiEwe4": 1526,
-  "UYnx9kufBvE": 339,
-  "f-xZGpy8EkE": 599,
-  "4bPgsO2Zt-M": 1150,
-  "zCz5rpqrQTE": 23,
-  "DJu2psXa-Qo": 421,
-  "mT3BqtNXmfE": 1265,
+  "UYnx9kufBvE": 340,
+  "f-xZGpy8EkE": 602,
+  "4bPgsO2Zt-M": 1155,
+  "zCz5rpqrQTE": 24,
+  "DJu2psXa-Qo": 700,
+  "mT3BqtNXmfE": 1805,
   "RTlvJk9OgUA": 1270,
-  "avEK-LPYTC0": 1324,
+  "avEK-LPYTC0": 1339,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
-  "jFU953S7xJ8": 39,
+  "jFU953S7xJ8": 40,
   "Imw0ApNXlCY": 20,
   "6Q4v1WNrlFA": 160,
   "hFHgg8WgA78": 83,
@@ -519,34 +504,37 @@
   "7nSocWH7sz0": 45,
   "7FcgHgp2fxU": 921,
   "F5NfeWwub0E": 11,
-  "KNAcM9F2tUI": 151,
-  "ytX9zD08n-Q": 1121,
-  "ec6hZrtXKmY": 971,
+  "KNAcM9F2tUI": 152,
+  "ytX9zD08n-Q": 1123,
+  "ec6hZrtXKmY": 972,
+  "HzYEELZ4aNU": 28,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1527,
+  "Z6EL8f1oW4w": 1550,
   "yofz293U4d4": 788,
   "cbZhpFzSUxQ": 221,
   "N60lR8pEwhg": 1019,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1367,
-  "5HlOpjFfI7k": 1279,
-  "dNyHcRIoze8": 411,
+  "1OrinF8f9Zo": 936,
+  "5HlOpjFfI7k": 1283,
+  "dNyHcRIoze8": 507,
   "FSGaZmL3Xtk": 974,
   "fSQC8WcUPt0": 1018,
-  "9XUMRuh26s4": 1161,
-  "lT135MrV5Ok": 1450,
-  "u216DqIol1s": 2123,
-  "rEa_Dx0Tztw": 1047,
+  "9XUMRuh26s4": 1164,
+  "lT135MrV5Ok": 1454,
+  "u216DqIol1s": 2128,
+  "rEa_Dx0Tztw": 1054,
   "p2rwGz0V3yo": 1511,
-  "LNcQvgERH7A": 1460,
+  "LNcQvgERH7A": 1465,
   "6K5T6jU9QnM": 1362,
   "TdqGMi3JAOo": 1089,
-  "r38PQ1jw-xU": 1022,
-  "4DhYTNm7syA": 824,
-  "WdhRkS2rK3M": 50,
-  "Ory7pmzz17E": 1024,
+  "r38PQ1jw-xU": 1025,
+  "4DhYTNm7syA": 825,
+  "WdhRkS2rK3M": 52,
+  "Ory7pmzz17E": 1031,
+  "arSHqnqqJY8": 87,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -566,33 +554,33 @@
   "Kpe0srbAOZc": 17,
   "x6tnvdd_BCg": 46,
   "AqVZGcqdjoI": 4,
-  "-3izYF6h_z8": 18,
+  "-3izYF6h_z8": 19,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 58,
+  "p-VmW5hTenM": 59,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
   "lJFbQ-MwiN0": 2,
   "2nHYkY6wCog": 0,
   "k8wR7j19Zoo": 2,
-  "Q24sdQY1_Tk": 0,
+  "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 359,
+  "rkWNpsjlNNw": 360,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
-  "ePh0EqtZRf4": 8,
+  "ePh0EqtZRf4": 10,
   "cQrHJVNURAs": 4,
   "3OAzMSdZzg8": 3,
   "PcrODRe1Tig": 3,
   "9Ly23rGrqTw": 1,
-  "83BGmGgnGDw": 2,
+  "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 3,
-  "lPlS7e9NScY": 7,
-  "Oq6WUFqmdp0": 3,
+  "lPlS7e9NScY": 9,
+  "Oq6WUFqmdp0": 4,
   "1GtJzNEr6hw": 1,
-  "rdvINRSf6G8": 3,
+  "rdvINRSf6G8": 4,
   "uTLh6sSOSFk": 1,
   "RvWOInQz4NE": 0,
   "CE5Rl4V_BAY": 2,
