@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:53:07.209227Z",
+ "generated_at": "2026-12-12T08:35:02.739267Z",
  "ps5": {
   "now": [
    {
@@ -18,121 +18,52 @@
   "today": {
    "posted": [
     {
-     "id": "ePh0EqtZRf4_02",
-     "title": "Stealing a Pegassi Infernus from the police lot in GTA 6",
+     "id": "ZJs8vrVDNwU_01",
+     "title": "Can you get a peacock to pose in GTA 6?",
      "game": "GTA 6",
-     "at": "2026-12-10T21:30:23.041000Z",
-     "url": "https://youtube.com/shorts/HzYEELZ4aNU",
-     "views": 112,
-     "score": 83,
+     "at": "2026-12-11T21:30:33.948000Z",
+     "url": "https://youtube.com/shorts/L4U7flSlD3E",
+     "views": 1241,
+     "score": 96,
      "duration": 18,
-     "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
+     "from": "GTA 6: The prettiest bird in the game",
      "ig": true,
-     "fb_url": "https://www.facebook.com/reel/2874474712948811"
+     "fb_url": "https://www.facebook.com/reel/1533215012047023"
     },
     {
-     "id": "ePh0EqtZRf4_01",
-     "title": "Jumping from a high ledge onto a scissor lift in GTA 6",
+     "id": "kK_QypSUb4g_01",
+     "title": "Following Dr Merle to the flush chamber as Jason in GTA 6",
      "game": "GTA 6",
-     "at": "2026-12-11T07:30:12.990000Z",
-     "url": "https://youtube.com/shorts/vgMIRXE26O4",
-     "views": 515,
-     "score": 78,
-     "duration": 16,
-     "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
-     "ig": true,
+     "at": "2026-12-12T07:30:53.192000Z",
+     "url": "https://youtube.com/shorts/LOrRje4l7Gs",
+     "views": 32,
+     "score": 96,
+     "duration": 28,
+     "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
+     "ig": false,
      "fb_url": ""
     },
     {
-     "id": "tip_T104_1_7c33",
-     "title": "Doing two quiet takedowns in GTA 6",
+     "id": "tip_T289_1_ce6c",
+     "title": "Trying to free a polar bear from a truck in GTA 6",
      "game": "GTA 6",
-     "at": "2026-12-11T11:43:50.739000Z",
-     "url": "https://youtube.com/shorts/1MOogZHRBcs",
-     "views": 1484,
+     "at": "2026-12-12T07:44:39.108000Z",
+     "url": "https://youtube.com/shorts/zHCuZ9-PS7Y",
+     "views": 25,
      "score": "",
-     "duration": 23,
-     "from": "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K",
-     "ig": true,
-     "fb_url": ""
-    },
-    {
-     "id": "9Ly23rGrqTw_03",
-     "title": "Dying to an Eagle after an encampment in Helldivers 2",
-     "game": "Helldivers 2",
-     "at": "2026-12-11T14:30:39.030000Z",
-     "url": "https://youtube.com/shorts/dJk4606s6t0",
-     "views": 92,
-     "score": 89,
-     "duration": 10,
-     "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
-     "ig": true,
+     "duration": 33,
+     "from": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
+     "ig": false,
      "fb_url": ""
     }
    ],
-   "uploads": [
-    {
-     "title": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
-     "game": "GTA 6",
-     "url": "https://youtu.be/kK_QypSUb4g",
-     "at": "2026-12-11T07:33:22Z",
-     "status": "clipped"
-    },
-    {
-     "title": "GTA 6: The prettiest bird in the game",
-     "game": "GTA 6",
-     "url": "https://youtu.be/ZJs8vrVDNwU",
-     "at": "2026-12-11T08:10:34Z",
-     "status": "clipped"
-    },
-    {
-     "title": "Grand Theft Auto VITrying to save the Fox goes wrong.",
-     "game": "GTA 6",
-     "url": "https://youtu.be/Sf4gElOEB1E",
-     "at": "2026-12-11T11:52:13Z",
-     "status": "awaiting_brief"
-    }
-   ],
-   "shorts_made": 8,
+   "uploads": [],
+   "shorts_made": 1,
    "clipped": [
-    "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
-    "GTA 6: The prettiest bird in the game",
-    "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K"
+    "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K"
    ]
   },
   "up_next": [
-   {
-    "id": "ZJs8vrVDNwU_01",
-    "title": "GTA 6: Can you get a peacock to pose in GTA 6?",
-    "game": "GTA 6",
-    "at": "2026-12-11T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 96,
-    "duration": 18,
-    "from": "GTA 6: The prettiest bird in the game",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "kK_QypSUb4g_01",
-    "title": "Jason follows Dr. Merle to the flush chamber in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-12T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 96,
-    "duration": 28,
-    "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "83BGmGgnGDw_05",
     "title": "Hot dropping into an active bug breach in Helldivers 2",
@@ -196,6 +127,54 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "BWeiIPRBsX0_08",
+    "title": "Picking a black suit jacket for the look in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-13T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 93,
+    "duration": 31,
+    "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "kK_QypSUb4g_04",
+    "title": "Dr. Merle gets in the toxic flush chamber in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-14T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 91,
+    "duration": 58,
+    "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "83BGmGgnGDw_03",
+    "title": "Taking down an Impaler with the Eruptor in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-14T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 79,
+    "duration": 12,
+    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
@@ -203,12 +182,12 @@
    "G": 25
   },
   "queue": {
-   "total": 115,
+   "total": 113,
    "by_game": {
-    "GTA 6": 77,
+    "GTA 6": 75,
     "Helldivers 2": 38
    },
-   "days_left": 38.3,
+   "days_left": 37.7,
    "per_day": 3
   },
   "videos": [
@@ -229,7 +208,7 @@
     "at": "2026-12-11T08:10:34Z",
     "status": "clipped",
     "shorts_made": 2,
-    "shorts_posted": "",
+    "shorts_posted": 1,
     "views": 0
    },
    {
@@ -239,7 +218,7 @@
     "at": "2026-12-11T07:33:22Z",
     "status": "clipped",
     "shorts_made": 5,
-    "shorts_posted": "",
+    "shorts_posted": 1,
     "views": 0
    },
    {
@@ -308,16 +287,12 @@
    }
   ],
   "totals": {
-   "shorts_posted": 112,
-   "shorts_views": 103385,
+   "shorts_posted": 115,
+   "shorts_views": 107011,
    "videos": 58,
-   "video_views": 1690
+   "video_views": 1701
   },
   "per_day": [
-   {
-    "day": "2026-11-28",
-    "posted": 4
-   },
    {
     "day": "2026-11-29",
     "posted": 4
@@ -369,22 +344,26 @@
    {
     "day": "2026-12-11",
     "posted": 4
+   },
+   {
+    "day": "2026-12-12",
+    "posted": 3
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 112,
-    "views": 103385,
+    "posted": 115,
+    "views": 107011,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 111,
-    "waiting": 0,
+    "posted": 112,
+    "waiting": 2,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 94,
+    "posted": 97,
     "waiting": 10,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
@@ -392,12 +371,25 @@
   },
   "top_week": [
    {
+    "id": "tip_T104_1_7c33",
+    "title": "Doing two quiet takedowns in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-11T11:43:50.739000Z",
+    "url": "https://youtube.com/shorts/1MOogZHRBcs",
+    "views": 2444,
+    "score": "",
+    "duration": 23,
+    "from": "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1736224814885906"
+   },
+   {
     "id": "9Ly23rGrqTw_01",
     "title": "Dropping napalm airstrikes at extraction in Helldivers 2",
     "game": "Helldivers 2",
     "at": "2026-12-08T14:30:40.387000Z",
     "url": "https://youtube.com/shorts/u216DqIol1s",
-    "views": 2134,
+    "views": 1911,
     "score": 89,
     "duration": 16,
     "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
@@ -410,7 +402,7 @@
     "game": "GTA 6",
     "at": "2026-12-10T07:30:39.882000Z",
     "url": "https://youtube.com/shorts/mT3BqtNXmfE",
-    "views": 1819,
+    "views": 1879,
     "score": 64,
     "duration": 12,
     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
@@ -429,19 +421,6 @@
     "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/1885200582930036"
-   },
-   {
-    "id": "tip_T104_1_7c33",
-    "title": "Doing two quiet takedowns in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-11T11:43:50.739000Z",
-    "url": "https://youtube.com/shorts/1MOogZHRBcs",
-    "views": 1484,
-    "score": "",
-    "duration": 23,
-    "from": "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": ""
    },
    {
     "id": "Oq6WUFqmdp0_03",
@@ -503,7 +482,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1683,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26537,
+  "hFKKqp4URkA": 26538,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -524,12 +503,12 @@
   "i8kqIJiEwe4": 1526,
   "UYnx9kufBvE": 341,
   "f-xZGpy8EkE": 602,
-  "4bPgsO2Zt-M": 1155,
+  "4bPgsO2Zt-M": 1156,
   "zCz5rpqrQTE": 24,
-  "DJu2psXa-Qo": 858,
-  "mT3BqtNXmfE": 1819,
+  "DJu2psXa-Qo": 972,
+  "mT3BqtNXmfE": 1879,
   "RTlvJk9OgUA": 1270,
-  "avEK-LPYTC0": 1343,
+  "avEK-LPYTC0": 1346,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
   "jFU953S7xJ8": 40,
@@ -539,42 +518,45 @@
   "z4xVd8EoXw8": 33,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
-  "7FcgHgp2fxU": 926,
+  "7FcgHgp2fxU": 927,
   "F5NfeWwub0E": 11,
   "KNAcM9F2tUI": 156,
-  "ytX9zD08n-Q": 1123,
+  "ytX9zD08n-Q": 1124,
   "ec6hZrtXKmY": 972,
-  "vgMIRXE26O4": 515,
-  "HzYEELZ4aNU": 112,
+  "vgMIRXE26O4": 750,
+  "HzYEELZ4aNU": 275,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1563,
+  "Z6EL8f1oW4w": 1582,
   "yofz293U4d4": 788,
   "cbZhpFzSUxQ": 222,
-  "N60lR8pEwhg": 1019,
+  "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
-  "OT7MlXo1f_k": 1367,
-  "1OrinF8f9Zo": 1021,
+  "OT7MlXo1f_k": 1368,
+  "1OrinF8f9Zo": 1026,
   "5HlOpjFfI7k": 1284,
-  "dNyHcRIoze8": 605,
-  "FSGaZmL3Xtk": 974,
+  "dNyHcRIoze8": 606,
+  "FSGaZmL3Xtk": 975,
   "fSQC8WcUPt0": 1021,
-  "9XUMRuh26s4": 1166,
-  "lT135MrV5Ok": 1460,
-  "u216DqIol1s": 2134,
-  "dJk4606s6t0": 92,
+  "9XUMRuh26s4": 1167,
+  "lT135MrV5Ok": 1464,
+  "u216DqIol1s": 1911,
+  "dJk4606s6t0": 1020,
   "rEa_Dx0Tztw": 1055,
   "p2rwGz0V3yo": 1511,
   "LNcQvgERH7A": 1466,
-  "6K5T6jU9QnM": 1362,
+  "6K5T6jU9QnM": 1363,
   "TdqGMi3JAOo": 1090,
-  "r38PQ1jw-xU": 1025,
-  "4DhYTNm7syA": 826,
-  "WdhRkS2rK3M": 52,
-  "Ory7pmzz17E": 1042,
-  "arSHqnqqJY8": 184,
-  "1MOogZHRBcs": 1484,
+  "r38PQ1jw-xU": 1028,
+  "4DhYTNm7syA": 825,
+  "WdhRkS2rK3M": 54,
+  "Ory7pmzz17E": 1045,
+  "arSHqnqqJY8": 226,
+  "L4U7flSlD3E": 1241,
+  "1MOogZHRBcs": 2444,
+  "LOrRje4l7Gs": 32,
+  "zHCuZ9-PS7Y": 25,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -597,7 +579,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 59,
+  "p-VmW5hTenM": 61,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -606,7 +588,7 @@
   "k8wR7j19Zoo": 2,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 362,
+  "rkWNpsjlNNw": 367,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 10,
@@ -616,14 +598,14 @@
   "9Ly23rGrqTw": 1,
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
-  "kq3YwzxkAu0": 3,
-  "lPlS7e9NScY": 16,
+  "kq3YwzxkAu0": 4,
+  "lPlS7e9NScY": 18,
   "Oq6WUFqmdp0": 4,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 4,
   "uTLh6sSOSFk": 1,
   "RvWOInQz4NE": 0,
-  "CE5Rl4V_BAY": 2,
+  "CE5Rl4V_BAY": 3,
   "seXIa5UwWT4": 1,
   "IlpbfVVB1gw": 1,
   "JLYPY4fLg3I": 0,
