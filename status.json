@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-12T08:35:02.739267Z",
+ "generated_at": "2026-12-13T00:52:49.130321Z",
  "ps5": {
   "now": [
-   {
-    "kind": "you",
-    "text": "Waiting for your brief on “Grand Theft Auto VITrying to save the Fox goes wrong.”"
-   },
    {
     "kind": "you",
     "text": "Issue: Sheets read quota hit repeatedly (needs you)"
@@ -18,57 +14,45 @@
   "today": {
    "posted": [
     {
-     "id": "ZJs8vrVDNwU_01",
-     "title": "Can you get a peacock to pose in GTA 6?",
+     "id": "IveXmflX5oM_02",
+     "title": "Escaping police with a biker pack on the highway in GTA 6",
      "game": "GTA 6",
-     "at": "2026-12-11T21:30:33.948000Z",
-     "url": "https://youtube.com/shorts/L4U7flSlD3E",
-     "views": 1241,
-     "score": 96,
-     "duration": 18,
-     "from": "GTA 6: The prettiest bird in the game",
+     "at": "2026-12-12T21:30:30.794000Z",
+     "url": "https://youtube.com/shorts/dSeZ0vSgf_8",
+     "views": 474,
+     "score": 93,
+     "duration": 26,
+     "from": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
      "ig": true,
-     "fb_url": "https://www.facebook.com/reel/1533215012047023"
-    },
-    {
-     "id": "kK_QypSUb4g_01",
-     "title": "Following Dr Merle to the flush chamber as Jason in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-12T07:30:53.192000Z",
-     "url": "https://youtube.com/shorts/LOrRje4l7Gs",
-     "views": 32,
-     "score": 96,
-     "duration": 28,
-     "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
-     "ig": false,
-     "fb_url": ""
-    },
-    {
-     "id": "tip_T289_1_ce6c",
-     "title": "Trying to free a polar bear from a truck in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-12T07:44:39.108000Z",
-     "url": "https://youtube.com/shorts/zHCuZ9-PS7Y",
-     "views": 25,
-     "score": "",
-     "duration": 33,
-     "from": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
-     "ig": false,
-     "fb_url": ""
+     "fb_url": "https://www.facebook.com/reel/2162348554373047"
     }
    ],
    "uploads": [],
-   "shorts_made": 1,
-   "clipped": [
-    "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K"
-   ]
+   "shorts_made": 0,
+   "clipped": []
   },
   "up_next": [
+   {
+    "id": "Sf4gElOEB1E_01",
+    "title": "GTA 6: Cops go lethal over a fox rescue in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-13T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 96,
+    "duration": 21,
+    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
    {
     "id": "83BGmGgnGDw_05",
     "title": "Hot dropping into an active bug breach in Helldivers 2",
     "game": "Helldivers 2",
-    "at": "2026-12-12T14:30:00Z",
+    "at": "2026-12-13T14:30:00Z",
     "url": "",
     "views": null,
     "score": 88,
@@ -81,15 +65,15 @@
     "title_state": "claude"
    },
    {
-    "id": "IveXmflX5oM_02",
-    "title": "Biker pack floods the highway as police chase in GTA 6",
+    "id": "Sf4gElOEB1E_02",
+    "title": "GTA 6: Cops on foot, then a stolen sedan in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-12T21:30:00Z",
+    "at": "2026-12-13T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 93,
-    "duration": 26,
-    "from": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
+    "score": 95,
+    "duration": 23,
+    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -97,15 +81,15 @@
     "title_state": "claude"
    },
    {
-    "id": "BWeiIPRBsX0_02",
-    "title": "Where to find the Final Chapter Shortstraw Shotgun in GTA 6",
+    "id": "Sf4gElOEB1E_05",
+    "title": "GTA 6: Bike wreck, then cops call air support in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-13T07:30:00Z",
+    "at": "2026-12-14T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 93,
-    "duration": 16,
-    "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
+    "score": 95,
+    "duration": 21,
+    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -116,7 +100,7 @@
     "id": "83BGmGgnGDw_06",
     "title": "MD-8 Gas Mines catch our own diver in Helldivers 2",
     "game": "Helldivers 2",
-    "at": "2026-12-13T14:30:00Z",
+    "at": "2026-12-14T14:30:00Z",
     "url": "",
     "views": null,
     "score": 88,
@@ -129,15 +113,15 @@
     "title_state": "claude"
    },
    {
-    "id": "BWeiIPRBsX0_08",
-    "title": "Picking a black suit jacket for the look in GTA 6",
+    "id": "Sf4gElOEB1E_04",
+    "title": "GTA 6: 'Aiding and abetting a furry' brings the cops in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-13T21:30:00Z",
+    "at": "2026-12-14T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 93,
-    "duration": 31,
-    "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
+    "score": 94,
+    "duration": 16,
+    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -145,15 +129,15 @@
     "title_state": "claude"
    },
    {
-    "id": "kK_QypSUb4g_04",
-    "title": "Dr. Merle gets in the toxic flush chamber in GTA 6",
+    "id": "BWeiIPRBsX0_02",
+    "title": "Where to find the Final Chapter Shortstraw Shotgun in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-14T07:30:00Z",
+    "at": "2026-12-15T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 91,
-    "duration": 58,
-    "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
+    "score": 93,
+    "duration": 16,
+    "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -164,7 +148,7 @@
     "id": "83BGmGgnGDw_03",
     "title": "Taking down an Impaler with the Eruptor in Helldivers 2",
     "game": "Helldivers 2",
-    "at": "2026-12-14T14:30:00Z",
+    "at": "2026-12-15T14:30:00Z",
     "url": "",
     "views": null,
     "score": 79,
@@ -179,25 +163,25 @@
   ],
   "test": {
    "S": 14,
-   "G": 25
+   "G": 27
   },
   "queue": {
-   "total": 113,
+   "total": 116,
    "by_game": {
-    "GTA 6": 75,
-    "Helldivers 2": 38
+    "GTA 6": 79,
+    "Helldivers 2": 37
    },
-   "days_left": 37.7,
+   "days_left": 38.7,
    "per_day": 3
   },
   "videos": [
    {
-    "title": "Grand Theft Auto VITrying to save the Fox goes wrong.",
+    "title": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
     "game": "GTA 6",
     "url": "https://youtu.be/Sf4gElOEB1E",
     "at": "2026-12-11T11:52:13Z",
-    "status": "awaiting_brief",
-    "shorts_made": "",
+    "status": "clipped",
+    "shorts_made": 5,
     "shorts_posted": "",
     "views": 0
    },
@@ -248,7 +232,7 @@
     "at": "2026-12-09T11:21:01Z",
     "status": "clipped",
     "shorts_made": 6,
-    "shorts_posted": "",
+    "shorts_posted": 1,
     "views": 1
    },
    {
@@ -287,16 +271,12 @@
    }
   ],
   "totals": {
-   "shorts_posted": 115,
-   "shorts_views": 107011,
+   "shorts_posted": 117,
+   "shorts_views": 111665,
    "videos": 58,
-   "video_views": 1701
+   "video_views": 1707
   },
   "per_day": [
-   {
-    "day": "2026-11-29",
-    "posted": 4
-   },
    {
     "day": "2026-11-30",
     "posted": 3
@@ -347,24 +327,28 @@
    },
    {
     "day": "2026-12-12",
-    "posted": 3
+    "posted": 4
+   },
+   {
+    "day": "2026-12-13",
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 115,
-    "views": 107011,
+    "posted": 117,
+    "views": 111665,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 112,
-    "waiting": 2,
+    "posted": 116,
+    "waiting": 0,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 97,
-    "waiting": 10,
+    "posted": 100,
+    "waiting": 9,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -376,7 +360,7 @@
     "game": "GTA 6",
     "at": "2026-12-11T11:43:50.739000Z",
     "url": "https://youtube.com/shorts/1MOogZHRBcs",
-    "views": 2444,
+    "views": 2962,
     "score": "",
     "duration": 23,
     "from": "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K",
@@ -389,7 +373,7 @@
     "game": "Helldivers 2",
     "at": "2026-12-08T14:30:40.387000Z",
     "url": "https://youtube.com/shorts/u216DqIol1s",
-    "views": 1911,
+    "views": 1912,
     "score": 89,
     "duration": 16,
     "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
@@ -402,25 +386,12 @@
     "game": "GTA 6",
     "at": "2026-12-10T07:30:39.882000Z",
     "url": "https://youtube.com/shorts/mT3BqtNXmfE",
-    "views": 1879,
+    "views": 1880,
     "score": 64,
     "duration": 12,
     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
     "ig": true,
     "fb_url": ""
-   },
-   {
-    "id": "9Ly23rGrqTw_06",
-    "title": "Can an Airburst rocket clear a city street in Helldivers 2?",
-    "game": "Helldivers 2",
-    "at": "2026-12-05T14:30:20.976000Z",
-    "url": "https://youtube.com/shorts/p2rwGz0V3yo",
-    "views": 1511,
-    "score": 95,
-    "duration": 10,
-    "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1885200582930036"
    },
    {
     "id": "Oq6WUFqmdp0_03",
@@ -434,6 +405,19 @@
     "from": "Jason and Lucia's Night Drive Through Vice City Streets | GTA 6 PS5 4K",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/1676346607607330"
+   },
+   {
+    "id": "tip_T289_1_ce6c",
+    "title": "Trying to free a polar bear from a truck in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-12T07:44:39.108000Z",
+    "url": "https://youtube.com/shorts/zHCuZ9-PS7Y",
+    "views": 1452,
+    "score": "",
+    "duration": 33,
+    "from": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/2348181902582744"
    }
   ],
   "ok": true
@@ -478,11 +462,11 @@
   "7muW9nuzBqM": 324,
   "G-lFBOoijAE": 37,
   "zgX33pMgAF0": 603,
-  "6_EZFFO1cc0": 664,
+  "6_EZFFO1cc0": 666,
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1683,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26538,
+  "hFKKqp4URkA": 26543,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -505,10 +489,10 @@
   "f-xZGpy8EkE": 602,
   "4bPgsO2Zt-M": 1156,
   "zCz5rpqrQTE": 24,
-  "DJu2psXa-Qo": 972,
-  "mT3BqtNXmfE": 1879,
+  "DJu2psXa-Qo": 980,
+  "mT3BqtNXmfE": 1880,
   "RTlvJk9OgUA": 1270,
-  "avEK-LPYTC0": 1346,
+  "avEK-LPYTC0": 1349,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
   "jFU953S7xJ8": 40,
@@ -520,43 +504,45 @@
   "7nSocWH7sz0": 45,
   "7FcgHgp2fxU": 927,
   "F5NfeWwub0E": 11,
-  "KNAcM9F2tUI": 156,
+  "KNAcM9F2tUI": 157,
   "ytX9zD08n-Q": 1124,
   "ec6hZrtXKmY": 972,
-  "vgMIRXE26O4": 750,
-  "HzYEELZ4aNU": 275,
+  "vgMIRXE26O4": 887,
+  "HzYEELZ4aNU": 483,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1582,
+  "Z6EL8f1oW4w": 1605,
   "yofz293U4d4": 788,
   "cbZhpFzSUxQ": 222,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
-  "OT7MlXo1f_k": 1368,
+  "OT7MlXo1f_k": 1370,
   "1OrinF8f9Zo": 1026,
+  "QOBskqEdGVM": 293,
   "5HlOpjFfI7k": 1284,
-  "dNyHcRIoze8": 606,
+  "dNyHcRIoze8": 605,
   "FSGaZmL3Xtk": 975,
   "fSQC8WcUPt0": 1021,
   "9XUMRuh26s4": 1167,
-  "lT135MrV5Ok": 1464,
-  "u216DqIol1s": 1911,
-  "dJk4606s6t0": 1020,
-  "rEa_Dx0Tztw": 1055,
+  "lT135MrV5Ok": 1466,
+  "u216DqIol1s": 1912,
+  "dJk4606s6t0": 1273,
+  "rEa_Dx0Tztw": 1057,
   "p2rwGz0V3yo": 1511,
   "LNcQvgERH7A": 1466,
-  "6K5T6jU9QnM": 1363,
+  "6K5T6jU9QnM": 1364,
   "TdqGMi3JAOo": 1090,
-  "r38PQ1jw-xU": 1028,
+  "r38PQ1jw-xU": 1029,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 54,
-  "Ory7pmzz17E": 1045,
-  "arSHqnqqJY8": 226,
-  "L4U7flSlD3E": 1241,
-  "1MOogZHRBcs": 2444,
-  "LOrRje4l7Gs": 32,
-  "zHCuZ9-PS7Y": 25,
+  "dSeZ0vSgf_8": 474,
+  "Ory7pmzz17E": 1047,
+  "arSHqnqqJY8": 303,
+  "L4U7flSlD3E": 1366,
+  "1MOogZHRBcs": 2962,
+  "LOrRje4l7Gs": 1121,
+  "zHCuZ9-PS7Y": 1452,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -579,7 +565,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 61,
+  "p-VmW5hTenM": 62,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -588,7 +574,7 @@
   "k8wR7j19Zoo": 2,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 367,
+  "rkWNpsjlNNw": 370,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 10,
@@ -599,14 +585,14 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 18,
+  "lPlS7e9NScY": 19,
   "Oq6WUFqmdp0": 4,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 4,
   "uTLh6sSOSFk": 1,
   "RvWOInQz4NE": 0,
   "CE5Rl4V_BAY": 3,
-  "seXIa5UwWT4": 1,
+  "seXIa5UwWT4": 2,
   "IlpbfVVB1gw": 1,
   "JLYPY4fLg3I": 0,
   "IveXmflX5oM": 1,
