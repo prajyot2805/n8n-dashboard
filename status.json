@@ -1,93 +1,58 @@
 {
- "generated_at": "2026-12-14T05:13:02.770422Z",
+ "generated_at": "2026-12-14T23:08:07.312563Z",
  "ps5": {
   "now": [
    {
     "kind": "you",
-    "text": "Title check waiting for you: “Driving a stolen '98 Burrito out of a gang hideout in GTA 6” (posts Mon 13:00)"
+    "text": "Title check waiting for you: “Airburst Rocket Launcher vs Illuminate horde in Helldivers 2” (posts Mon 20:00)"
    },
    {
     "kind": "you",
-    "text": "Issue: Sheets read quota hit repeatedly (needs you)"
+    "text": "Issue: Tips Auth (needs you)"
    },
    {
     "kind": "you",
-    "text": "Issue: Haiku Comments (needs you)"
+    "text": "Issue: Tips Auth (needs claude)"
+   },
+   {
+    "kind": "you",
+    "text": "Issue: Tips Auth (needs you)"
+   },
+   {
+    "kind": "you",
+    "text": "Issue: Cross Post (needs claude)"
+   },
+   {
+    "kind": "work",
+    "text": "Issue: Analyst (retry wait)"
    }
   ],
   "today": {
    "posted": [
     {
-     "id": "1GtJzNEr6hw_02",
-     "title": "Stowing a $9,480 stash bag in a Declasse Burrito in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-13T21:30:14.860000Z",
-     "url": "https://youtube.com/shorts/xCIRmOD14Zw",
-     "views": 1113,
-     "score": 75,
-     "duration": 8,
-     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
-     "ig": true,
-     "fb_url": "https://www.facebook.com/reel/1717936803245300"
-    },
-    {
-     "id": "tip_T227_1_d9c1",
-     "title": "Melting bug swarms at close range in Helldivers 2",
+     "id": "83BGmGgnGDw_03",
+     "title": "Taking down an Impaler with the Eruptor in Helldivers 2",
      "game": "Helldivers 2",
-     "at": "2026-12-13T23:48:35.666000Z",
-     "url": "https://youtube.com/shorts/Ud4gfBsuolI",
-     "views": 24,
-     "score": "",
-     "duration": 20,
-     "from": "Flamethrower and Shotgun Combo Melts Bugs | Helldivers 2 PS5",
+     "at": "2026-12-14T21:30:13.502000Z",
+     "url": "https://youtube.com/shorts/RURTH18j2KM",
+     "views": 66,
+     "score": 79,
+     "duration": 12,
+     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
      "ig": true,
-     "fb_url": ""
+     "fb_url": "https://www.facebook.com/reel/1018679694638872"
     }
    ],
    "uploads": [],
-   "shorts_made": 1,
-   "clipped": [
-    "Flamethrower and Shotgun Combo Melts Bugs | Helldivers 2 PS5"
-   ]
+   "shorts_made": 0,
+   "clipped": []
   },
   "up_next": [
-   {
-    "id": "1GtJzNEr6hw_03",
-    "title": "Driving a stolen '98 Burrito out of a gang hideout in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-14T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 75,
-    "duration": 30,
-    "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
-   {
-    "id": "83BGmGgnGDw_05",
-    "title": "Hot dropping into an active bug breach in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-14T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 88,
-    "duration": 24,
-    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "Sf4gElOEB1E_02",
     "title": "GTA 6: Cops on foot, then a stolen sedan in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-14T21:30:00Z",
+    "at": "2026-12-15T07:30:00Z",
     "url": "",
     "views": null,
     "score": 95,
@@ -103,7 +68,7 @@
     "id": "Sf4gElOEB1E_05",
     "title": "GTA 6: Bike wreck, then cops call air support in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-15T07:30:00Z",
+    "at": "2026-12-15T14:30:00Z",
     "url": "",
     "views": null,
     "score": 95,
@@ -116,14 +81,14 @@
     "title_state": "claude"
    },
    {
-    "id": "83BGmGgnGDw_06",
-    "title": "MD-8 Gas Mines catch our own diver in Helldivers 2",
+    "id": "83BGmGgnGDw_05",
+    "title": "Hot dropping into an active bug breach in Helldivers 2",
     "game": "Helldivers 2",
-    "at": "2026-12-15T14:30:00Z",
+    "at": "2026-12-15T21:30:00Z",
     "url": "",
     "views": null,
     "score": 88,
-    "duration": 13,
+    "duration": 24,
     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
     "ig": false,
     "fb_url": "",
@@ -135,7 +100,7 @@
     "id": "Sf4gElOEB1E_04",
     "title": "GTA 6: 'Aiding and abetting a furry' brings the cops in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-15T21:30:00Z",
+    "at": "2026-12-16T07:30:00Z",
     "url": "",
     "views": null,
     "score": 94,
@@ -148,14 +113,14 @@
     "title_state": "claude"
    },
    {
-    "id": "BWeiIPRBsX0_02",
-    "title": "Where to find the Final Chapter Shortstraw Shotgun in GTA 6",
+    "id": "BWeiIPRBsX0_08",
+    "title": "Picking a black suit jacket for the look in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-16T07:30:00Z",
+    "at": "2026-12-16T14:30:00Z",
     "url": "",
     "views": null,
     "score": 93,
-    "duration": 16,
+    "duration": 31,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
@@ -164,15 +129,47 @@
     "title_state": "claude"
    },
    {
-    "id": "83BGmGgnGDw_03",
-    "title": "Taking down an Impaler with the Eruptor in Helldivers 2",
+    "id": "83BGmGgnGDw_06",
+    "title": "MD-8 Gas Mines catch our own diver in Helldivers 2",
     "game": "Helldivers 2",
-    "at": "2026-12-16T14:30:00Z",
+    "at": "2026-12-16T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 79,
-    "duration": 12,
+    "score": 88,
+    "duration": 13,
     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "kK_QypSUb4g_03",
+    "title": "Dr. Merle says every flush goes to the sewage plant in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-17T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 86,
+    "duration": 37,
+    "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "uTLh6sSOSFk_03",
+    "title": "Jason answers Lucia's hole in one with his own in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-17T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 85,
+    "duration": 8,
+    "from": "Jason Answers Lucia's Ace at King Gator | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -182,15 +179,15 @@
   ],
   "test": {
    "S": 15,
-   "G": 28
+   "G": 31
   },
   "queue": {
-   "total": 113,
+   "total": 110,
    "by_game": {
-    "GTA 6": 76,
-    "Helldivers 2": 37
+    "GTA 6": 74,
+    "Helldivers 2": 36
    },
-   "days_left": 37.7,
+   "days_left": 36.7,
    "per_day": 3
   },
   "videos": [
@@ -231,7 +228,7 @@
     "at": "2026-12-10T07:50:58Z",
     "status": "clipped",
     "shorts_made": 8,
-    "shorts_posted": "",
+    "shorts_posted": 1,
     "views": 3
    },
    {
@@ -277,29 +274,43 @@
   ],
   "issues": [
    {
-    "id": "ISS-261125053206-scz",
-    "title": "Sheets read quota hit repeatedly",
+    "id": "ISS-261122145502-50q",
+    "title": "Tips Auth",
     "status": "needs_you",
-    "at": "2026-11-25T05:32:06.229Z"
+    "at": "2026-11-22T14:55:02.699Z"
    },
    {
-    "id": "ISS-261210190709-dpj",
-    "title": "Haiku Comments",
+    "id": "ISS-261122145503-lqt",
+    "title": "Tips Auth",
+    "status": "needs_claude",
+    "at": "2026-11-22T14:55:03.387Z"
+   },
+   {
+    "id": "ISS-261214143040-ysv",
+    "title": "Tips Auth",
     "status": "needs_you",
-    "at": "2026-12-10T19:07:09.147Z"
+    "at": "2026-12-14T14:30:40.836Z"
+   },
+   {
+    "id": "ISS-261214145448-qpn",
+    "title": "Cross Post",
+    "status": "needs_claude",
+    "at": "2026-12-14T14:54:48.217Z"
+   },
+   {
+    "id": "ISS-261214203218-a49",
+    "title": "Analyst",
+    "status": "retry_wait",
+    "at": "2026-12-14T20:32:18.563Z"
    }
   ],
   "totals": {
-   "shorts_posted": 122,
-   "shorts_views": 117866,
+   "shorts_posted": 125,
+   "shorts_views": 120041,
    "videos": 58,
-   "video_views": 1733
+   "video_views": 1739
   },
   "per_day": [
-   {
-    "day": "2026-12-01",
-    "posted": 3
-   },
    {
     "day": "2026-12-02",
     "posted": 3
@@ -350,24 +361,28 @@
    },
    {
     "day": "2026-12-14",
-    "posted": 2
+    "posted": 4
+   },
+   {
+    "day": "2026-12-15",
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 122,
-    "views": 117866,
+    "posted": 125,
+    "views": 120041,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 121,
+    "posted": 124,
     "waiting": 0,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 103,
-    "waiting": 11,
+    "posted": 107,
+    "waiting": 10,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -379,7 +394,7 @@
     "game": "GTA 6",
     "at": "2026-12-11T11:43:50.739000Z",
     "url": "https://youtube.com/shorts/1MOogZHRBcs",
-    "views": 3207,
+    "views": 3229,
     "score": "",
     "duration": 23,
     "from": "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K",
@@ -405,7 +420,7 @@
     "game": "GTA 6",
     "at": "2026-12-10T07:30:39.882000Z",
     "url": "https://youtube.com/shorts/mT3BqtNXmfE",
-    "views": 1882,
+    "views": 1884,
     "score": 64,
     "duration": 12,
     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
@@ -413,30 +428,30 @@
     "fb_url": ""
    },
    {
-    "id": "tip_T289_1_ce6c",
-    "title": "Trying to free a polar bear from a truck in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-12T07:44:39.108000Z",
-    "url": "https://youtube.com/shorts/zHCuZ9-PS7Y",
-    "views": 1517,
-    "score": "",
-    "duration": 33,
-    "from": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/2348181902582744"
-   },
-   {
     "id": "ZJs8vrVDNwU_01",
     "title": "Can you get a peacock to pose in GTA 6?",
     "game": "GTA 6",
     "at": "2026-12-11T21:30:33.948000Z",
     "url": "https://youtube.com/shorts/L4U7flSlD3E",
-    "views": 1455,
+    "views": 1533,
     "score": 96,
     "duration": 18,
     "from": "GTA 6: The prettiest bird in the game",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/1533215012047023"
+   },
+   {
+    "id": "tip_T289_1_ce6c",
+    "title": "Trying to free a polar bear from a truck in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-12T07:44:39.108000Z",
+    "url": "https://youtube.com/shorts/zHCuZ9-PS7Y",
+    "views": 1521,
+    "score": "",
+    "duration": 33,
+    "from": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/2348181902582744"
    }
   ],
   "ok": true
@@ -463,10 +478,10 @@
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
   "lfx64AWbC9s": 429,
-  "8I9h6Bq48vY": 696,
+  "8I9h6Bq48vY": 697,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 662,
-  "Kk_Tzm_5roU": 333,
+  "Kk_Tzm_5roU": 334,
   "L0panz385uc": 209,
   "Xl5h0OnkN74": 228,
   "2-wNg1d5mvU": 1142,
@@ -475,7 +490,7 @@
   "caSyk-Vxkas": 47,
   "qhqnLjrGDJs": 35,
   "d2dqCcDgHDo": 1047,
-  "CdoYaivQ-6g": 288,
+  "CdoYaivQ-6g": 289,
   "TMISUcXKju0": 280,
   "ZUnaB_uRHbw": 268,
   "7muW9nuzBqM": 324,
@@ -485,7 +500,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1684,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26544,
+  "hFKKqp4URkA": 26548,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -508,8 +523,8 @@
   "f-xZGpy8EkE": 608,
   "4bPgsO2Zt-M": 1156,
   "zCz5rpqrQTE": 24,
-  "DJu2psXa-Qo": 1001,
-  "mT3BqtNXmfE": 1882,
+  "DJu2psXa-Qo": 1003,
+  "mT3BqtNXmfE": 1884,
   "RTlvJk9OgUA": 1270,
   "avEK-LPYTC0": 1357,
   "iha4C0HZ4Nk": 401,
@@ -526,47 +541,50 @@
   "KNAcM9F2tUI": 157,
   "ytX9zD08n-Q": 1124,
   "ec6hZrtXKmY": 972,
-  "vgMIRXE26O4": 1004,
-  "HzYEELZ4aNU": 484,
+  "vgMIRXE26O4": 1006,
+  "HzYEELZ4aNU": 487,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1637,
+  "Z6EL8f1oW4w": 1655,
   "yofz293U4d4": 788,
   "cbZhpFzSUxQ": 222,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
-  "OT7MlXo1f_k": 1370,
+  "OT7MlXo1f_k": 1371,
   "1OrinF8f9Zo": 1026,
-  "QOBskqEdGVM": 951,
-  "5HlOpjFfI7k": 1284,
-  "dNyHcRIoze8": 605,
+  "QOBskqEdGVM": 1029,
+  "5HlOpjFfI7k": 1287,
+  "dNyHcRIoze8": 606,
   "FSGaZmL3Xtk": 975,
-  "sbtLsV8C7oA": 52,
+  "sbtLsV8C7oA": 87,
   "fSQC8WcUPt0": 1021,
-  "9XUMRuh26s4": 1168,
-  "lT135MrV5Ok": 1470,
+  "9XUMRuh26s4": 1170,
+  "lT135MrV5Ok": 1473,
   "u216DqIol1s": 1913,
-  "dJk4606s6t0": 1357,
-  "rEa_Dx0Tztw": 1058,
+  "dJk4606s6t0": 1373,
+  "rEa_Dx0Tztw": 1099,
   "p2rwGz0V3yo": 1511,
+  "RURTH18j2KM": 66,
   "LNcQvgERH7A": 1474,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1113,
+  "xCIRmOD14Zw": 1195,
+  "DMNXpEA9Ong": 224,
   "TdqGMi3JAOo": 1093,
-  "r38PQ1jw-xU": 1029,
+  "r38PQ1jw-xU": 1030,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 57,
-  "dSeZ0vSgf_8": 1329,
-  "Ory7pmzz17E": 1050,
-  "arSHqnqqJY8": 310,
-  "L4U7flSlD3E": 1455,
-  "1MOogZHRBcs": 3207,
-  "LOrRje4l7Gs": 1378,
-  "zHCuZ9-PS7Y": 1517,
+  "dSeZ0vSgf_8": 1342,
+  "Ory7pmzz17E": 1052,
+  "e7VKgfrG92Q": 1246,
+  "arSHqnqqJY8": 312,
+  "L4U7flSlD3E": 1533,
+  "1MOogZHRBcs": 3229,
+  "LOrRje4l7Gs": 1431,
+  "zHCuZ9-PS7Y": 1521,
   "MdmQaeovQ9k": 1081,
-  "6TUwJzOw9xo": 1454,
-  "Ud4gfBsuolI": 24,
+  "6TUwJzOw9xo": 1480,
+  "Ud4gfBsuolI": 166,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -598,7 +616,7 @@
   "k8wR7j19Zoo": 3,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 375,
+  "rkWNpsjlNNw": 377,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 10,
@@ -609,7 +627,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 29,
+  "lPlS7e9NScY": 33,
   "Oq6WUFqmdp0": 4,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 4,
