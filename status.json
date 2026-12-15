@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:08:07.312563Z",
+ "generated_at": "2026-12-15T16:56:15.520234Z",
  "ps5": {
   "now": [
    {
@@ -12,7 +12,7 @@
    },
    {
     "kind": "you",
-    "text": "Issue: Tips Auth (needs claude)"
+    "text": "Issue: Tips Auth (needs you)"
    },
    {
     "kind": "you",
@@ -23,8 +23,12 @@
     "text": "Issue: Cross Post (needs claude)"
    },
    {
+    "kind": "you",
+    "text": "Issue: Analyst (needs claude)"
+   },
+   {
     "kind": "work",
-    "text": "Issue: Analyst (retry wait)"
+    "text": "Issue: Cross Post (retry wait)"
    }
   ],
   "today": {
@@ -35,12 +39,38 @@
      "game": "Helldivers 2",
      "at": "2026-12-14T21:30:13.502000Z",
      "url": "https://youtube.com/shorts/RURTH18j2KM",
-     "views": 66,
+     "views": 734,
      "score": 79,
      "duration": 12,
      "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
      "ig": true,
      "fb_url": "https://www.facebook.com/reel/1018679694638872"
+    },
+    {
+     "id": "BWeiIPRBsX0_08",
+     "title": "Picking a black suit jacket for the look in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-15T07:30:14.245000Z",
+     "url": "https://youtube.com/shorts/WJAUihX7jqo",
+     "views": 209,
+     "score": 93,
+     "duration": 31,
+     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": ""
+    },
+    {
+     "id": "3OAzMSdZzg8_04",
+     "title": "Planning a highway escape from cops in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-15T14:30:16.879000Z",
+     "url": "https://youtube.com/shorts/VZf0L6Ij4bU",
+     "views": 28,
+     "score": 83,
+     "duration": 32,
+     "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+     "ig": false,
+     "fb_url": ""
     }
    ],
    "uploads": [],
@@ -48,38 +78,6 @@
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "Sf4gElOEB1E_02",
-    "title": "GTA 6: Cops on foot, then a stolen sedan in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-15T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 95,
-    "duration": 23,
-    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "Sf4gElOEB1E_05",
-    "title": "GTA 6: Bike wreck, then cops call air support in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-15T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 95,
-    "duration": 21,
-    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "83BGmGgnGDw_05",
     "title": "Hot dropping into an active bug breach in Helldivers 2",
@@ -97,14 +95,14 @@
     "title_state": "claude"
    },
    {
-    "id": "Sf4gElOEB1E_04",
-    "title": "GTA 6: 'Aiding and abetting a furry' brings the cops in GTA 6",
+    "id": "Sf4gElOEB1E_02",
+    "title": "GTA 6: Cops on foot, then a stolen sedan in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-16T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 94,
-    "duration": 16,
+    "score": 95,
+    "duration": 23,
     "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
@@ -113,15 +111,15 @@
     "title_state": "claude"
    },
    {
-    "id": "BWeiIPRBsX0_08",
-    "title": "Picking a black suit jacket for the look in GTA 6",
+    "id": "Sf4gElOEB1E_05",
+    "title": "GTA 6: Bike wreck, then cops call air support in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-16T14:30:00Z",
     "url": "",
     "views": null,
-    "score": 93,
-    "duration": 31,
-    "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
+    "score": 95,
+    "duration": 21,
+    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -145,10 +143,26 @@
     "title_state": "claude"
    },
    {
+    "id": "Sf4gElOEB1E_04",
+    "title": "GTA 6: 'Aiding and abetting a furry' brings the cops in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-17T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 94,
+    "duration": 16,
+    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
     "id": "kK_QypSUb4g_03",
     "title": "Dr. Merle says every flush goes to the sewage plant in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-17T07:30:00Z",
+    "at": "2026-12-17T14:30:00Z",
     "url": "",
     "views": null,
     "score": 86,
@@ -159,35 +173,19 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
-   },
-   {
-    "id": "uTLh6sSOSFk_03",
-    "title": "Jason answers Lucia's hole in one with his own in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-17T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 85,
-    "duration": 8,
-    "from": "Jason Answers Lucia's Ace at King Gator | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
    }
   ],
   "test": {
-   "S": 15,
+   "S": 17,
    "G": 31
   },
   "queue": {
-   "total": 110,
+   "total": 108,
    "by_game": {
-    "GTA 6": 74,
+    "GTA 6": 72,
     "Helldivers 2": 36
    },
-   "days_left": 36.7,
+   "days_left": 36.0,
    "per_day": 3
   },
   "videos": [
@@ -228,7 +226,7 @@
     "at": "2026-12-10T07:50:58Z",
     "status": "clipped",
     "shorts_made": 8,
-    "shorts_posted": 1,
+    "shorts_posted": 2,
     "views": 3
    },
    {
@@ -282,7 +280,7 @@
    {
     "id": "ISS-261122145503-lqt",
     "title": "Tips Auth",
-    "status": "needs_claude",
+    "status": "needs_you",
     "at": "2026-11-22T14:55:03.387Z"
    },
    {
@@ -300,15 +298,21 @@
    {
     "id": "ISS-261214203218-a49",
     "title": "Analyst",
-    "status": "retry_wait",
+    "status": "needs_claude",
     "at": "2026-12-14T20:32:18.563Z"
+   },
+   {
+    "id": "ISS-261215145445-ba1",
+    "title": "Cross Post",
+    "status": "retry_wait",
+    "at": "2026-12-15T14:54:45.819Z"
    }
   ],
   "totals": {
-   "shorts_posted": 125,
-   "shorts_views": 120041,
+   "shorts_posted": 127,
+   "shorts_views": 121512,
    "videos": 58,
-   "video_views": 1739
+   "video_views": 1743
   },
   "per_day": [
    {
@@ -365,24 +369,24 @@
    },
    {
     "day": "2026-12-15",
-    "posted": 1
+    "posted": 3
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 125,
-    "views": 120041,
+    "posted": 127,
+    "views": 121512,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 124,
-    "waiting": 0,
+    "posted": 125,
+    "waiting": 1,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 107,
-    "waiting": 10,
+    "waiting": 12,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -394,7 +398,7 @@
     "game": "GTA 6",
     "at": "2026-12-11T11:43:50.739000Z",
     "url": "https://youtube.com/shorts/1MOogZHRBcs",
-    "views": 3229,
+    "views": 3232,
     "score": "",
     "duration": 23,
     "from": "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K",
@@ -402,25 +406,12 @@
     "fb_url": "https://www.facebook.com/reel/1736224814885906"
    },
    {
-    "id": "9Ly23rGrqTw_01",
-    "title": "Dropping napalm airstrikes at extraction in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-08T14:30:40.387000Z",
-    "url": "https://youtube.com/shorts/u216DqIol1s",
-    "views": 1913,
-    "score": 89,
-    "duration": 16,
-    "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1137383292527331"
-   },
-   {
     "id": "TBCnWiMPW8w_04",
     "title": "Sniping a guard near the booth from a rooftop in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-10T07:30:39.882000Z",
     "url": "https://youtube.com/shorts/mT3BqtNXmfE",
-    "views": 1884,
+    "views": 1886,
     "score": 64,
     "duration": 12,
     "from": "Stealth Failed, But the Cash Robbery Paid | GTA 6 PS5 4K",
@@ -433,7 +424,7 @@
     "game": "GTA 6",
     "at": "2026-12-11T21:30:33.948000Z",
     "url": "https://youtube.com/shorts/L4U7flSlD3E",
-    "views": 1533,
+    "views": 1566,
     "score": 96,
     "duration": 18,
     "from": "GTA 6: The prettiest bird in the game",
@@ -446,12 +437,25 @@
     "game": "GTA 6",
     "at": "2026-12-12T07:44:39.108000Z",
     "url": "https://youtube.com/shorts/zHCuZ9-PS7Y",
-    "views": 1521,
+    "views": 1525,
     "score": "",
     "duration": 33,
     "from": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/2348181902582744"
+   },
+   {
+    "id": "tip_T7_1_1a9f",
+    "title": "Taking a kayak down a waterfall in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-13T03:46:05.293000Z",
+    "url": "https://youtube.com/shorts/6TUwJzOw9xo",
+    "views": 1492,
+    "score": "",
+    "duration": 20,
+    "from": "Mount Kalaga Waterfalls Are Made for Kayaks | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": ""
    }
   ],
   "ok": true
@@ -478,7 +482,7 @@
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
   "lfx64AWbC9s": 429,
-  "8I9h6Bq48vY": 697,
+  "8I9h6Bq48vY": 699,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 662,
   "Kk_Tzm_5roU": 334,
@@ -500,7 +504,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1684,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26548,
+  "hFKKqp4URkA": 26550,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -519,12 +523,12 @@
   "zTLAoLn6blo": 1477,
   "25MVUMhaLEc": 1749,
   "i8kqIJiEwe4": 1526,
-  "UYnx9kufBvE": 341,
-  "f-xZGpy8EkE": 608,
+  "UYnx9kufBvE": 343,
+  "f-xZGpy8EkE": 610,
   "4bPgsO2Zt-M": 1156,
   "zCz5rpqrQTE": 24,
-  "DJu2psXa-Qo": 1003,
-  "mT3BqtNXmfE": 1884,
+  "DJu2psXa-Qo": 1006,
+  "mT3BqtNXmfE": 1886,
   "RTlvJk9OgUA": 1270,
   "avEK-LPYTC0": 1357,
   "iha4C0HZ4Nk": 401,
@@ -541,50 +545,52 @@
   "KNAcM9F2tUI": 157,
   "ytX9zD08n-Q": 1124,
   "ec6hZrtXKmY": 972,
-  "vgMIRXE26O4": 1006,
-  "HzYEELZ4aNU": 487,
+  "vgMIRXE26O4": 1009,
+  "HzYEELZ4aNU": 488,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1655,
-  "yofz293U4d4": 788,
+  "Z6EL8f1oW4w": 1692,
+  "yofz293U4d4": 789,
+  "VZf0L6Ij4bU": 28,
   "cbZhpFzSUxQ": 222,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1371,
   "1OrinF8f9Zo": 1026,
-  "QOBskqEdGVM": 1029,
+  "QOBskqEdGVM": 1035,
   "5HlOpjFfI7k": 1287,
-  "dNyHcRIoze8": 606,
+  "dNyHcRIoze8": 608,
   "FSGaZmL3Xtk": 975,
-  "sbtLsV8C7oA": 87,
+  "sbtLsV8C7oA": 109,
   "fSQC8WcUPt0": 1021,
-  "9XUMRuh26s4": 1170,
-  "lT135MrV5Ok": 1473,
-  "u216DqIol1s": 1913,
+  "9XUMRuh26s4": 1172,
+  "lT135MrV5Ok": 1474,
+  "u216DqIol1s": 1914,
   "dJk4606s6t0": 1373,
-  "rEa_Dx0Tztw": 1099,
+  "rEa_Dx0Tztw": 1101,
   "p2rwGz0V3yo": 1511,
-  "RURTH18j2KM": 66,
-  "LNcQvgERH7A": 1474,
+  "RURTH18j2KM": 734,
+  "LNcQvgERH7A": 1475,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1195,
-  "DMNXpEA9Ong": 224,
+  "xCIRmOD14Zw": 1216,
+  "DMNXpEA9Ong": 303,
   "TdqGMi3JAOo": 1093,
-  "r38PQ1jw-xU": 1030,
+  "r38PQ1jw-xU": 1031,
   "4DhYTNm7syA": 825,
-  "WdhRkS2rK3M": 57,
-  "dSeZ0vSgf_8": 1342,
-  "Ory7pmzz17E": 1052,
-  "e7VKgfrG92Q": 1246,
-  "arSHqnqqJY8": 312,
-  "L4U7flSlD3E": 1533,
-  "1MOogZHRBcs": 3229,
-  "LOrRje4l7Gs": 1431,
-  "zHCuZ9-PS7Y": 1521,
-  "MdmQaeovQ9k": 1081,
-  "6TUwJzOw9xo": 1480,
-  "Ud4gfBsuolI": 166,
+  "WdhRkS2rK3M": 58,
+  "dSeZ0vSgf_8": 1345,
+  "Ory7pmzz17E": 1057,
+  "e7VKgfrG92Q": 1464,
+  "WJAUihX7jqo": 209,
+  "arSHqnqqJY8": 317,
+  "L4U7flSlD3E": 1566,
+  "1MOogZHRBcs": 3232,
+  "LOrRje4l7Gs": 1440,
+  "zHCuZ9-PS7Y": 1525,
+  "MdmQaeovQ9k": 1082,
+  "6TUwJzOw9xo": 1492,
+  "Ud4gfBsuolI": 245,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -607,7 +613,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 62,
+  "p-VmW5hTenM": 63,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -627,11 +633,11 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 33,
+  "lPlS7e9NScY": 35,
   "Oq6WUFqmdp0": 4,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 4,
-  "uTLh6sSOSFk": 1,
+  "uTLh6sSOSFk": 2,
   "RvWOInQz4NE": 1,
   "CE5Rl4V_BAY": 3,
   "seXIa5UwWT4": 2,
