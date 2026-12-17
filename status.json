@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:44:00.670761Z",
+ "generated_at": "2026-12-17T06:51:49.549616Z",
  "ps5": {
   "now": [
    {
@@ -20,15 +20,15 @@
    },
    {
     "kind": "you",
-    "text": "Issue: Cross Post (needs claude)"
+    "text": "Issue: Cross Post (needs you)"
    },
    {
     "kind": "you",
     "text": "Issue: Haiku Comments (needs claude)"
    },
    {
-    "kind": "work",
-    "text": "Issue: Cross Post (retry wait)"
+    "kind": "you",
+    "text": "Issue: Cross Post (needs claude)"
    }
   ],
   "today": {
@@ -39,11 +39,11 @@
      "game": "Helldivers 2",
      "at": "2026-12-16T21:30:18.265000Z",
      "url": "https://youtube.com/shorts/n1lfNN0SC6k",
-     "views": 117,
+     "views": 247,
      "score": 77,
      "duration": 28,
      "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-     "ig": false,
+     "ig": true,
      "fb_url": "https://www.facebook.com/reel/1487329872924739"
     }
    ],
@@ -298,7 +298,7 @@
    {
     "id": "ISS-261215145445-ba1",
     "title": "Cross Post",
-    "status": "needs_claude",
+    "status": "needs_you",
     "at": "2026-12-15T14:54:45.819Z"
    },
    {
@@ -310,15 +310,15 @@
    {
     "id": "ISS-261216225453-0vb",
     "title": "Cross Post",
-    "status": "retry_wait",
+    "status": "needs_claude",
     "at": "2026-12-16T22:54:53.347Z"
    }
   ],
   "totals": {
    "shorts_posted": 131,
-   "shorts_views": 123578,
+   "shorts_views": 123966,
    "videos": 58,
-   "video_views": 775
+   "video_views": 776
   },
   "per_day": [
    {
@@ -381,12 +381,12 @@
   "platforms": {
    "youtube": {
     "posted": 131,
-    "views": 123578,
+    "views": 123966,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 129,
-    "waiting": 1,
+    "posted": 130,
+    "waiting": 0,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
@@ -443,7 +443,7 @@
     "game": "GTA 6",
     "at": "2026-12-12T07:44:39.108000Z",
     "url": "https://youtube.com/shorts/zHCuZ9-PS7Y",
-    "views": 1529,
+    "views": 1530,
     "score": "",
     "duration": 33,
     "from": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
@@ -456,7 +456,7 @@
     "game": "GTA 6",
     "at": "2026-12-14T14:30:53.261000Z",
     "url": "https://youtube.com/shorts/e7VKgfrG92Q",
-    "views": 1511,
+    "views": 1523,
     "score": 93,
     "duration": 16,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -510,7 +510,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26564,
+  "hFKKqp4URkA": 26567,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -533,7 +533,7 @@
   "f-xZGpy8EkE": 611,
   "4bPgsO2Zt-M": 1156,
   "zCz5rpqrQTE": 25,
-  "DJu2psXa-Qo": 1016,
+  "DJu2psXa-Qo": 1017,
   "mT3BqtNXmfE": 1890,
   "RTlvJk9OgUA": 1270,
   "avEK-LPYTC0": 1359,
@@ -551,53 +551,53 @@
   "KNAcM9F2tUI": 158,
   "ytX9zD08n-Q": 1124,
   "ec6hZrtXKmY": 972,
-  "vgMIRXE26O4": 1017,
+  "vgMIRXE26O4": 1018,
   "HzYEELZ4aNU": 494,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1738,
+  "Z6EL8f1oW4w": 1746,
   "yofz293U4d4": 789,
-  "VZf0L6Ij4bU": 227,
+  "VZf0L6Ij4bU": 242,
   "cbZhpFzSUxQ": 222,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1372,
   "1OrinF8f9Zo": 1026,
   "QOBskqEdGVM": 1048,
-  "5HlOpjFfI7k": 1289,
+  "5HlOpjFfI7k": 1290,
   "dNyHcRIoze8": 611,
   "FSGaZmL3Xtk": 975,
   "sbtLsV8C7oA": 108,
   "fSQC8WcUPt0": 1021,
   "9XUMRuh26s4": 1173,
-  "Dpsjthja3_U": 2,
+  "Dpsjthja3_U": 3,
   "lT135MrV5Ok": 1474,
   "u216DqIol1s": 1914,
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
   "p2rwGz0V3yo": 1511,
-  "n1lfNN0SC6k": 117,
-  "RURTH18j2KM": 1032,
-  "NX5ftUVALe8": 425,
+  "n1lfNN0SC6k": 247,
+  "RURTH18j2KM": 1034,
+  "NX5ftUVALe8": 553,
   "LNcQvgERH7A": 1475,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1235,
-  "DMNXpEA9Ong": 344,
+  "xCIRmOD14Zw": 1243,
+  "DMNXpEA9Ong": 349,
   "TdqGMi3JAOo": 1093,
   "r38PQ1jw-xU": 1031,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 59,
   "dSeZ0vSgf_8": 1349,
   "Ory7pmzz17E": 1065,
-  "e7VKgfrG92Q": 1511,
-  "MDWke8GCs60": 300,
-  "WJAUihX7jqo": 623,
+  "e7VKgfrG92Q": 1523,
+  "MDWke8GCs60": 327,
+  "WJAUihX7jqo": 668,
   "arSHqnqqJY8": 317,
   "L4U7flSlD3E": 1578,
   "1MOogZHRBcs": 3236,
   "LOrRje4l7Gs": 1443,
-  "zHCuZ9-PS7Y": 1529,
+  "zHCuZ9-PS7Y": 1530,
   "MdmQaeovQ9k": 1083,
   "6TUwJzOw9xo": 1508,
   "Ud4gfBsuolI": 274,
@@ -631,7 +631,7 @@
   "k8wR7j19Zoo": 4,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 384,
+  "rkWNpsjlNNw": 385,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
