@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:57:53.466559Z",
+ "generated_at": "2026-12-17T18:53:04.092324Z",
  "ps5": {
   "now": [
    {
@@ -24,7 +24,7 @@
    },
    {
     "kind": "you",
-    "text": "Issue: Haiku Comments (needs claude)"
+    "text": "Issue: Haiku Comments (needs you)"
    },
    {
     "kind": "you",
@@ -32,55 +32,12 @@
    }
   ],
   "today": {
-   "posted": [
-    {
-     "id": "83BGmGgnGDw_01",
-     "title": "Waiting out a wipe with no reinforcements in Helldivers 2",
-     "game": "Helldivers 2",
-     "at": "2026-12-16T21:30:18.265000Z",
-     "url": "https://youtube.com/shorts/n1lfNN0SC6k",
-     "views": 420,
-     "score": 77,
-     "duration": 28,
-     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-     "ig": true,
-     "fb_url": "https://www.facebook.com/reel/1487329872924739"
-    },
-    {
-     "id": "3OAzMSdZzg8_10",
-     "title": "Spotting a muscle car to steal in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-17T07:30:13.644000Z",
-     "url": "https://youtube.com/shorts/02bsvkWfchA",
-     "views": 109,
-     "score": 74,
-     "duration": 28,
-     "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
-     "ig": true,
-     "fb_url": ""
-    }
-   ],
+   "posted": [],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "Sf4gElOEB1E_02",
-    "title": "GTA 6: Cops on foot, then a stolen sedan in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-17T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 95,
-    "duration": 23,
-    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "83BGmGgnGDw_05",
     "title": "Hot dropping into an active bug breach in Helldivers 2",
@@ -98,14 +55,14 @@
     "title_state": "claude"
    },
    {
-    "id": "Sf4gElOEB1E_05",
-    "title": "GTA 6: Bike wreck, then cops call air support in GTA 6",
+    "id": "Sf4gElOEB1E_02",
+    "title": "GTA 6: Cops on foot, then a stolen sedan in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-18T07:30:00Z",
     "url": "",
     "views": null,
     "score": 95,
-    "duration": 21,
+    "duration": 23,
     "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
@@ -114,14 +71,14 @@
     "title_state": "claude"
    },
    {
-    "id": "Sf4gElOEB1E_04",
-    "title": "GTA 6: 'Aiding and abetting a furry' brings the cops in GTA 6",
+    "id": "Sf4gElOEB1E_05",
+    "title": "GTA 6: Bike wreck, then cops call air support in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-18T14:30:00Z",
     "url": "",
     "views": null,
-    "score": 94,
-    "duration": 16,
+    "score": 95,
+    "duration": 21,
     "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
@@ -146,10 +103,26 @@
     "title_state": "claude"
    },
    {
+    "id": "Sf4gElOEB1E_04",
+    "title": "GTA 6: 'Aiding and abetting a furry' brings the cops in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-19T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 94,
+    "duration": 16,
+    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
     "id": "kK_QypSUb4g_03",
     "title": "Dr. Merle says every flush goes to the sewage plant in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-19T07:30:00Z",
+    "at": "2026-12-19T14:30:00Z",
     "url": "",
     "views": null,
     "score": 86,
@@ -162,10 +135,26 @@
     "title_state": "claude"
    },
    {
+    "id": "83BGmGgnGDw_04",
+    "title": "Getting reinforced mid-fight by my squad in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-19T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 70,
+    "duration": 27,
+    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
     "id": "uTLh6sSOSFk_03",
     "title": "Jason answers Lucia's hole in one with his own in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-19T14:30:00Z",
+    "at": "2026-12-20T07:30:00Z",
     "url": "",
     "views": null,
     "score": 85,
@@ -176,19 +165,35 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "IveXmflX5oM_03",
+    "title": "Everybody still alive?' Billy leads the cop chase in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-20T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 84,
+    "duration": 26,
+    "from": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
    "S": 20,
-   "G": 33
+   "G": 34
   },
   "queue": {
-   "total": 103,
+   "total": 102,
    "by_game": {
-    "GTA 6": 69,
+    "GTA 6": 68,
     "Helldivers 2": 34
    },
-   "days_left": 34.3,
+   "days_left": 34.0,
    "per_day": 3
   },
   "videos": [
@@ -200,7 +205,7 @@
     "status": "clipped",
     "shorts_made": 5,
     "shorts_posted": 1,
-    "views": 3
+    "views": 5
    },
    {
     "title": "GTA 6: The prettiest bird in the game",
@@ -301,7 +306,7 @@
    {
     "id": "ISS-261215200705-m4t",
     "title": "Haiku Comments",
-    "status": "needs_claude",
+    "status": "needs_you",
     "at": "2026-12-15T20:07:05.390Z"
    },
    {
@@ -312,16 +317,12 @@
    }
   ],
   "totals": {
-   "shorts_posted": 132,
-   "shorts_views": 124426,
+   "shorts_posted": 133,
+   "shorts_views": 125264,
    "videos": 58,
-   "video_views": 777
+   "video_views": 780
   },
   "per_day": [
-   {
-    "day": "2026-12-04",
-    "posted": 3
-   },
    {
     "day": "2026-12-05",
     "posted": 4
@@ -372,24 +373,28 @@
    },
    {
     "day": "2026-12-17",
-    "posted": 2
+    "posted": 3
+   },
+   {
+    "day": "2026-12-18",
+    "posted": 0
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 132,
-    "views": 124426,
+    "posted": 133,
+    "views": 125264,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 131,
+    "posted": 132,
     "waiting": 0,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 113,
-    "waiting": 11,
+    "waiting": 12,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -401,7 +406,7 @@
     "game": "GTA 6",
     "at": "2026-12-11T11:43:50.739000Z",
     "url": "https://youtube.com/shorts/1MOogZHRBcs",
-    "views": 3238,
+    "views": 3240,
     "score": "",
     "duration": 23,
     "from": "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K",
@@ -440,7 +445,7 @@
     "game": "GTA 6",
     "at": "2026-12-14T14:30:53.261000Z",
     "url": "https://youtube.com/shorts/e7VKgfrG92Q",
-    "views": 1523,
+    "views": 1526,
     "score": 93,
     "duration": 16,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -507,7 +512,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26573,
+  "hFKKqp4URkA": 26577,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -530,8 +535,8 @@
   "f-xZGpy8EkE": 611,
   "4bPgsO2Zt-M": 1156,
   "zCz5rpqrQTE": 25,
-  "DJu2psXa-Qo": 1018,
-  "mT3BqtNXmfE": 1892,
+  "DJu2psXa-Qo": 1019,
+  "mT3BqtNXmfE": 1893,
   "RTlvJk9OgUA": 1270,
   "avEK-LPYTC0": 1359,
   "iha4C0HZ4Nk": 401,
@@ -548,52 +553,53 @@
   "KNAcM9F2tUI": 158,
   "ytX9zD08n-Q": 1124,
   "ec6hZrtXKmY": 972,
-  "vgMIRXE26O4": 1018,
+  "vgMIRXE26O4": 1019,
   "HzYEELZ4aNU": 494,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1749,
+  "Z6EL8f1oW4w": 1758,
   "yofz293U4d4": 789,
-  "VZf0L6Ij4bU": 255,
+  "VZf0L6Ij4bU": 260,
   "cbZhpFzSUxQ": 222,
-  "02bsvkWfchA": 109,
+  "02bsvkWfchA": 163,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1372,
   "1OrinF8f9Zo": 1026,
-  "QOBskqEdGVM": 1048,
+  "QOBskqEdGVM": 1049,
   "5HlOpjFfI7k": 1290,
   "dNyHcRIoze8": 612,
   "FSGaZmL3Xtk": 975,
   "sbtLsV8C7oA": 108,
   "fSQC8WcUPt0": 1021,
   "9XUMRuh26s4": 1173,
-  "Dpsjthja3_U": 6,
+  "Dpsjthja3_U": 7,
   "lT135MrV5Ok": 1474,
   "u216DqIol1s": 1915,
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
-  "p2rwGz0V3yo": 1511,
-  "n1lfNN0SC6k": 420,
-  "RURTH18j2KM": 1038,
-  "NX5ftUVALe8": 667,
+  "p2rwGz0V3yo": 1512,
+  "n1lfNN0SC6k": 483,
+  "RURTH18j2KM": 1043,
+  "NX5ftUVALe8": 709,
   "LNcQvgERH7A": 1475,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1245,
-  "DMNXpEA9Ong": 350,
+  "xCIRmOD14Zw": 1255,
+  "DMNXpEA9Ong": 351,
+  "FBclBCY39JE": 627,
   "TdqGMi3JAOo": 1093,
   "r38PQ1jw-xU": 1031,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 59,
   "dSeZ0vSgf_8": 1349,
-  "Ory7pmzz17E": 1065,
-  "e7VKgfrG92Q": 1523,
-  "MDWke8GCs60": 338,
-  "WJAUihX7jqo": 677,
+  "Ory7pmzz17E": 1066,
+  "e7VKgfrG92Q": 1526,
+  "MDWke8GCs60": 345,
+  "WJAUihX7jqo": 676,
   "arSHqnqqJY8": 317,
   "L4U7flSlD3E": 1578,
-  "1MOogZHRBcs": 3238,
+  "1MOogZHRBcs": 3240,
   "LOrRje4l7Gs": 1448,
   "zHCuZ9-PS7Y": 1530,
   "MdmQaeovQ9k": 1083,
@@ -640,7 +646,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 37,
+  "lPlS7e9NScY": 38,
   "Oq6WUFqmdp0": 5,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 4,
@@ -655,6 +661,6 @@
   "BWeiIPRBsX0": 3,
   "kK_QypSUb4g": 0,
   "ZJs8vrVDNwU": 6,
-  "Sf4gElOEB1E": 3
+  "Sf4gElOEB1E": 5
  }
 }
