@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:53:04.092324Z",
+ "generated_at": "2026-12-17T22:39:44.083048Z",
  "ps5": {
   "now": [
    {
@@ -32,28 +32,26 @@
    }
   ],
   "today": {
-   "posted": [],
+   "posted": [
+    {
+     "id": "83BGmGgnGDw_04",
+     "title": "Getting reinforced mid-fight by my squad in Helldivers 2",
+     "game": "Helldivers 2",
+     "at": "2026-12-17T21:30:19.269000Z",
+     "url": "https://youtube.com/shorts/IN_IvbozQnM",
+     "views": 10,
+     "score": 70,
+     "duration": 27,
+     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+     "ig": false,
+     "fb_url": ""
+    }
+   ],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "83BGmGgnGDw_05",
-    "title": "Hot dropping into an active bug breach in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-17T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 88,
-    "duration": 24,
-    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "Sf4gElOEB1E_02",
     "title": "GTA 6: Cops on foot, then a stolen sedan in GTA 6",
@@ -87,14 +85,14 @@
     "title_state": "claude"
    },
    {
-    "id": "83BGmGgnGDw_06",
-    "title": "MD-8 Gas Mines catch our own diver in Helldivers 2",
+    "id": "83BGmGgnGDw_05",
+    "title": "Hot dropping into an active bug breach in Helldivers 2",
     "game": "Helldivers 2",
     "at": "2026-12-18T21:30:00Z",
     "url": "",
     "views": null,
     "score": 88,
-    "duration": 13,
+    "duration": 24,
     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
     "ig": false,
     "fb_url": "",
@@ -119,42 +117,10 @@
     "title_state": "claude"
    },
    {
-    "id": "kK_QypSUb4g_03",
-    "title": "Dr. Merle says every flush goes to the sewage plant in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-19T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 86,
-    "duration": 37,
-    "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "83BGmGgnGDw_04",
-    "title": "Getting reinforced mid-fight by my squad in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-19T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 70,
-    "duration": 27,
-    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
     "id": "uTLh6sSOSFk_03",
     "title": "Jason answers Lucia's hole in one with his own in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-20T07:30:00Z",
+    "at": "2026-12-19T14:30:00Z",
     "url": "",
     "views": null,
     "score": 85,
@@ -167,10 +133,26 @@
     "title_state": "claude"
    },
    {
+    "id": "83BGmGgnGDw_06",
+    "title": "MD-8 Gas Mines catch our own diver in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-19T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 88,
+    "duration": 13,
+    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
     "id": "IveXmflX5oM_03",
     "title": "Everybody still alive?' Billy leads the cop chase in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-20T14:30:00Z",
+    "at": "2026-12-20T07:30:00Z",
     "url": "",
     "views": null,
     "score": 84,
@@ -181,19 +163,35 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "uTLh6sSOSFk_01",
+    "title": "Lucia aces Hole 6 through the palm spiral in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-20T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 83,
+    "duration": 12,
+    "from": "Jason Answers Lucia's Ace at King Gator | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
-   "S": 20,
+   "S": 21,
    "G": 34
   },
   "queue": {
-   "total": 102,
+   "total": 101,
    "by_game": {
     "GTA 6": 68,
-    "Helldivers 2": 34
+    "Helldivers 2": 33
    },
-   "days_left": 34.0,
+   "days_left": 33.7,
    "per_day": 3
   },
   "videos": [
@@ -317,10 +315,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 133,
-   "shorts_views": 125264,
+   "shorts_posted": 134,
+   "shorts_views": 125660,
    "videos": 58,
-   "video_views": 780
+   "video_views": 789
   },
   "per_day": [
    {
@@ -377,24 +375,24 @@
    },
    {
     "day": "2026-12-18",
-    "posted": 0
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 133,
-    "views": 125264,
+    "posted": 134,
+    "views": 125660,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
     "posted": 132,
-    "waiting": 0,
+    "waiting": 1,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 113,
-    "waiting": 12,
+    "posted": 115,
+    "waiting": 11,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -406,7 +404,7 @@
     "game": "GTA 6",
     "at": "2026-12-11T11:43:50.739000Z",
     "url": "https://youtube.com/shorts/1MOogZHRBcs",
-    "views": 3240,
+    "views": 3241,
     "score": "",
     "duration": 23,
     "from": "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K",
@@ -445,7 +443,7 @@
     "game": "GTA 6",
     "at": "2026-12-14T14:30:53.261000Z",
     "url": "https://youtube.com/shorts/e7VKgfrG92Q",
-    "views": 1526,
+    "views": 1528,
     "score": 93,
     "duration": 16,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -494,7 +492,7 @@
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 664,
   "Kk_Tzm_5roU": 334,
-  "L0panz385uc": 209,
+  "L0panz385uc": 210,
   "Xl5h0OnkN74": 228,
   "2-wNg1d5mvU": 1142,
   "JavkYpp_WSo": 484,
@@ -512,7 +510,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26577,
+  "hFKKqp4URkA": 26579,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -535,8 +533,8 @@
   "f-xZGpy8EkE": 611,
   "4bPgsO2Zt-M": 1156,
   "zCz5rpqrQTE": 25,
-  "DJu2psXa-Qo": 1019,
-  "mT3BqtNXmfE": 1893,
+  "DJu2psXa-Qo": 1020,
+  "mT3BqtNXmfE": 1894,
   "RTlvJk9OgUA": 1270,
   "avEK-LPYTC0": 1359,
   "iha4C0HZ4Nk": 401,
@@ -558,11 +556,11 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1758,
+  "Z6EL8f1oW4w": 1759,
   "yofz293U4d4": 789,
   "VZf0L6Ij4bU": 260,
   "cbZhpFzSUxQ": 222,
-  "02bsvkWfchA": 163,
+  "02bsvkWfchA": 182,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1372,
@@ -580,31 +578,32 @@
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
   "p2rwGz0V3yo": 1512,
-  "n1lfNN0SC6k": 483,
+  "n1lfNN0SC6k": 596,
   "RURTH18j2KM": 1043,
-  "NX5ftUVALe8": 709,
+  "IN_IvbozQnM": 10,
+  "NX5ftUVALe8": 793,
   "LNcQvgERH7A": 1475,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1255,
-  "DMNXpEA9Ong": 351,
-  "FBclBCY39JE": 627,
+  "xCIRmOD14Zw": 1262,
+  "DMNXpEA9Ong": 352,
+  "FBclBCY39JE": 768,
   "TdqGMi3JAOo": 1093,
   "r38PQ1jw-xU": 1031,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 59,
   "dSeZ0vSgf_8": 1349,
   "Ory7pmzz17E": 1066,
-  "e7VKgfrG92Q": 1526,
-  "MDWke8GCs60": 345,
-  "WJAUihX7jqo": 676,
+  "e7VKgfrG92Q": 1528,
+  "MDWke8GCs60": 353,
+  "WJAUihX7jqo": 678,
   "arSHqnqqJY8": 317,
   "L4U7flSlD3E": 1578,
-  "1MOogZHRBcs": 3240,
-  "LOrRje4l7Gs": 1448,
+  "1MOogZHRBcs": 3241,
+  "LOrRje4l7Gs": 1449,
   "zHCuZ9-PS7Y": 1530,
   "MdmQaeovQ9k": 1083,
   "6TUwJzOw9xo": 1508,
-  "Ud4gfBsuolI": 274,
+  "Ud4gfBsuolI": 275,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -626,7 +625,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 63,
+  "p-VmW5hTenM": 71,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -635,7 +634,7 @@
   "k8wR7j19Zoo": 4,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 385,
+  "rkWNpsjlNNw": 386,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
