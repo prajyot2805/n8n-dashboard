@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:39:05.780428Z",
+ "generated_at": "2026-12-17T00:44:00.670761Z",
  "ps5": {
   "now": [
    {
@@ -25,31 +25,33 @@
    {
     "kind": "you",
     "text": "Issue: Haiku Comments (needs claude)"
+   },
+   {
+    "kind": "work",
+    "text": "Issue: Cross Post (retry wait)"
    }
   ],
   "today": {
-   "posted": [],
+   "posted": [
+    {
+     "id": "83BGmGgnGDw_01",
+     "title": "Waiting out a wipe with no reinforcements in Helldivers 2",
+     "game": "Helldivers 2",
+     "at": "2026-12-16T21:30:18.265000Z",
+     "url": "https://youtube.com/shorts/n1lfNN0SC6k",
+     "views": 117,
+     "score": 77,
+     "duration": 28,
+     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+     "ig": false,
+     "fb_url": "https://www.facebook.com/reel/1487329872924739"
+    }
+   ],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "83BGmGgnGDw_05",
-    "title": "Hot dropping into an active bug breach in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-16T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 88,
-    "duration": 24,
-    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "Sf4gElOEB1E_02",
     "title": "GTA 6: Cops on foot, then a stolen sedan in GTA 6",
@@ -83,14 +85,14 @@
     "title_state": "claude"
    },
    {
-    "id": "83BGmGgnGDw_06",
-    "title": "MD-8 Gas Mines catch our own diver in Helldivers 2",
+    "id": "83BGmGgnGDw_05",
+    "title": "Hot dropping into an active bug breach in Helldivers 2",
     "game": "Helldivers 2",
     "at": "2026-12-17T21:30:00Z",
     "url": "",
     "views": null,
     "score": 88,
-    "duration": 13,
+    "duration": 24,
     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
     "ig": false,
     "fb_url": "",
@@ -131,14 +133,14 @@
     "title_state": "claude"
    },
    {
-    "id": "83BGmGgnGDw_01",
-    "title": "Waiting out a wipe with no reinforcements in Helldivers 2",
+    "id": "83BGmGgnGDw_06",
+    "title": "MD-8 Gas Mines catch our own diver in Helldivers 2",
     "game": "Helldivers 2",
     "at": "2026-12-18T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 77,
-    "duration": 28,
+    "score": 88,
+    "duration": 13,
     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
     "ig": false,
     "fb_url": "",
@@ -180,16 +182,16 @@
    }
   ],
   "test": {
-   "S": 18,
+   "S": 19,
    "G": 33
   },
   "queue": {
-   "total": 105,
+   "total": 104,
    "by_game": {
     "GTA 6": 70,
-    "Helldivers 2": 35
+    "Helldivers 2": 34
    },
-   "days_left": 35.0,
+   "days_left": 34.7,
    "per_day": 3
   },
   "videos": [
@@ -304,13 +306,19 @@
     "title": "Haiku Comments",
     "status": "needs_claude",
     "at": "2026-12-15T20:07:05.390Z"
+   },
+   {
+    "id": "ISS-261216225453-0vb",
+    "title": "Cross Post",
+    "status": "retry_wait",
+    "at": "2026-12-16T22:54:53.347Z"
    }
   ],
   "totals": {
-   "shorts_posted": 130,
-   "shorts_views": 123264,
+   "shorts_posted": 131,
+   "shorts_views": 123578,
    "videos": 58,
-   "video_views": 772
+   "video_views": 775
   },
   "per_day": [
    {
@@ -367,24 +375,24 @@
    },
    {
     "day": "2026-12-17",
-    "posted": 0
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 130,
-    "views": 123264,
+    "posted": 131,
+    "views": 123578,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
     "posted": 129,
-    "waiting": 0,
+    "waiting": 1,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 110,
-    "waiting": 12,
+    "posted": 113,
+    "waiting": 10,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -396,7 +404,7 @@
     "game": "GTA 6",
     "at": "2026-12-11T11:43:50.739000Z",
     "url": "https://youtube.com/shorts/1MOogZHRBcs",
-    "views": 3232,
+    "views": 3236,
     "score": "",
     "duration": 23,
     "from": "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K",
@@ -448,7 +456,7 @@
     "game": "GTA 6",
     "at": "2026-12-14T14:30:53.261000Z",
     "url": "https://youtube.com/shorts/e7VKgfrG92Q",
-    "views": 1508,
+    "views": 1511,
     "score": 93,
     "duration": 16,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -502,7 +510,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26562,
+  "hFKKqp4URkA": 26564,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -524,8 +532,8 @@
   "UYnx9kufBvE": 343,
   "f-xZGpy8EkE": 611,
   "4bPgsO2Zt-M": 1156,
-  "zCz5rpqrQTE": 24,
-  "DJu2psXa-Qo": 1012,
+  "zCz5rpqrQTE": 25,
+  "DJu2psXa-Qo": 1016,
   "mT3BqtNXmfE": 1890,
   "RTlvJk9OgUA": 1270,
   "avEK-LPYTC0": 1359,
@@ -540,57 +548,58 @@
   "7nSocWH7sz0": 45,
   "7FcgHgp2fxU": 928,
   "F5NfeWwub0E": 11,
-  "KNAcM9F2tUI": 157,
+  "KNAcM9F2tUI": 158,
   "ytX9zD08n-Q": 1124,
   "ec6hZrtXKmY": 972,
-  "vgMIRXE26O4": 1010,
+  "vgMIRXE26O4": 1017,
   "HzYEELZ4aNU": 494,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1731,
+  "Z6EL8f1oW4w": 1738,
   "yofz293U4d4": 789,
-  "VZf0L6Ij4bU": 215,
+  "VZf0L6Ij4bU": 227,
   "cbZhpFzSUxQ": 222,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1372,
   "1OrinF8f9Zo": 1026,
-  "QOBskqEdGVM": 1046,
+  "QOBskqEdGVM": 1048,
   "5HlOpjFfI7k": 1289,
-  "dNyHcRIoze8": 610,
+  "dNyHcRIoze8": 611,
   "FSGaZmL3Xtk": 975,
   "sbtLsV8C7oA": 108,
   "fSQC8WcUPt0": 1021,
   "9XUMRuh26s4": 1173,
-  "Dpsjthja3_U": 1,
+  "Dpsjthja3_U": 2,
   "lT135MrV5Ok": 1474,
   "u216DqIol1s": 1914,
   "dJk4606s6t0": 1373,
-  "rEa_Dx0Tztw": 1102,
+  "rEa_Dx0Tztw": 1104,
   "p2rwGz0V3yo": 1511,
-  "RURTH18j2KM": 1011,
-  "NX5ftUVALe8": 356,
+  "n1lfNN0SC6k": 117,
+  "RURTH18j2KM": 1032,
+  "NX5ftUVALe8": 425,
   "LNcQvgERH7A": 1475,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1233,
-  "DMNXpEA9Ong": 340,
+  "xCIRmOD14Zw": 1235,
+  "DMNXpEA9Ong": 344,
   "TdqGMi3JAOo": 1093,
   "r38PQ1jw-xU": 1031,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 59,
   "dSeZ0vSgf_8": 1349,
-  "Ory7pmzz17E": 1063,
-  "e7VKgfrG92Q": 1508,
-  "MDWke8GCs60": 287,
-  "WJAUihX7jqo": 589,
+  "Ory7pmzz17E": 1065,
+  "e7VKgfrG92Q": 1511,
+  "MDWke8GCs60": 300,
+  "WJAUihX7jqo": 623,
   "arSHqnqqJY8": 317,
   "L4U7flSlD3E": 1578,
-  "1MOogZHRBcs": 3232,
-  "LOrRje4l7Gs": 1442,
+  "1MOogZHRBcs": 3236,
+  "LOrRje4l7Gs": 1443,
   "zHCuZ9-PS7Y": 1529,
   "MdmQaeovQ9k": 1083,
-  "6TUwJzOw9xo": 1504,
+  "6TUwJzOw9xo": 1508,
   "Ud4gfBsuolI": 274,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
@@ -622,7 +631,7 @@
   "k8wR7j19Zoo": 4,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 382,
+  "rkWNpsjlNNw": 384,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
@@ -634,7 +643,7 @@
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
   "lPlS7e9NScY": 37,
-  "Oq6WUFqmdp0": 4,
+  "Oq6WUFqmdp0": 5,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 4,
   "uTLh6sSOSFk": 2,
