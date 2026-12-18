@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T07:47:07.958476Z",
+ "generated_at": "2026-12-18T14:40:20.258681Z",
  "ps5": {
   "now": [
    {
@@ -39,7 +39,7 @@
      "game": "Helldivers 2",
      "at": "2026-12-17T21:30:19.269000Z",
      "url": "https://youtube.com/shorts/IN_IvbozQnM",
-     "views": 197,
+     "views": 277,
      "score": 70,
      "duration": 27,
      "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
@@ -52,9 +52,22 @@
      "game": "GTA 6",
      "at": "2026-12-18T07:30:16.656000Z",
      "url": "https://youtube.com/shorts/730AYO_Wx4s",
-     "views": 0,
+     "views": 9,
      "score": 94,
      "duration": 16,
+     "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": ""
+    },
+    {
+     "id": "Sf4gElOEB1E_03",
+     "title": "Can a one-seat motorbike carry the fox in GTA 6?",
+     "game": "GTA 6",
+     "at": "2026-12-18T14:30:17.049000Z",
+     "url": "https://youtube.com/shorts/a-vvwQP_H08",
+     "views": 0,
+     "score": 80,
+     "duration": 53,
      "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
      "ig": false,
      "fb_url": ""
@@ -65,22 +78,6 @@
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "uTLh6sSOSFk_03",
-    "title": "Jason answers Lucia's hole in one with his own in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-18T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 85,
-    "duration": 8,
-    "from": "Jason Answers Lucia's Ace at King Gator | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "83BGmGgnGDw_05",
     "title": "Hot dropping into an active bug breach in Helldivers 2",
@@ -98,15 +95,15 @@
     "title_state": "claude"
    },
    {
-    "id": "IveXmflX5oM_03",
-    "title": "Everybody still alive?' Billy leads the cop chase in GTA 6",
+    "id": "RvWOInQz4NE_01",
+    "title": "Single pipe to Twin Custom Silencers swap in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-19T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 84,
+    "score": 78,
     "duration": 26,
-    "from": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
+    "from": "Two Wheel Fury Builds a Police-Chase Bike | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -114,15 +111,15 @@
     "title_state": "claude"
    },
    {
-    "id": "uTLh6sSOSFk_01",
-    "title": "Lucia aces Hole 6 through the palm spiral in GTA 6",
+    "id": "3OAzMSdZzg8_02",
+    "title": "Watching cops leave while guards stay on watch in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-19T14:30:00Z",
     "url": "",
     "views": null,
-    "score": 83,
-    "duration": 12,
-    "from": "Jason Answers Lucia's Ace at King Gator | GTA 6 PS5 4K",
+    "score": 77,
+    "duration": 31,
+    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -146,15 +143,15 @@
     "title_state": "claude"
    },
    {
-    "id": "Sf4gElOEB1E_03",
-    "title": "GTA 6: Can a one-seat motorbike carry the fox in GTA 6?",
+    "id": "lPlS7e9NScY_01",
+    "title": "GTA 6: Inside Lowballers Customs lowrider garage in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-20T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 80,
-    "duration": 53,
-    "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
+    "score": 75,
+    "duration": 19,
+    "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -162,15 +159,15 @@
     "title_state": "claude"
    },
    {
-    "id": "RvWOInQz4NE_01",
-    "title": "Single pipe to Twin Custom Silencers swap in GTA 6",
+    "id": "ePh0EqtZRf4_06",
+    "title": "Dispatch admitting they lost the suspect in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-20T14:30:00Z",
     "url": "",
     "views": null,
-    "score": 78,
-    "duration": 26,
-    "from": "Two Wheel Fury Builds a Police-Chase Bike | GTA 6 PS5 4K",
+    "score": 74,
+    "duration": 22,
+    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -180,15 +177,15 @@
   ],
   "test": {
    "S": 22,
-   "G": 34
+   "G": 35
   },
   "queue": {
-   "total": 98,
+   "total": 94,
    "by_game": {
-    "GTA 6": 65,
+    "GTA 6": 61,
     "Helldivers 2": 33
    },
-   "days_left": 32.7,
+   "days_left": 31.3,
    "per_day": 3
   },
   "videos": [
@@ -199,7 +196,7 @@
     "at": "2026-12-11T11:52:13Z",
     "status": "clipped",
     "shorts_made": 5,
-    "shorts_posted": 2,
+    "shorts_posted": 3,
     "views": 5
    },
    {
@@ -210,7 +207,7 @@
     "status": "clipped",
     "shorts_made": 2,
     "shorts_posted": 1,
-    "views": 6
+    "views": 7
    },
    {
     "title": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
@@ -312,10 +309,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 135,
-   "shorts_views": 126059,
+   "shorts_posted": 136,
+   "shorts_views": 126248,
    "videos": 58,
-   "video_views": 811
+   "video_views": 821
   },
   "per_day": [
    {
@@ -372,42 +369,29 @@
    },
    {
     "day": "2026-12-18",
-    "posted": 2
+    "posted": 3
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 135,
-    "views": 126059,
+    "posted": 136,
+    "views": 126248,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 133,
+    "posted": 134,
     "waiting": 1,
     "failed": 1,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 116,
-    "waiting": 11,
+    "waiting": 12,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
   },
   "top_week": [
-   {
-    "id": "tip_T104_1_7c33",
-    "title": "Doing two quiet takedowns in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-11T11:43:50.739000Z",
-    "url": "https://youtube.com/shorts/1MOogZHRBcs",
-    "views": 3246,
-    "score": "",
-    "duration": 23,
-    "from": "The Second Hour Hooks Harder Than Expected | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1736224814885906"
-   },
    {
     "id": "ZJs8vrVDNwU_01",
     "title": "Can you get a peacock to pose in GTA 6?",
@@ -453,10 +437,23 @@
     "game": "GTA 6",
     "at": "2026-12-13T03:46:05.293000Z",
     "url": "https://youtube.com/shorts/6TUwJzOw9xo",
-    "views": 1508,
+    "views": 1509,
     "score": "",
     "duration": 20,
     "from": "Mount Kalaga Waterfalls Are Made for Kayaks | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": ""
+   },
+   {
+    "id": "kK_QypSUb4g_01",
+    "title": "Following Dr Merle to the flush chamber as Jason in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-12T07:30:53.192000Z",
+    "url": "https://youtube.com/shorts/LOrRje4l7Gs",
+    "views": 1457,
+    "score": 96,
+    "duration": 28,
+    "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
     "ig": true,
     "fb_url": ""
    }
@@ -507,7 +504,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26589,
+  "hFKKqp4URkA": 26592,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -553,11 +550,11 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1772,
+  "Z6EL8f1oW4w": 1776,
   "yofz293U4d4": 790,
   "VZf0L6Ij4bU": 260,
   "cbZhpFzSUxQ": 222,
-  "02bsvkWfchA": 198,
+  "02bsvkWfchA": 201,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1372,
@@ -568,22 +565,22 @@
   "FSGaZmL3Xtk": 975,
   "sbtLsV8C7oA": 108,
   "fSQC8WcUPt0": 1021,
-  "9XUMRuh26s4": 1174,
+  "9XUMRuh26s4": 1175,
   "Dpsjthja3_U": 7,
   "lT135MrV5Ok": 1474,
-  "u216DqIol1s": 1915,
+  "u216DqIol1s": 1917,
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
   "p2rwGz0V3yo": 1512,
-  "n1lfNN0SC6k": 693,
-  "RURTH18j2KM": 1041,
-  "IN_IvbozQnM": 197,
+  "n1lfNN0SC6k": 761,
+  "RURTH18j2KM": 1046,
+  "IN_IvbozQnM": 277,
   "NX5ftUVALe8": 825,
   "LNcQvgERH7A": 1476,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1264,
-  "DMNXpEA9Ong": 356,
-  "FBclBCY39JE": 779,
+  "xCIRmOD14Zw": 1268,
+  "DMNXpEA9Ong": 357,
+  "FBclBCY39JE": 780,
   "TdqGMi3JAOo": 1093,
   "r38PQ1jw-xU": 1031,
   "4DhYTNm7syA": 825,
@@ -592,15 +589,16 @@
   "Ory7pmzz17E": 1069,
   "e7VKgfrG92Q": 1529,
   "MDWke8GCs60": 359,
-  "WJAUihX7jqo": 681,
+  "WJAUihX7jqo": 682,
   "arSHqnqqJY8": 317,
   "L4U7flSlD3E": 1578,
-  "1MOogZHRBcs": 3246,
-  "LOrRje4l7Gs": 1453,
+  "1MOogZHRBcs": 3248,
+  "LOrRje4l7Gs": 1457,
   "zHCuZ9-PS7Y": 1530,
   "MdmQaeovQ9k": 1083,
-  "730AYO_Wx4s": 0,
-  "6TUwJzOw9xo": 1508,
+  "a-vvwQP_H08": 0,
+  "730AYO_Wx4s": 9,
+  "6TUwJzOw9xo": 1509,
   "Ud4gfBsuolI": 275,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
@@ -623,7 +621,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 89,
+  "p-VmW5hTenM": 98,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -657,7 +655,7 @@
   "Z1u5VRmEuF0": 2,
   "BWeiIPRBsX0": 3,
   "kK_QypSUb4g": 0,
-  "ZJs8vrVDNwU": 6,
+  "ZJs8vrVDNwU": 7,
   "Sf4gElOEB1E": 5
  }
 }
