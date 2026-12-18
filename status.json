@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:28:22.828737Z",
+ "generated_at": "2026-12-18T22:59:45.386034Z",
  "ps5": {
   "now": [
    {
@@ -33,25 +33,91 @@
    {
     "kind": "you",
     "text": "Issue: Cross Post (needs you)"
+   },
+   {
+    "kind": "work",
+    "text": "Issue: Cross Post (new)"
    }
   ],
   "today": {
-   "posted": [],
+   "posted": [
+    {
+     "id": "tP-Y6jHL640_01",
+     "title": "Dropping an Orbital Napalm Barrage on bugs in Helldivers 2",
+     "game": "Helldivers 2",
+     "at": "2026-12-18T21:30:16.856000Z",
+     "url": "https://youtube.com/shorts/K-_BjkLDxDE",
+     "views": 15,
+     "score": 69,
+     "duration": 35,
+     "from": "The Cremator Makes Up for the Arbitrator | Helldivers 2 PS5 4K",
+     "ig": false,
+     "fb_url": ""
+    }
+   ],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
    {
-    "id": "83BGmGgnGDw_05",
-    "title": "Hot dropping into an active bug breach in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-18T21:30:00Z",
+    "id": "lJFbQ-MwiN0_03",
+    "title": "GTA 6: Jay goes from distracted to 'my mind is clear'",
+    "game": "GTA 6",
+    "at": "2026-12-19T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 88,
+    "score": 86,
     "duration": 24,
+    "from": "Lucia's Jungle Meditation Is Weirdly Relaxing | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "3OAzMSdZzg8_05",
+    "title": "Talking about one-star cops that use tasers in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-19T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 80,
+    "duration": 31,
+    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "83BGmGgnGDw_02",
+    "title": "Orbital Napalm Barrage vs a bug breach in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-19T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 63,
+    "duration": 21,
     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "6o5GZ3asbBE_01",
+    "title": "Is Andy's MLM pitch to Lucia a cult in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-20T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 79,
+    "duration": 35,
+    "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -62,7 +128,7 @@
     "id": "RvWOInQz4NE_01",
     "title": "Single pipe to Twin Custom Silencers swap in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-19T07:30:00Z",
+    "at": "2026-12-20T14:30:00Z",
     "url": "",
     "views": null,
     "score": 78,
@@ -75,31 +141,31 @@
     "title_state": "claude"
    },
    {
-    "id": "3OAzMSdZzg8_02",
-    "title": "Watching cops leave while guards stay on watch in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-19T14:30:00Z",
+    "id": "9Ly23rGrqTw_02",
+    "title": "Airburst Rocket Launcher vs Illuminate horde in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-20T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 77,
-    "duration": 31,
-    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+    "score": 62,
+    "duration": 8,
+    "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
     "ig": false,
     "fb_url": "",
     "guess": true,
     "note": "",
-    "title_state": "claude"
+    "title_state": "check_sent"
    },
    {
-    "id": "83BGmGgnGDw_06",
-    "title": "MD-8 Gas Mines catch our own diver in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-19T21:30:00Z",
+    "id": "cQrHJVNURAs_04",
+    "title": "Hearing a don't give up now pep talk in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-21T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 88,
-    "duration": 13,
-    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+    "score": 76,
+    "duration": 19,
+    "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -110,7 +176,7 @@
     "id": "lPlS7e9NScY_01",
     "title": "GTA 6: Inside Lowballers Customs lowrider garage in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-20T07:30:00Z",
+    "at": "2026-12-21T14:30:00Z",
     "url": "",
     "views": null,
     "score": 75,
@@ -121,83 +187,19 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
-   },
-   {
-    "id": "ePh0EqtZRf4_06",
-    "title": "Dispatch admitting they lost the suspect in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-20T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 74,
-    "duration": 22,
-    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "tP-Y6jHL640_06",
-    "title": "Eagle 500kg Bomb called on a Bile Titan in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-20T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 70,
-    "duration": 14,
-    "from": "The Cremator Makes Up for the Arbitrator | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "CE5Rl4V_BAY_03",
-    "title": "Windsor Drop rear gets a red tow hook in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-21T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 74,
-    "duration": 22,
-    "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "JLYPY4fLg3I_02",
-    "title": "Freed polar bear mauls a protester in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-21T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 74,
-    "duration": 35,
-    "from": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
    }
   ],
   "test": {
    "S": 22,
-   "G": 35
+   "G": 36
   },
   "queue": {
-   "total": 94,
+   "total": 90,
    "by_game": {
     "GTA 6": 61,
-    "Helldivers 2": 33
+    "Helldivers 2": 29
    },
-   "days_left": 31.3,
+   "days_left": 30.0,
    "per_day": 3
   },
   "videos": [
@@ -324,13 +326,19 @@
     "title": "Cross Post",
     "status": "needs_you",
     "at": "2026-12-18T14:54:47.435Z"
+   },
+   {
+    "id": "ISS-261218225502-abz",
+    "title": "Cross Post",
+    "status": "new",
+    "at": "2026-12-18T22:55:02.128Z"
    }
   ],
   "totals": {
-   "shorts_posted": 136,
-   "shorts_views": 126333,
+   "shorts_posted": 137,
+   "shorts_views": 126378,
    "videos": 58,
-   "video_views": 834
+   "video_views": 843
   },
   "per_day": [
    {
@@ -387,23 +395,23 @@
    },
    {
     "day": "2026-12-19",
-    "posted": 0
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 136,
-    "views": 126333,
+    "posted": 137,
+    "views": 126378,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
     "posted": 134,
-    "waiting": 0,
+    "waiting": 1,
     "failed": 2,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 117,
+    "posted": 118,
     "waiting": 11,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
@@ -411,25 +419,12 @@
   },
   "top_week": [
    {
-    "id": "ZJs8vrVDNwU_01",
-    "title": "Can you get a peacock to pose in GTA 6?",
-    "game": "GTA 6",
-    "at": "2026-12-11T21:30:33.948000Z",
-    "url": "https://youtube.com/shorts/L4U7flSlD3E",
-    "views": 1578,
-    "score": 96,
-    "duration": 18,
-    "from": "GTA 6: The prettiest bird in the game",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1533215012047023"
-   },
-   {
     "id": "BWeiIPRBsX0_02",
     "title": "Where to find the Final Chapter Shortstraw Shotgun in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-14T14:30:53.261000Z",
     "url": "https://youtube.com/shorts/e7VKgfrG92Q",
-    "views": 1532,
+    "views": 1536,
     "score": 93,
     "duration": 16,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -474,6 +469,19 @@
     "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
     "ig": true,
     "fb_url": ""
+   },
+   {
+    "id": "IveXmflX5oM_02",
+    "title": "Escaping police with a biker pack on the highway in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-12T21:30:30.794000Z",
+    "url": "https://youtube.com/shorts/dSeZ0vSgf_8",
+    "views": 1349,
+    "score": 93,
+    "duration": 26,
+    "from": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/2162348554373047"
    }
   ],
   "ok": true
@@ -542,7 +550,7 @@
   "25MVUMhaLEc": 1749,
   "i8kqIJiEwe4": 1526,
   "UYnx9kufBvE": 343,
-  "f-xZGpy8EkE": 612,
+  "f-xZGpy8EkE": 613,
   "4bPgsO2Zt-M": 1158,
   "zCz5rpqrQTE": 25,
   "DJu2psXa-Qo": 1023,
@@ -590,24 +598,25 @@
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
   "p2rwGz0V3yo": 1512,
-  "n1lfNN0SC6k": 792,
-  "RURTH18j2KM": 1050,
-  "IN_IvbozQnM": 297,
+  "n1lfNN0SC6k": 793,
+  "RURTH18j2KM": 1051,
+  "IN_IvbozQnM": 299,
+  "K-_BjkLDxDE": 15,
   "NX5ftUVALe8": 822,
   "LNcQvgERH7A": 1476,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1269,
-  "DMNXpEA9Ong": 360,
-  "FBclBCY39JE": 780,
+  "xCIRmOD14Zw": 1272,
+  "DMNXpEA9Ong": 364,
+  "FBclBCY39JE": 786,
   "TdqGMi3JAOo": 1093,
   "r38PQ1jw-xU": 1031,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 59,
   "dSeZ0vSgf_8": 1349,
-  "Ory7pmzz17E": 1071,
-  "e7VKgfrG92Q": 1532,
-  "MDWke8GCs60": 361,
-  "WJAUihX7jqo": 685,
+  "Ory7pmzz17E": 1072,
+  "e7VKgfrG92Q": 1536,
+  "MDWke8GCs60": 362,
+  "WJAUihX7jqo": 691,
   "arSHqnqqJY8": 317,
   "L4U7flSlD3E": 1578,
   "1MOogZHRBcs": 3248,
@@ -639,7 +648,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 110,
+  "p-VmW5hTenM": 119,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
