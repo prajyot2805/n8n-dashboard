@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:50:28.209988Z",
+ "generated_at": "2026-12-19T18:05:26.295212Z",
  "ps5": {
   "now": [
    {
@@ -37,6 +37,10 @@
    {
     "kind": "you",
     "text": "Issue: Cross Post (needs you)"
+   },
+   {
+    "kind": "work",
+    "text": "Issue: Cross Post (retry wait)"
    }
   ],
   "today": {
@@ -47,7 +51,7 @@
      "game": "Helldivers 2",
      "at": "2026-12-18T21:30:16.856000Z",
      "url": "https://youtube.com/shorts/K-_BjkLDxDE",
-     "views": 143,
+     "views": 148,
      "score": 69,
      "duration": 35,
      "from": "The Cremator Makes Up for the Arbitrator | Helldivers 2 PS5 4K",
@@ -66,6 +70,19 @@
      "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
      "ig": true,
      "fb_url": ""
+    },
+    {
+     "id": "6o5GZ3asbBE_01",
+     "title": "Is Andy's MLM pitch to Lucia a cult in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-19T14:30:13.489000Z",
+     "url": "https://youtube.com/shorts/-yH4MhCpNOc",
+     "views": 372,
+     "score": 79,
+     "duration": 35,
+     "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": ""
     }
    ],
    "uploads": [],
@@ -73,22 +90,6 @@
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "6o5GZ3asbBE_01",
-    "title": "Is Andy's MLM pitch to Lucia a cult in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-19T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 79,
-    "duration": 35,
-    "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "83BGmGgnGDw_02",
     "title": "Orbital Napalm Barrage vs a bug breach in Helldivers 2",
@@ -187,16 +188,16 @@
    }
   ],
   "test": {
-   "S": 23,
+   "S": 24,
    "G": 36
   },
   "queue": {
-   "total": 88,
+   "total": 87,
    "by_game": {
-    "GTA 6": 59,
+    "GTA 6": 58,
     "Helldivers 2": 29
    },
-   "days_left": 29.3,
+   "days_left": 29.0,
    "per_day": 3
   },
   "videos": [
@@ -329,13 +330,19 @@
     "title": "Cross Post",
     "status": "needs_you",
     "at": "2026-12-18T22:55:02.128Z"
+   },
+   {
+    "id": "ISS-261219145444-7aq",
+    "title": "Cross Post",
+    "status": "retry_wait",
+    "at": "2026-12-19T14:54:44.339Z"
    }
   ],
   "totals": {
-   "shorts_posted": 138,
-   "shorts_views": 126645,
+   "shorts_posted": 139,
+   "shorts_views": 127048,
    "videos": 58,
-   "video_views": 859
+   "video_views": 864
   },
   "per_day": [
    {
@@ -392,24 +399,24 @@
    },
    {
     "day": "2026-12-19",
-    "posted": 2
+    "posted": 3
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 138,
-    "views": 126645,
+    "posted": 139,
+    "views": 127048,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 136,
+    "posted": 137,
     "waiting": 0,
     "failed": 2,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 119,
-    "waiting": 11,
+    "waiting": 12,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -460,7 +467,7 @@
     "game": "GTA 6",
     "at": "2026-12-13T21:30:14.860000Z",
     "url": "https://youtube.com/shorts/xCIRmOD14Zw",
-    "views": 1278,
+    "views": 1280,
     "score": 75,
     "duration": 8,
     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
@@ -510,7 +517,7 @@
   "JY5Gays_MfQ": 664,
   "Kk_Tzm_5roU": 334,
   "L0panz385uc": 210,
-  "Xl5h0OnkN74": 228,
+  "Xl5h0OnkN74": 229,
   "2-wNg1d5mvU": 1142,
   "JavkYpp_WSo": 484,
   "MfSj3tgaFpU": 0,
@@ -527,7 +534,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26603,
+  "hFKKqp4URkA": 26613,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -542,7 +549,7 @@
   "1AcbgLBQeCw": 1228,
   "QfSO1UXKkwU": 479,
   "qMA1R4vHCWs": 13,
-  "-irOEWAmzaA": 1361,
+  "-irOEWAmzaA": 1362,
   "zTLAoLn6blo": 1477,
   "25MVUMhaLEc": 1749,
   "i8kqIJiEwe4": 1526,
@@ -556,24 +563,25 @@
   "avEK-LPYTC0": 1360,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
-  "jFU953S7xJ8": 40,
+  "jFU953S7xJ8": 44,
   "Imw0ApNXlCY": 20,
   "6Q4v1WNrlFA": 160,
   "hFHgg8WgA78": 83,
   "z4xVd8EoXw8": 33,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
+  "-yH4MhCpNOc": 372,
   "7FcgHgp2fxU": 930,
   "F5NfeWwub0E": 11,
   "KNAcM9F2tUI": 159,
   "ytX9zD08n-Q": 1124,
   "ec6hZrtXKmY": 972,
   "vgMIRXE26O4": 1021,
-  "HzYEELZ4aNU": 494,
+  "HzYEELZ4aNU": 497,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1818,
+  "Z6EL8f1oW4w": 1820,
   "yofz293U4d4": 790,
   "VZf0L6Ij4bU": 260,
   "0I-vt39VkeA": 41,
@@ -581,7 +589,7 @@
   "02bsvkWfchA": 200,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
-  "OT7MlXo1f_k": 1372,
+  "OT7MlXo1f_k": 1373,
   "1OrinF8f9Zo": 1026,
   "QOBskqEdGVM": 1049,
   "5HlOpjFfI7k": 1290,
@@ -596,15 +604,15 @@
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
   "p2rwGz0V3yo": 1513,
-  "n1lfNN0SC6k": 804,
+  "n1lfNN0SC6k": 805,
   "RURTH18j2KM": 1052,
-  "IN_IvbozQnM": 300,
-  "K-_BjkLDxDE": 143,
+  "IN_IvbozQnM": 301,
+  "K-_BjkLDxDE": 148,
   "NX5ftUVALe8": 824,
   "LNcQvgERH7A": 1476,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1278,
-  "DMNXpEA9Ong": 365,
+  "xCIRmOD14Zw": 1280,
+  "DMNXpEA9Ong": 366,
   "FBclBCY39JE": 791,
   "TdqGMi3JAOo": 1093,
   "r38PQ1jw-xU": 1031,
@@ -614,14 +622,14 @@
   "Ory7pmzz17E": 1074,
   "e7VKgfrG92Q": 1538,
   "MDWke8GCs60": 362,
-  "WJAUihX7jqo": 693,
+  "WJAUihX7jqo": 695,
   "arSHqnqqJY8": 317,
   "L4U7flSlD3E": 1578,
   "1MOogZHRBcs": 3248,
   "LOrRje4l7Gs": 1461,
   "zHCuZ9-PS7Y": 1531,
   "MdmQaeovQ9k": 1083,
-  "a-vvwQP_H08": 8,
+  "a-vvwQP_H08": 5,
   "730AYO_Wx4s": 14,
   "6TUwJzOw9xo": 1511,
   "Ud4gfBsuolI": 275,
@@ -646,7 +654,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 130,
+  "p-VmW5hTenM": 134,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -655,7 +663,7 @@
   "k8wR7j19Zoo": 5,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 391,
+  "rkWNpsjlNNw": 392,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
