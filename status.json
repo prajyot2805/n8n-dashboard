@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:59:45.386034Z",
+ "generated_at": "2026-12-19T01:58:32.382344Z",
  "ps5": {
   "now": [
    {
@@ -36,7 +36,7 @@
    },
    {
     "kind": "work",
-    "text": "Issue: Cross Post (new)"
+    "text": "Issue: Cross Post (retry wait)"
    }
   ],
   "today": {
@@ -47,12 +47,12 @@
      "game": "Helldivers 2",
      "at": "2026-12-18T21:30:16.856000Z",
      "url": "https://youtube.com/shorts/K-_BjkLDxDE",
-     "views": 15,
+     "views": 78,
      "score": 69,
      "duration": 35,
      "from": "The Cremator Makes Up for the Arbitrator | Helldivers 2 PS5 4K",
-     "ig": false,
-     "fb_url": ""
+     "ig": true,
+     "fb_url": "https://www.facebook.com/reel/3721578401341309"
     }
    ],
    "uploads": [],
@@ -330,15 +330,15 @@
    {
     "id": "ISS-261218225502-abz",
     "title": "Cross Post",
-    "status": "new",
+    "status": "retry_wait",
     "at": "2026-12-18T22:55:02.128Z"
    }
   ],
   "totals": {
    "shorts_posted": 137,
-   "shorts_views": 126378,
+   "shorts_views": 126461,
    "videos": 58,
-   "video_views": 843
+   "video_views": 848
   },
   "per_day": [
    {
@@ -401,18 +401,18 @@
   "platforms": {
    "youtube": {
     "posted": 137,
-    "views": 126378,
+    "views": 126461,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 134,
-    "waiting": 1,
+    "posted": 135,
+    "waiting": 0,
     "failed": 2,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 118,
-    "waiting": 11,
+    "posted": 119,
+    "waiting": 10,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -450,7 +450,7 @@
     "game": "GTA 6",
     "at": "2026-12-13T03:46:05.293000Z",
     "url": "https://youtube.com/shorts/6TUwJzOw9xo",
-    "views": 1509,
+    "views": 1511,
     "score": "",
     "duration": 20,
     "from": "Mount Kalaga Waterfalls Are Made for Kayaks | GTA 6 PS5 4K",
@@ -463,7 +463,7 @@
     "game": "GTA 6",
     "at": "2026-12-12T07:30:53.192000Z",
     "url": "https://youtube.com/shorts/LOrRje4l7Gs",
-    "views": 1457,
+    "views": 1459,
     "score": 96,
     "duration": 28,
     "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
@@ -576,7 +576,7 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1777,
+  "Z6EL8f1oW4w": 1790,
   "yofz293U4d4": 790,
   "VZf0L6Ij4bU": 260,
   "cbZhpFzSUxQ": 222,
@@ -598,14 +598,14 @@
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
   "p2rwGz0V3yo": 1512,
-  "n1lfNN0SC6k": 793,
+  "n1lfNN0SC6k": 795,
   "RURTH18j2KM": 1051,
   "IN_IvbozQnM": 299,
-  "K-_BjkLDxDE": 15,
+  "K-_BjkLDxDE": 78,
   "NX5ftUVALe8": 822,
   "LNcQvgERH7A": 1476,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1272,
+  "xCIRmOD14Zw": 1273,
   "DMNXpEA9Ong": 364,
   "FBclBCY39JE": 786,
   "TdqGMi3JAOo": 1093,
@@ -620,12 +620,12 @@
   "arSHqnqqJY8": 317,
   "L4U7flSlD3E": 1578,
   "1MOogZHRBcs": 3248,
-  "LOrRje4l7Gs": 1457,
+  "LOrRje4l7Gs": 1459,
   "zHCuZ9-PS7Y": 1530,
   "MdmQaeovQ9k": 1083,
   "a-vvwQP_H08": 8,
   "730AYO_Wx4s": 14,
-  "6TUwJzOw9xo": 1509,
+  "6TUwJzOw9xo": 1511,
   "Ud4gfBsuolI": 275,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
@@ -648,13 +648,13 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 119,
+  "p-VmW5hTenM": 123,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
   "lJFbQ-MwiN0": 2,
   "2nHYkY6wCog": 0,
-  "k8wR7j19Zoo": 4,
+  "k8wR7j19Zoo": 5,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
   "rkWNpsjlNNw": 388,
