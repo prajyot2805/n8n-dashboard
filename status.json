@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T01:58:32.382344Z",
+ "generated_at": "2026-12-19T07:40:29.565890Z",
  "ps5": {
   "now": [
    {
@@ -35,8 +35,8 @@
     "text": "Issue: Cross Post (needs you)"
    },
    {
-    "kind": "work",
-    "text": "Issue: Cross Post (retry wait)"
+    "kind": "you",
+    "text": "Issue: Cross Post (needs you)"
    }
   ],
   "today": {
@@ -47,12 +47,25 @@
      "game": "Helldivers 2",
      "at": "2026-12-18T21:30:16.856000Z",
      "url": "https://youtube.com/shorts/K-_BjkLDxDE",
-     "views": 78,
+     "views": 122,
      "score": 69,
      "duration": 35,
      "from": "The Cremator Makes Up for the Arbitrator | Helldivers 2 PS5 4K",
      "ig": true,
      "fb_url": "https://www.facebook.com/reel/3721578401341309"
+    },
+    {
+     "id": "3OAzMSdZzg8_05",
+     "title": "Talking about one-star cops that use tasers in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-19T07:30:15.519000Z",
+     "url": "https://youtube.com/shorts/0I-vt39VkeA",
+     "views": 0,
+     "score": 80,
+     "duration": 31,
+     "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+     "ig": false,
+     "fb_url": ""
     }
    ],
    "uploads": [],
@@ -61,31 +74,15 @@
   },
   "up_next": [
    {
-    "id": "lJFbQ-MwiN0_03",
-    "title": "GTA 6: Jay goes from distracted to 'my mind is clear'",
-    "game": "GTA 6",
-    "at": "2026-12-19T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 86,
-    "duration": 24,
-    "from": "Lucia's Jungle Meditation Is Weirdly Relaxing | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "3OAzMSdZzg8_05",
-    "title": "Talking about one-star cops that use tasers in GTA 6",
+    "id": "6o5GZ3asbBE_01",
+    "title": "Is Andy's MLM pitch to Lucia a cult in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-19T14:30:00Z",
     "url": "",
     "views": null,
-    "score": 80,
-    "duration": 31,
-    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+    "score": 79,
+    "duration": 35,
+    "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -109,15 +106,15 @@
     "title_state": "claude"
    },
    {
-    "id": "6o5GZ3asbBE_01",
-    "title": "Is Andy's MLM pitch to Lucia a cult in GTA 6",
+    "id": "RvWOInQz4NE_01",
+    "title": "Single pipe to Twin Custom Silencers swap in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-20T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 79,
-    "duration": 35,
-    "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
+    "score": 78,
+    "duration": 26,
+    "from": "Two Wheel Fury Builds a Police-Chase Bike | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -125,15 +122,15 @@
     "title_state": "claude"
    },
    {
-    "id": "RvWOInQz4NE_01",
-    "title": "Single pipe to Twin Custom Silencers swap in GTA 6",
+    "id": "cQrHJVNURAs_04",
+    "title": "Hearing a don't give up now pep talk in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-20T14:30:00Z",
     "url": "",
     "views": null,
-    "score": 78,
-    "duration": 26,
-    "from": "Two Wheel Fury Builds a Police-Chase Bike | GTA 6 PS5 4K",
+    "score": 76,
+    "duration": 19,
+    "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -157,26 +154,10 @@
     "title_state": "check_sent"
    },
    {
-    "id": "cQrHJVNURAs_04",
-    "title": "Hearing a don't give up now pep talk in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-21T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 76,
-    "duration": 19,
-    "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
     "id": "lPlS7e9NScY_01",
     "title": "GTA 6: Inside Lowballers Customs lowrider garage in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-21T14:30:00Z",
+    "at": "2026-12-21T07:30:00Z",
     "url": "",
     "views": null,
     "score": 75,
@@ -187,19 +168,35 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "ePh0EqtZRf4_06",
+    "title": "Dispatch admitting they lost the suspect in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-21T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 74,
+    "duration": 22,
+    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
-   "S": 22,
+   "S": 23,
    "G": 36
   },
   "queue": {
-   "total": 90,
+   "total": 88,
    "by_game": {
-    "GTA 6": 61,
+    "GTA 6": 59,
     "Helldivers 2": 29
    },
-   "days_left": 30.0,
+   "days_left": 29.3,
    "per_day": 3
   },
   "videos": [
@@ -330,15 +327,15 @@
    {
     "id": "ISS-261218225502-abz",
     "title": "Cross Post",
-    "status": "retry_wait",
+    "status": "needs_you",
     "at": "2026-12-18T22:55:02.128Z"
    }
   ],
   "totals": {
-   "shorts_posted": 137,
-   "shorts_views": 126461,
+   "shorts_posted": 138,
+   "shorts_views": 126551,
    "videos": 58,
-   "video_views": 848
+   "video_views": 857
   },
   "per_day": [
    {
@@ -395,24 +392,24 @@
    },
    {
     "day": "2026-12-19",
-    "posted": 1
+    "posted": 2
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 137,
-    "views": 126461,
+    "posted": 138,
+    "views": 126551,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
     "posted": 135,
-    "waiting": 0,
+    "waiting": 1,
     "failed": 2,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 119,
-    "waiting": 10,
+    "waiting": 11,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -424,7 +421,7 @@
     "game": "GTA 6",
     "at": "2026-12-14T14:30:53.261000Z",
     "url": "https://youtube.com/shorts/e7VKgfrG92Q",
-    "views": 1536,
+    "views": 1538,
     "score": 93,
     "duration": 16,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -437,7 +434,7 @@
     "game": "GTA 6",
     "at": "2026-12-12T07:44:39.108000Z",
     "url": "https://youtube.com/shorts/zHCuZ9-PS7Y",
-    "views": 1530,
+    "views": 1531,
     "score": "",
     "duration": 33,
     "from": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
@@ -458,19 +455,6 @@
     "fb_url": ""
    },
    {
-    "id": "kK_QypSUb4g_01",
-    "title": "Following Dr Merle to the flush chamber as Jason in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-12T07:30:53.192000Z",
-    "url": "https://youtube.com/shorts/LOrRje4l7Gs",
-    "views": 1459,
-    "score": 96,
-    "duration": 28,
-    "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
-    "ig": true,
-    "fb_url": ""
-   },
-   {
     "id": "IveXmflX5oM_02",
     "title": "Escaping police with a biker pack on the highway in GTA 6",
     "game": "GTA 6",
@@ -482,6 +466,19 @@
     "from": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/2162348554373047"
+   },
+   {
+    "id": "1GtJzNEr6hw_02",
+    "title": "Stowing a $9,480 stash bag in a Declasse Burrito in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-13T21:30:14.860000Z",
+    "url": "https://youtube.com/shorts/xCIRmOD14Zw",
+    "views": 1277,
+    "score": 75,
+    "duration": 8,
+    "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1717936803245300"
    }
   ],
   "ok": true
@@ -530,7 +527,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26594,
+  "hFKKqp4URkA": 26599,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -551,7 +548,7 @@
   "i8kqIJiEwe4": 1526,
   "UYnx9kufBvE": 343,
   "f-xZGpy8EkE": 613,
-  "4bPgsO2Zt-M": 1158,
+  "4bPgsO2Zt-M": 1159,
   "zCz5rpqrQTE": 25,
   "DJu2psXa-Qo": 1023,
   "mT3BqtNXmfE": 1894,
@@ -566,19 +563,20 @@
   "z4xVd8EoXw8": 33,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
-  "7FcgHgp2fxU": 929,
+  "7FcgHgp2fxU": 930,
   "F5NfeWwub0E": 11,
   "KNAcM9F2tUI": 159,
   "ytX9zD08n-Q": 1124,
   "ec6hZrtXKmY": 972,
-  "vgMIRXE26O4": 1019,
+  "vgMIRXE26O4": 1020,
   "HzYEELZ4aNU": 494,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1790,
+  "Z6EL8f1oW4w": 1808,
   "yofz293U4d4": 790,
   "VZf0L6Ij4bU": 260,
+  "0I-vt39VkeA": 0,
   "cbZhpFzSUxQ": 222,
   "02bsvkWfchA": 200,
   "N60lR8pEwhg": 1021,
@@ -597,31 +595,31 @@
   "u216DqIol1s": 1917,
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
-  "p2rwGz0V3yo": 1512,
-  "n1lfNN0SC6k": 795,
-  "RURTH18j2KM": 1051,
+  "p2rwGz0V3yo": 1513,
+  "n1lfNN0SC6k": 799,
+  "RURTH18j2KM": 1052,
   "IN_IvbozQnM": 299,
-  "K-_BjkLDxDE": 78,
-  "NX5ftUVALe8": 822,
+  "K-_BjkLDxDE": 122,
+  "NX5ftUVALe8": 824,
   "LNcQvgERH7A": 1476,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1273,
+  "xCIRmOD14Zw": 1277,
   "DMNXpEA9Ong": 364,
-  "FBclBCY39JE": 786,
+  "FBclBCY39JE": 791,
   "TdqGMi3JAOo": 1093,
   "r38PQ1jw-xU": 1031,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 59,
   "dSeZ0vSgf_8": 1349,
   "Ory7pmzz17E": 1072,
-  "e7VKgfrG92Q": 1536,
+  "e7VKgfrG92Q": 1538,
   "MDWke8GCs60": 362,
   "WJAUihX7jqo": 691,
   "arSHqnqqJY8": 317,
   "L4U7flSlD3E": 1578,
   "1MOogZHRBcs": 3248,
   "LOrRje4l7Gs": 1459,
-  "zHCuZ9-PS7Y": 1530,
+  "zHCuZ9-PS7Y": 1531,
   "MdmQaeovQ9k": 1083,
   "a-vvwQP_H08": 8,
   "730AYO_Wx4s": 14,
@@ -648,7 +646,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 123,
+  "p-VmW5hTenM": 129,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -657,7 +655,7 @@
   "k8wR7j19Zoo": 5,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 388,
+  "rkWNpsjlNNw": 390,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
@@ -673,7 +671,7 @@
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 4,
   "uTLh6sSOSFk": 2,
-  "RvWOInQz4NE": 1,
+  "RvWOInQz4NE": 2,
   "CE5Rl4V_BAY": 3,
   "seXIa5UwWT4": 5,
   "IlpbfVVB1gw": 1,
