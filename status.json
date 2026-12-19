@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-19T18:05:26.295212Z",
+ "generated_at": "2026-12-19T21:34:36.090973Z",
  "ps5": {
   "now": [
-   {
-    "kind": "you",
-    "text": "Title check waiting for you: “Airburst Rocket Launcher vs Illuminate horde in Helldivers 2” (posts Mon 20:00)"
-   },
    {
     "kind": "you",
     "text": "Issue: Tips Auth (needs you)"
@@ -39,49 +35,23 @@
     "text": "Issue: Cross Post (needs you)"
    },
    {
-    "kind": "work",
-    "text": "Issue: Cross Post (retry wait)"
+    "kind": "you",
+    "text": "Issue: Cross Post (needs you)"
    }
   ],
   "today": {
    "posted": [
     {
-     "id": "tP-Y6jHL640_01",
-     "title": "Dropping an Orbital Napalm Barrage on bugs in Helldivers 2",
+     "id": "y0DrBXmTtlg_04",
+     "title": "Can a grenade stop a Heavy up close in Helldivers 2?",
      "game": "Helldivers 2",
-     "at": "2026-12-18T21:30:16.856000Z",
-     "url": "https://youtube.com/shorts/K-_BjkLDxDE",
-     "views": 148,
-     "score": 69,
-     "duration": 35,
-     "from": "The Cremator Makes Up for the Arbitrator | Helldivers 2 PS5 4K",
-     "ig": true,
-     "fb_url": "https://www.facebook.com/reel/3721578401341309"
-    },
-    {
-     "id": "3OAzMSdZzg8_05",
-     "title": "Talking about one-star cops that use tasers in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-19T07:30:15.519000Z",
-     "url": "https://youtube.com/shorts/0I-vt39VkeA",
-     "views": 41,
-     "score": 80,
-     "duration": 31,
-     "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
-     "ig": true,
-     "fb_url": ""
-    },
-    {
-     "id": "6o5GZ3asbBE_01",
-     "title": "Is Andy's MLM pitch to Lucia a cult in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-19T14:30:13.489000Z",
-     "url": "https://youtube.com/shorts/-yH4MhCpNOc",
-     "views": 372,
-     "score": 79,
-     "duration": 35,
-     "from": "Key Cloner Makes Supercar Theft Way Too Easy | GTA 6 PS5 4K",
-     "ig": true,
+     "at": "2026-12-19T21:30:19.397000Z",
+     "url": "https://youtube.com/shorts/VtgsQ0kZ-1Q",
+     "views": 1,
+     "score": 62,
+     "duration": 22,
+     "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
+     "ig": false,
      "fb_url": ""
     }
    ],
@@ -90,22 +60,6 @@
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "83BGmGgnGDw_02",
-    "title": "Orbital Napalm Barrage vs a bug breach in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-19T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 63,
-    "duration": 21,
-    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "RvWOInQz4NE_01",
     "title": "Single pipe to Twin Custom Silencers swap in GTA 6",
@@ -123,10 +77,42 @@
     "title_state": "claude"
    },
    {
+    "id": "Oq6WUFqmdp0_02",
+    "title": "GTA 6: Jason's uncle taught him to boost cars in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-20T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 77,
+    "duration": 30,
+    "from": "Jason and Lucia's Night Drive Through Vice City Streets | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "y0DrBXmTtlg_05",
+    "title": "If you're pinned, call the support weapon | Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-20T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 58,
+    "duration": 22,
+    "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
     "id": "cQrHJVNURAs_04",
     "title": "Hearing a don't give up now pep talk in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-20T14:30:00Z",
+    "at": "2026-12-21T07:30:00Z",
     "url": "",
     "views": null,
     "score": 76,
@@ -139,26 +125,10 @@
     "title_state": "claude"
    },
    {
-    "id": "9Ly23rGrqTw_02",
-    "title": "Airburst Rocket Launcher vs Illuminate horde in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-20T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 62,
-    "duration": 8,
-    "from": "The Airburst Rocket Owns Illuminate Hordes | Helldivers 2 PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "check_sent"
-   },
-   {
     "id": "lPlS7e9NScY_01",
     "title": "GTA 6: Inside Lowballers Customs lowrider garage in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-21T07:30:00Z",
+    "at": "2026-12-21T14:30:00Z",
     "url": "",
     "views": null,
     "score": 75,
@@ -171,15 +141,47 @@
     "title_state": "claude"
    },
    {
+    "id": "TckgvttyfL4_02",
+    "title": "Pinned mid-firefight? Reinforcements drop, democracy wins",
+    "game": "Helldivers 2",
+    "at": "2026-12-21T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 55,
+    "duration": 32,
+    "from": "Extraction Keeps Killing Our Whole Squad | Helldivers 2 PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
     "id": "ePh0EqtZRf4_06",
     "title": "Dispatch admitting they lost the suspect in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-21T14:30:00Z",
+    "at": "2026-12-22T07:30:00Z",
     "url": "",
     "views": null,
     "score": 74,
     "duration": 22,
     "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "CE5Rl4V_BAY_03",
+    "title": "Windsor Drop rear gets a red tow hook in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-22T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 74,
+    "duration": 22,
+    "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -192,12 +194,12 @@
    "G": 36
   },
   "queue": {
-   "total": 87,
+   "total": 84,
    "by_game": {
-    "GTA 6": 58,
-    "Helldivers 2": 29
+    "GTA 6": 60,
+    "Helldivers 2": 24
    },
-   "days_left": 29.0,
+   "days_left": 28.0,
    "per_day": 3
   },
   "videos": [
@@ -334,21 +336,17 @@
    {
     "id": "ISS-261219145444-7aq",
     "title": "Cross Post",
-    "status": "retry_wait",
+    "status": "needs_you",
     "at": "2026-12-19T14:54:44.339Z"
    }
   ],
   "totals": {
-   "shorts_posted": 139,
-   "shorts_views": 127048,
+   "shorts_posted": 140,
+   "shorts_views": 127183,
    "videos": 58,
    "video_views": 864
   },
   "per_day": [
-   {
-    "day": "2026-12-06",
-    "posted": 4
-   },
    {
     "day": "2026-12-07",
     "posted": 5
@@ -400,23 +398,27 @@
    {
     "day": "2026-12-19",
     "posted": 3
+   },
+   {
+    "day": "2026-12-20",
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 139,
-    "views": 127048,
+    "posted": 140,
+    "views": 127183,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
     "posted": 137,
-    "waiting": 0,
+    "waiting": 1,
     "failed": 2,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 119,
-    "waiting": 12,
+    "posted": 121,
+    "waiting": 11,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -449,25 +451,12 @@
     "fb_url": ""
    },
    {
-    "id": "IveXmflX5oM_02",
-    "title": "Escaping police with a biker pack on the highway in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-12T21:30:30.794000Z",
-    "url": "https://youtube.com/shorts/dSeZ0vSgf_8",
-    "views": 1349,
-    "score": 93,
-    "duration": 26,
-    "from": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/2162348554373047"
-   },
-   {
     "id": "1GtJzNEr6hw_02",
     "title": "Stowing a $9,480 stash bag in a Declasse Burrito in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-13T21:30:14.860000Z",
     "url": "https://youtube.com/shorts/xCIRmOD14Zw",
-    "views": 1280,
+    "views": 1282,
     "score": 75,
     "duration": 8,
     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
@@ -486,6 +475,19 @@
     "from": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/1756105433192703"
+   },
+   {
+    "id": "83BGmGgnGDw_03",
+    "title": "Taking down an Impaler with the Eruptor in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-14T21:30:13.502000Z",
+    "url": "https://youtube.com/shorts/RURTH18j2KM",
+    "views": 1052,
+    "score": 79,
+    "duration": 12,
+    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1018679694638872"
    }
   ],
   "ok": true
@@ -513,6 +515,7 @@
   "YTVhAYM3Ftg": 1298,
   "lfx64AWbC9s": 429,
   "8I9h6Bq48vY": 699,
+  "VtgsQ0kZ-1Q": 1,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 664,
   "Kk_Tzm_5roU": 334,
@@ -534,7 +537,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26613,
+  "hFKKqp4URkA": 26614,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -570,7 +573,7 @@
   "z4xVd8EoXw8": 33,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
-  "-yH4MhCpNOc": 372,
+  "-yH4MhCpNOc": 460,
   "7FcgHgp2fxU": 930,
   "F5NfeWwub0E": 11,
   "KNAcM9F2tUI": 159,
@@ -581,7 +584,7 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1820,
+  "Z6EL8f1oW4w": 1825,
   "yofz293U4d4": 790,
   "VZf0L6Ij4bU": 260,
   "0I-vt39VkeA": 41,
@@ -593,25 +596,25 @@
   "1OrinF8f9Zo": 1026,
   "QOBskqEdGVM": 1049,
   "5HlOpjFfI7k": 1290,
-  "dNyHcRIoze8": 613,
+  "dNyHcRIoze8": 616,
   "FSGaZmL3Xtk": 975,
   "sbtLsV8C7oA": 108,
   "fSQC8WcUPt0": 1021,
   "9XUMRuh26s4": 1175,
   "Dpsjthja3_U": 7,
-  "lT135MrV5Ok": 1474,
+  "lT135MrV5Ok": 1476,
   "u216DqIol1s": 1917,
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
   "p2rwGz0V3yo": 1513,
   "n1lfNN0SC6k": 805,
   "RURTH18j2KM": 1052,
-  "IN_IvbozQnM": 301,
-  "K-_BjkLDxDE": 148,
+  "IN_IvbozQnM": 302,
+  "K-_BjkLDxDE": 176,
   "NX5ftUVALe8": 824,
   "LNcQvgERH7A": 1476,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1280,
+  "xCIRmOD14Zw": 1282,
   "DMNXpEA9Ong": 366,
   "FBclBCY39JE": 791,
   "TdqGMi3JAOo": 1093,
@@ -619,14 +622,14 @@
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 59,
   "dSeZ0vSgf_8": 1349,
-  "Ory7pmzz17E": 1074,
+  "Ory7pmzz17E": 1075,
   "e7VKgfrG92Q": 1538,
   "MDWke8GCs60": 362,
-  "WJAUihX7jqo": 695,
+  "WJAUihX7jqo": 697,
   "arSHqnqqJY8": 317,
   "L4U7flSlD3E": 1578,
   "1MOogZHRBcs": 3248,
-  "LOrRje4l7Gs": 1461,
+  "LOrRje4l7Gs": 1462,
   "zHCuZ9-PS7Y": 1531,
   "MdmQaeovQ9k": 1083,
   "a-vvwQP_H08": 5,
