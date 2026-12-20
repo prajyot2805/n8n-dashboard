@@ -1,7 +1,11 @@
 {
- "generated_at": "2026-12-20T00:27:35.244648Z",
+ "generated_at": "2026-12-20T05:30:29.200528Z",
  "ps5": {
   "now": [
+   {
+    "kind": "you",
+    "text": "Title check waiting for you: “GTA 6: Jason's uncle taught him to boost cars in GTA 6” (posts Sun 13:00)"
+   },
    {
     "kind": "you",
     "text": "Issue: Tips Auth (needs you)"
@@ -47,7 +51,7 @@
      "game": "Helldivers 2",
      "at": "2026-12-19T21:30:19.397000Z",
      "url": "https://youtube.com/shorts/VtgsQ0kZ-1Q",
-     "views": 220,
+     "views": 247,
      "score": 62,
      "duration": 22,
      "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
@@ -61,31 +65,31 @@
   },
   "up_next": [
    {
-    "id": "RvWOInQz4NE_01",
-    "title": "Single pipe to Twin Custom Silencers swap in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-20T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 78,
-    "duration": 26,
-    "from": "Two Wheel Fury Builds a Police-Chase Bike | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
     "id": "Oq6WUFqmdp0_02",
     "title": "GTA 6: Jason's uncle taught him to boost cars in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-20T14:30:00Z",
+    "at": "2026-12-20T07:30:00Z",
     "url": "",
     "views": null,
     "score": 77,
     "duration": 30,
     "from": "Jason and Lucia's Night Drive Through Vice City Streets | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": false,
+    "note": "",
+    "title_state": "check_sent"
+   },
+   {
+    "id": "RvWOInQz4NE_01",
+    "title": "Single pipe to Twin Custom Silencers swap in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-20T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 78,
+    "duration": 26,
+    "from": "Two Wheel Fury Builds a Police-Chase Bike | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -211,7 +215,7 @@
     "status": "clipped",
     "shorts_made": 5,
     "shorts_posted": 3,
-    "views": 5
+    "views": 6
    },
    {
     "title": "GTA 6: The prettiest bird in the game",
@@ -342,9 +346,9 @@
   ],
   "totals": {
    "shorts_posted": 140,
-   "shorts_views": 127497,
+   "shorts_views": 127573,
    "videos": 58,
-   "video_views": 868
+   "video_views": 876
   },
   "per_day": [
    {
@@ -407,7 +411,7 @@
   "platforms": {
    "youtube": {
     "posted": 140,
-    "views": 127497,
+    "views": 127573,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
@@ -430,7 +434,7 @@
     "game": "GTA 6",
     "at": "2026-12-14T14:30:53.261000Z",
     "url": "https://youtube.com/shorts/e7VKgfrG92Q",
-    "views": 1538,
+    "views": 1539,
     "score": 93,
     "duration": 16,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -438,25 +442,12 @@
     "fb_url": "https://www.facebook.com/reel/1056205840833889"
    },
    {
-    "id": "tip_T7_1_1a9f",
-    "title": "Taking a kayak down a waterfall in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-13T03:46:05.293000Z",
-    "url": "https://youtube.com/shorts/6TUwJzOw9xo",
-    "views": 1511,
-    "score": "",
-    "duration": 20,
-    "from": "Mount Kalaga Waterfalls Are Made for Kayaks | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": ""
-   },
-   {
     "id": "1GtJzNEr6hw_02",
     "title": "Stowing a $9,480 stash bag in a Declasse Burrito in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-13T21:30:14.860000Z",
     "url": "https://youtube.com/shorts/xCIRmOD14Zw",
-    "views": 1283,
+    "views": 1286,
     "score": 75,
     "duration": 8,
     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
@@ -482,12 +473,25 @@
     "game": "Helldivers 2",
     "at": "2026-12-14T21:30:13.502000Z",
     "url": "https://youtube.com/shorts/RURTH18j2KM",
-    "views": 1053,
+    "views": 1054,
     "score": 79,
     "duration": 12,
     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/1018679694638872"
+   },
+   {
+    "id": "tP-Y6jHL640_04",
+    "title": "Flaming a bug chokepoint with the Cremator in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-15T21:30:17.055000Z",
+    "url": "https://youtube.com/shorts/NX5ftUVALe8",
+    "views": 824,
+    "score": 78,
+    "duration": 28,
+    "from": "The Cremator Makes Up for the Arbitrator | Helldivers 2 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/2073283806703008"
    }
   ],
   "ok": true
@@ -515,7 +519,7 @@
   "YTVhAYM3Ftg": 1298,
   "lfx64AWbC9s": 429,
   "8I9h6Bq48vY": 699,
-  "VtgsQ0kZ-1Q": 220,
+  "VtgsQ0kZ-1Q": 247,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 664,
   "Kk_Tzm_5roU": 334,
@@ -537,7 +541,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26614,
+  "hFKKqp4URkA": 26617,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -584,17 +588,17 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1828,
+  "Z6EL8f1oW4w": 1838,
   "yofz293U4d4": 790,
   "VZf0L6Ij4bU": 260,
-  "0I-vt39VkeA": 42,
+  "0I-vt39VkeA": 43,
   "cbZhpFzSUxQ": 222,
   "02bsvkWfchA": 200,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
-  "OT7MlXo1f_k": 1373,
+  "OT7MlXo1f_k": 1375,
   "1OrinF8f9Zo": 1026,
-  "QOBskqEdGVM": 1049,
+  "QOBskqEdGVM": 1050,
   "5HlOpjFfI7k": 1290,
   "dNyHcRIoze8": 616,
   "FSGaZmL3Xtk": 975,
@@ -607,14 +611,14 @@
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
   "p2rwGz0V3yo": 1513,
-  "n1lfNN0SC6k": 805,
-  "RURTH18j2KM": 1053,
+  "n1lfNN0SC6k": 809,
+  "RURTH18j2KM": 1054,
   "IN_IvbozQnM": 303,
-  "K-_BjkLDxDE": 184,
+  "K-_BjkLDxDE": 206,
   "NX5ftUVALe8": 824,
   "LNcQvgERH7A": 1476,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1283,
+  "xCIRmOD14Zw": 1286,
   "DMNXpEA9Ong": 366,
   "FBclBCY39JE": 791,
   "TdqGMi3JAOo": 1093,
@@ -623,8 +627,8 @@
   "WdhRkS2rK3M": 59,
   "dSeZ0vSgf_8": 1349,
   "Ory7pmzz17E": 1075,
-  "e7VKgfrG92Q": 1538,
-  "MDWke8GCs60": 362,
+  "e7VKgfrG92Q": 1539,
+  "MDWke8GCs60": 363,
   "WJAUihX7jqo": 696,
   "arSHqnqqJY8": 318,
   "L4U7flSlD3E": 1578,
@@ -657,7 +661,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 138,
+  "p-VmW5hTenM": 142,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -666,7 +670,7 @@
   "k8wR7j19Zoo": 5,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 392,
+  "rkWNpsjlNNw": 394,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
@@ -677,7 +681,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 40,
+  "lPlS7e9NScY": 41,
   "Oq6WUFqmdp0": 5,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 4,
@@ -692,6 +696,6 @@
   "BWeiIPRBsX0": 3,
   "kK_QypSUb4g": 0,
   "ZJs8vrVDNwU": 7,
-  "Sf4gElOEB1E": 5
+  "Sf4gElOEB1E": 6
  }
 }
