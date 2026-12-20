@@ -1,54 +1,9 @@
 {
- "generated_at": "2026-12-20T16:49:27.676553Z",
+ "generated_at": "2026-12-20T20:26:55.980072Z",
  "ps5": {
-  "now": [
-   {
-    "kind": "you",
-    "text": "Issue: Cross Post (needs you)"
-   }
-  ],
+  "now": [],
   "today": {
-   "posted": [
-    {
-     "id": "y0DrBXmTtlg_04",
-     "title": "Can a grenade stop a Heavy up close in Helldivers 2?",
-     "game": "Helldivers 2",
-     "at": "2026-12-19T21:30:19.397000Z",
-     "url": "https://youtube.com/shorts/VtgsQ0kZ-1Q",
-     "views": 246,
-     "score": 62,
-     "duration": 22,
-     "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
-     "ig": true,
-     "fb_url": "https://www.facebook.com/reel/1175726202099455"
-    },
-    {
-     "id": "cQrHJVNURAs_04",
-     "title": "Hearing a don't give up now pep talk in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-20T07:30:17.066000Z",
-     "url": "https://youtube.com/shorts/OARCDzotwvU",
-     "views": 1041,
-     "score": 76,
-     "duration": 19,
-     "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
-     "ig": true,
-     "fb_url": ""
-    },
-    {
-     "id": "1GtJzNEr6hw_06",
-     "title": "Are Kolt & Associates searching the roof for Jason in GTA 6?",
-     "game": "GTA 6",
-     "at": "2026-12-20T14:30:48.867000Z",
-     "url": "https://youtube.com/shorts/CgVk409QV5o",
-     "views": 173,
-     "score": 67,
-     "duration": 18,
-     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
-     "ig": true,
-     "fb_url": ""
-    }
-   ],
+   "posted": [],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
@@ -144,6 +99,54 @@
     "score": 73,
     "duration": 26,
     "from": "Kyle Went Full Hulk and Wiped the Robbery | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "TckgvttyfL4_02",
+    "title": "Pinned mid-firefight? Reinforcements drop, democracy wins",
+    "game": "Helldivers 2",
+    "at": "2026-12-22T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 55,
+    "duration": 32,
+    "from": "Extraction Keeps Killing Our Whole Squad | Helldivers 2 PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "3OAzMSdZzg8_07",
+    "title": "Why is nobody depositing this cash in GTA 6?",
+    "game": "GTA 6",
+    "at": "2026-12-23T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 73,
+    "duration": 34,
+    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "D9IwOx0XqNM_02",
+    "title": "Nice or loud? GTA 6 crew debates the heist plan",
+    "game": "GTA 6",
+    "at": "2026-12-23T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 72,
+    "duration": 25,
+    "from": "GTA 6's Chapter 2 Ending Hits Hard | PS5",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -246,25 +249,14 @@
     "views": 1
    }
   ],
-  "issues": [
-   {
-    "id": "ISS-261218145447-smu",
-    "title": "Cross Post",
-    "status": "needs_you",
-    "at": "2026-12-18T14:54:47.435Z"
-   }
-  ],
+  "issues": [],
   "totals": {
    "shorts_posted": 142,
-   "shorts_views": 128874,
+   "shorts_views": 129042,
    "videos": 58,
-   "video_views": 886
+   "video_views": 890
   },
   "per_day": [
-   {
-    "day": "2026-12-07",
-    "posted": 5
-   },
    {
     "day": "2026-12-08",
     "posted": 3
@@ -316,12 +308,16 @@
    {
     "day": "2026-12-20",
     "posted": 3
+   },
+   {
+    "day": "2026-12-21",
+    "posted": 0
    }
   ],
   "platforms": {
    "youtube": {
     "posted": 142,
-    "views": 128874,
+    "views": 129042,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
@@ -331,8 +327,8 @@
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 122,
-    "waiting": 12,
+    "posted": 123,
+    "waiting": 11,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -344,7 +340,7 @@
     "game": "GTA 6",
     "at": "2026-12-14T14:30:53.261000Z",
     "url": "https://youtube.com/shorts/e7VKgfrG92Q",
-    "views": 1539,
+    "views": 1540,
     "score": 93,
     "duration": 16,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -357,12 +353,25 @@
     "game": "GTA 6",
     "at": "2026-12-13T21:30:14.860000Z",
     "url": "https://youtube.com/shorts/xCIRmOD14Zw",
-    "views": 1294,
+    "views": 1298,
     "score": 75,
     "duration": 8,
     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/1717936803245300"
+   },
+   {
+    "id": "cQrHJVNURAs_04",
+    "title": "Hearing a don't give up now pep talk in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-20T07:30:17.066000Z",
+    "url": "https://youtube.com/shorts/OARCDzotwvU",
+    "views": 1079,
+    "score": 76,
+    "duration": 19,
+    "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": ""
    },
    {
     "id": "83BGmGgnGDw_03",
@@ -378,25 +387,12 @@
     "fb_url": "https://www.facebook.com/reel/1018679694638872"
    },
    {
-    "id": "cQrHJVNURAs_04",
-    "title": "Hearing a don't give up now pep talk in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-20T07:30:17.066000Z",
-    "url": "https://youtube.com/shorts/OARCDzotwvU",
-    "views": 1041,
-    "score": 76,
-    "duration": 19,
-    "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": ""
-   },
-   {
     "id": "tP-Y6jHL640_04",
     "title": "Flaming a bug chokepoint with the Cremator in Helldivers 2",
     "game": "Helldivers 2",
     "at": "2026-12-15T21:30:17.055000Z",
     "url": "https://youtube.com/shorts/NX5ftUVALe8",
-    "views": 825,
+    "views": 830,
     "score": 78,
     "duration": 28,
     "from": "The Cremator Makes Up for the Arbitrator | Helldivers 2 PS5 4K",
@@ -429,7 +425,7 @@
   "YTVhAYM3Ftg": 1298,
   "lfx64AWbC9s": 429,
   "8I9h6Bq48vY": 699,
-  "VtgsQ0kZ-1Q": 246,
+  "VtgsQ0kZ-1Q": 248,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 664,
   "Kk_Tzm_5roU": 334,
@@ -451,7 +447,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26621,
+  "hFKKqp4URkA": 26625,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -466,12 +462,12 @@
   "1AcbgLBQeCw": 1228,
   "QfSO1UXKkwU": 479,
   "qMA1R4vHCWs": 13,
-  "-irOEWAmzaA": 1362,
+  "-irOEWAmzaA": 1363,
   "zTLAoLn6blo": 1477,
   "25MVUMhaLEc": 1750,
   "i8kqIJiEwe4": 1526,
   "UYnx9kufBvE": 343,
-  "f-xZGpy8EkE": 613,
+  "f-xZGpy8EkE": 615,
   "4bPgsO2Zt-M": 1159,
   "zCz5rpqrQTE": 26,
   "DJu2psXa-Qo": 1025,
@@ -498,8 +494,8 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1846,
-  "OARCDzotwvU": 1041,
+  "Z6EL8f1oW4w": 1853,
+  "OARCDzotwvU": 1079,
   "yofz293U4d4": 790,
   "VZf0L6Ij4bU": 260,
   "0I-vt39VkeA": 43,
@@ -514,35 +510,35 @@
   "dNyHcRIoze8": 616,
   "FSGaZmL3Xtk": 975,
   "sbtLsV8C7oA": 109,
-  "fSQC8WcUPt0": 1021,
+  "fSQC8WcUPt0": 1022,
   "9XUMRuh26s4": 1175,
   "Dpsjthja3_U": 7,
   "lT135MrV5Ok": 1476,
-  "u216DqIol1s": 1917,
+  "u216DqIol1s": 1918,
   "dJk4606s6t0": 1373,
   "rEa_Dx0Tztw": 1104,
   "p2rwGz0V3yo": 1513,
-  "n1lfNN0SC6k": 812,
+  "n1lfNN0SC6k": 814,
   "RURTH18j2KM": 1058,
   "IN_IvbozQnM": 303,
-  "K-_BjkLDxDE": 256,
-  "NX5ftUVALe8": 825,
+  "K-_BjkLDxDE": 293,
+  "NX5ftUVALe8": 830,
   "LNcQvgERH7A": 1476,
   "6K5T6jU9QnM": 1364,
-  "xCIRmOD14Zw": 1294,
-  "DMNXpEA9Ong": 367,
+  "xCIRmOD14Zw": 1298,
+  "DMNXpEA9Ong": 368,
   "FBclBCY39JE": 791,
-  "CgVk409QV5o": 173,
+  "CgVk409QV5o": 231,
   "TdqGMi3JAOo": 1093,
   "r38PQ1jw-xU": 1031,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 59,
   "dSeZ0vSgf_8": 1349,
-  "Ory7pmzz17E": 1075,
-  "e7VKgfrG92Q": 1539,
-  "MDWke8GCs60": 364,
+  "Ory7pmzz17E": 1076,
+  "e7VKgfrG92Q": 1540,
+  "MDWke8GCs60": 365,
   "WJAUihX7jqo": 696,
-  "arSHqnqqJY8": 318,
+  "arSHqnqqJY8": 320,
   "L4U7flSlD3E": 1579,
   "1MOogZHRBcs": 3248,
   "LOrRje4l7Gs": 1462,
@@ -573,7 +569,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 151,
+  "p-VmW5hTenM": 155,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
