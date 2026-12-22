@@ -1,39 +1,33 @@
 {
- "generated_at": "2026-12-21T20:47:32.577204Z",
+ "generated_at": "2026-12-22T02:32:42.472525Z",
  "ps5": {
   "now": [
    {
     "kind": "you",
-    "text": "Title check waiting for you: “Helldivers 2: can you stand clear of the barrage?” (posts Tue 03:00)"
-   },
-   {
-    "kind": "work",
-    "text": "Issue: ps5-analyst.service (new)"
+    "text": "Issue: Analyst job failed on VM (needs you)"
    }
   ],
   "today": {
-   "posted": [],
+   "posted": [
+    {
+     "id": "XR8hMT8dmuQ_05",
+     "title": "Can you stand clear of the barrage in Helldivers 2?",
+     "game": "Helldivers 2",
+     "at": "2026-12-21T21:30:27.922000Z",
+     "url": "https://youtube.com/shorts/JDrIHIfXw1g",
+     "views": 56,
+     "score": 55,
+     "duration": 18,
+     "from": "Fire Is the Best Weapon Against Bugs | Helldivers 2 PS5 4K",
+     "ig": true,
+     "fb_url": "https://www.facebook.com/reel/3112621765756794"
+    }
+   ],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "XR8hMT8dmuQ_05",
-    "title": "Helldivers 2: can you stand clear of the barrage?",
-    "game": "Helldivers 2",
-    "at": "2026-12-21T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 55,
-    "duration": 18,
-    "from": "Fire Is the Best Weapon Against Bugs | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
    {
     "id": "lPlS7e9NScY_01",
     "title": "GTA 6: Inside Lowballers Customs lowrider garage in GTA 6",
@@ -168,12 +162,12 @@
    "G": 37
   },
   "queue": {
-   "total": 77,
+   "total": 76,
    "by_game": {
     "GTA 6": 58,
-    "Helldivers 2": 19
+    "Helldivers 2": 18
    },
-   "days_left": 25.7,
+   "days_left": 25.3,
    "per_day": 3
   },
   "videos": [
@@ -261,16 +255,16 @@
   "issues": [
    {
     "id": "ISS-261221203701-r99",
-    "title": "ps5-analyst.service",
-    "status": "new",
+    "title": "Analyst job failed on VM",
+    "status": "needs_you",
     "at": "2026-12-21T20:37:01.533Z"
    }
   ],
   "totals": {
-   "shorts_posted": 145,
-   "shorts_views": 131257,
+   "shorts_posted": 146,
+   "shorts_views": 131369,
    "videos": 58,
-   "video_views": 920
+   "video_views": 2121
   },
   "per_day": [
    {
@@ -327,24 +321,24 @@
    },
    {
     "day": "2026-12-22",
-    "posted": 0
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 145,
-    "views": 131257,
+    "posted": 146,
+    "views": 131369,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 143,
+    "posted": 144,
     "waiting": 0,
     "failed": 2,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 126,
-    "waiting": 11,
+    "posted": 128,
+    "waiting": 10,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -364,25 +358,12 @@
     "fb_url": "https://www.facebook.com/reel/2422449445168506"
    },
    {
-    "id": "83BGmGgnGDw_03",
-    "title": "Taking down an Impaler with the Eruptor in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-14T21:30:13.502000Z",
-    "url": "https://youtube.com/shorts/RURTH18j2KM",
-    "views": 1060,
-    "score": 79,
-    "duration": 12,
-    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1018679694638872"
-   },
-   {
     "id": "7OeDe1RP5LE_06",
     "title": "Helldivers 2: The Airburst Rocket Launcher does not differentiate between enemies and friends",
     "game": "Helldivers 2",
     "at": "2026-12-20T21:30:13.889000Z",
     "url": "https://youtube.com/shorts/9DuAaKvtC9k",
-    "views": 1055,
+    "views": 1067,
     "score": 46,
     "duration": 30,
     "from": "Green Bugs Are Breaking Helldivers 2 Squads | PS5 4K",
@@ -395,12 +376,12 @@
     "game": "GTA 6",
     "at": "2026-12-21T07:30:12.646000Z",
     "url": "https://youtube.com/shorts/eT83H3SxDN0",
-    "views": 914,
+    "views": 926,
     "score": 62,
     "duration": 8,
     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
     "ig": true,
-    "fb_url": ""
+    "fb_url": "https://www.facebook.com/reel/1899466731469678"
    },
    {
     "id": "tP-Y6jHL640_04",
@@ -414,6 +395,19 @@
     "from": "The Cremator Makes Up for the Arbitrator | Helldivers 2 PS5 4K",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/2073283806703008"
+   },
+   {
+    "id": "83BGmGgnGDw_01",
+    "title": "Waiting out a wipe with no reinforcements in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-16T21:30:18.265000Z",
+    "url": "https://youtube.com/shorts/n1lfNN0SC6k",
+    "views": 815,
+    "score": 77,
+    "duration": 28,
+    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1487329872924739"
    }
   ],
   "ok": true
@@ -427,7 +421,7 @@
   "_bnDIO6ZOeo": 1415,
   "k3aeGtTL464": 814,
   "U8i6h36yVDY": 173,
-  "9DuAaKvtC9k": 1055,
+  "9DuAaKvtC9k": 1067,
   "79_ZyoNT1jg": 924,
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
@@ -447,6 +441,7 @@
   "JY5Gays_MfQ": 664,
   "Kk_Tzm_5roU": 334,
   "L0panz385uc": 210,
+  "JDrIHIfXw1g": 56,
   "Xl5h0OnkN74": 229,
   "2-wNg1d5mvU": 1142,
   "JavkYpp_WSo": 484,
@@ -460,11 +455,11 @@
   "7muW9nuzBqM": 324,
   "G-lFBOoijAE": 37,
   "zgX33pMgAF0": 603,
-  "6_EZFFO1cc0": 667,
+  "6_EZFFO1cc0": 668,
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1685,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26653,
+  "hFKKqp4URkA": 26658,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -476,7 +471,7 @@
   "-UhIaH95dhs": 98,
   "Ea_2u5g1NQA": 1085,
   "08S4R_4k-s4": 96,
-  "1AcbgLBQeCw": 1228,
+  "1AcbgLBQeCw": 1229,
   "QfSO1UXKkwU": 479,
   "qMA1R4vHCWs": 13,
   "-irOEWAmzaA": 1363,
@@ -506,12 +501,12 @@
   "KNAcM9F2tUI": 159,
   "ytX9zD08n-Q": 1126,
   "ec6hZrtXKmY": 972,
-  "vgMIRXE26O4": 1027,
+  "vgMIRXE26O4": 1029,
   "HzYEELZ4aNU": 498,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 1886,
+  "Z6EL8f1oW4w": 1892,
   "OARCDzotwvU": 1082,
   "yofz293U4d4": 790,
   "VZf0L6Ij4bU": 260,
@@ -522,13 +517,13 @@
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1375,
   "1OrinF8f9Zo": 1026,
-  "QOBskqEdGVM": 1053,
+  "QOBskqEdGVM": 1054,
   "5HlOpjFfI7k": 1292,
   "dNyHcRIoze8": 616,
   "FSGaZmL3Xtk": 975,
   "sbtLsV8C7oA": 109,
   "fSQC8WcUPt0": 1022,
-  "9XUMRuh26s4": 1175,
+  "9XUMRuh26s4": 1176,
   "Dpsjthja3_U": 7,
   "lT135MrV5Ok": 1476,
   "u216DqIol1s": 1918,
@@ -544,19 +539,19 @@
   "6K5T6jU9QnM": 1364,
   "xCIRmOD14Zw": 1303,
   "DMNXpEA9Ong": 371,
-  "eT83H3SxDN0": 914,
+  "eT83H3SxDN0": 926,
   "FBclBCY39JE": 791,
-  "CgVk409QV5o": 286,
+  "CgVk409QV5o": 294,
   "TdqGMi3JAOo": 1093,
   "r38PQ1jw-xU": 1031,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 59,
   "dSeZ0vSgf_8": 1349,
-  "dwkWKcqF3yQ": 65,
+  "dwkWKcqF3yQ": 67,
   "Ory7pmzz17E": 1079,
-  "e7VKgfrG92Q": 1544,
+  "e7VKgfrG92Q": 1548,
   "MDWke8GCs60": 365,
-  "WJAUihX7jqo": 699,
+  "WJAUihX7jqo": 700,
   "arSHqnqqJY8": 320,
   "L4U7flSlD3E": 1579,
   "1MOogZHRBcs": 3249,
@@ -582,13 +577,14 @@
   "gTX0z2q4rXw": 10,
   "LB8-bROhsBA": 9,
   "0U7r2RVi1TI": 8,
+  "IVZI7UfJkH4": 1198,
   "Kpe0srbAOZc": 17,
   "x6tnvdd_BCg": 47,
   "AqVZGcqdjoI": 4,
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 170,
+  "p-VmW5hTenM": 173,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
