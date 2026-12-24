@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-24T16:43:13.012428Z",
+ "generated_at": "2026-12-24T21:50:06.644606Z",
  "ps5": {
   "now": [
-   {
-    "kind": "you",
-    "text": "Title check waiting for you: “Orbital Napalm Barrage vs a bug breach in Helldivers 2” (posts Fri 03:00)"
-   },
    {
     "kind": "you",
     "text": "Issue: Analyst job failed on VM (needs you)"
@@ -14,41 +10,15 @@
   "today": {
    "posted": [
     {
-     "id": "y0DrBXmTtlg_05",
-     "title": "Calling in a support weapon while pinned in Helldivers 2",
+     "id": "83BGmGgnGDw_02",
+     "title": "Using Orbital Napalm Barrage on a bug breach in Helldivers 2",
      "game": "Helldivers 2",
-     "at": "2026-12-23T21:30:27.545000Z",
-     "url": "https://youtube.com/shorts/Z4ffyXw-Bk4",
-     "views": 201,
-     "score": 58,
-     "duration": 22,
-     "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
-     "ig": true,
-     "fb_url": "https://www.facebook.com/reel/1190709730604079"
-    },
-    {
-     "id": "lPlS7e9NScY_01",
-     "title": "Visiting Lowballers Customs lowrider garage in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-24T07:30:28.152000Z",
-     "url": "https://youtube.com/shorts/EaJuAMDoUt4",
-     "views": 158,
-     "score": 75,
-     "duration": 19,
-     "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
-     "ig": true,
-     "fb_url": ""
-    },
-    {
-     "id": "CE5Rl4V_BAY_03",
-     "title": "Putting a red tow hook on the Windsor Drop rear in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-24T14:30:42.340000Z",
-     "url": "https://youtube.com/shorts/V-ZFdq9h_kM",
-     "views": 211,
-     "score": 74,
-     "duration": 22,
-     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
+     "at": "2026-12-24T21:30:32.900000Z",
+     "url": "https://youtube.com/shorts/tDTsQZB4TZs",
+     "views": 0,
+     "score": 63,
+     "duration": 21,
+     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
      "ig": false,
      "fb_url": ""
     }
@@ -58,22 +28,6 @@
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "83BGmGgnGDw_02",
-    "title": "Orbital Napalm Barrage vs a bug breach in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-24T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 63,
-    "duration": 21,
-    "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
    {
     "id": "ePh0EqtZRf4_06",
     "title": "Dispatch admitting they lost the suspect in GTA 6",
@@ -153,19 +107,67 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "ghHKWZuBD24_04",
+    "title": "Air support still missing as the bugs close in",
+    "game": "Helldivers 2",
+    "at": "2026-12-26T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 55,
+    "duration": 28,
+    "from": "The Airburst Launcher Is Underrated | Helldivers 2 PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "xDW0dL14BXo_03",
+    "title": "GTA 6: Lucia inside vs Mom on the front yard",
+    "game": "GTA 6",
+    "at": "2026-12-27T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 66,
+    "duration": 28,
+    "from": "The San Andreas House Is a Chore Simulator | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "CE5Rl4V_BAY_01",
+    "title": "Windsor Drop gets a maxed Stage 4 engine in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-27T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 66,
+    "duration": 17,
+    "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
-   "S": 31,
+   "S": 32,
    "G": 39
   },
   "queue": {
-   "total": 68,
+   "total": 67,
    "by_game": {
     "GTA 6": 52,
-    "Helldivers 2": 16
+    "Helldivers 2": 15
    },
-   "days_left": 22.7,
+   "days_left": 22.3,
    "per_day": 3
   },
   "videos": [
@@ -177,7 +179,7 @@
     "status": "clipped",
     "shorts_made": 5,
     "shorts_posted": 3,
-    "views": 7
+    "views": 8
    },
    {
     "title": "GTA 6: The prettiest bird in the game",
@@ -259,16 +261,12 @@
    }
   ],
   "totals": {
-   "shorts_posted": 154,
-   "shorts_views": 134864,
+   "shorts_posted": 155,
+   "shorts_views": 135257,
    "videos": 58,
-   "video_views": 973
+   "video_views": 978
   },
   "per_day": [
-   {
-    "day": "2026-12-11",
-    "posted": 4
-   },
    {
     "day": "2026-12-12",
     "posted": 4
@@ -320,23 +318,27 @@
    {
     "day": "2026-12-24",
     "posted": 3
+   },
+   {
+    "day": "2026-12-25",
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 154,
-    "views": 134864,
+    "posted": 155,
+    "views": 135257,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 150,
+    "posted": 151,
     "waiting": 1,
     "failed": 3,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 134,
-    "waiting": 12,
+    "posted": 136,
+    "waiting": 11,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -348,7 +350,7 @@
     "game": "GTA 6",
     "at": "2026-12-22T07:30:39.219000Z",
     "url": "https://youtube.com/shorts/vP8_FvnOQnY",
-    "views": 1203,
+    "views": 1202,
     "score": 60,
     "duration": 34,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -361,7 +363,7 @@
     "game": "Helldivers 2",
     "at": "2026-12-20T21:30:13.889000Z",
     "url": "https://youtube.com/shorts/9DuAaKvtC9k",
-    "views": 1157,
+    "views": 1159,
     "score": 46,
     "duration": 30,
     "from": "Green Bugs Are Breaking Helldivers 2 Squads | PS5 4K",
@@ -387,7 +389,7 @@
     "game": "GTA 6",
     "at": "2026-12-21T07:30:12.646000Z",
     "url": "https://youtube.com/shorts/eT83H3SxDN0",
-    "views": 1029,
+    "views": 1038,
     "score": 62,
     "duration": 8,
     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
@@ -419,7 +421,7 @@
   "_bnDIO6ZOeo": 1415,
   "k3aeGtTL464": 814,
   "U8i6h36yVDY": 173,
-  "9DuAaKvtC9k": 1157,
+  "9DuAaKvtC9k": 1159,
   "79_ZyoNT1jg": 924,
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
@@ -432,11 +434,11 @@
   "qpcaqb9wPhE": 1289,
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
-  "djLzExu5U8E": 447,
+  "djLzExu5U8E": 456,
   "lfx64AWbC9s": 429,
   "8I9h6Bq48vY": 699,
   "VtgsQ0kZ-1Q": 253,
-  "Z4ffyXw-Bk4": 201,
+  "Z4ffyXw-Bk4": 253,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 665,
   "Kk_Tzm_5roU": 334,
@@ -444,7 +446,7 @@
   "JDrIHIfXw1g": 118,
   "Xl5h0OnkN74": 229,
   "2-wNg1d5mvU": 1142,
-  "JavkYpp_WSo": 484,
+  "JavkYpp_WSo": 485,
   "MfSj3tgaFpU": 0,
   "caSyk-Vxkas": 47,
   "qhqnLjrGDJs": 36,
@@ -459,7 +461,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1686,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26677,
+  "hFKKqp4URkA": 26678,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 287,
   "cOlK11j-8lc": 378,
@@ -486,7 +488,7 @@
   "mT3BqtNXmfE": 1896,
   "RTlvJk9OgUA": 1270,
   "avEK-LPYTC0": 1364,
-  "noEKF8NND5E": 197,
+  "noEKF8NND5E": 223,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
   "jFU953S7xJ8": 46,
@@ -497,9 +499,9 @@
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
   "-yH4MhCpNOc": 533,
-  "TzCv-LJp1eQ": 374,
+  "TzCv-LJp1eQ": 382,
   "0B8yz2Ka900": 133,
-  "7FcgHgp2fxU": 932,
+  "7FcgHgp2fxU": 933,
   "F5NfeWwub0E": 11,
   "KNAcM9F2tUI": 160,
   "ytX9zD08n-Q": 1128,
@@ -509,7 +511,7 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 2008,
+  "Z6EL8f1oW4w": 2013,
   "OARCDzotwvU": 1093,
   "yofz293U4d4": 791,
   "VZf0L6Ij4bU": 260,
@@ -531,39 +533,40 @@
   "lT135MrV5Ok": 1478,
   "u216DqIol1s": 1919,
   "dJk4606s6t0": 1373,
-  "rEa_Dx0Tztw": 1104,
-  "p2rwGz0V3yo": 1515,
+  "rEa_Dx0Tztw": 1106,
+  "p2rwGz0V3yo": 1517,
   "n1lfNN0SC6k": 817,
+  "tDTsQZB4TZs": 0,
   "RURTH18j2KM": 1061,
   "IN_IvbozQnM": 302,
   "K-_BjkLDxDE": 315,
   "NX5ftUVALe8": 830,
-  "EaJuAMDoUt4": 158,
+  "EaJuAMDoUt4": 185,
   "LNcQvgERH7A": 1476,
   "6K5T6jU9QnM": 1366,
   "xCIRmOD14Zw": 1310,
   "DMNXpEA9Ong": 381,
-  "eT83H3SxDN0": 1029,
+  "eT83H3SxDN0": 1038,
   "FBclBCY39JE": 791,
   "CgVk409QV5o": 308,
   "TdqGMi3JAOo": 1094,
   "r38PQ1jw-xU": 1032,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 61,
-  "V-ZFdq9h_kM": 211,
+  "V-ZFdq9h_kM": 457,
   "dSeZ0vSgf_8": 1350,
   "dwkWKcqF3yQ": 76,
   "Ory7pmzz17E": 1083,
   "e7VKgfrG92Q": 1567,
   "MDWke8GCs60": 368,
-  "vP8_FvnOQnY": 1203,
-  "WJAUihX7jqo": 715,
+  "vP8_FvnOQnY": 1202,
+  "WJAUihX7jqo": 716,
   "arSHqnqqJY8": 322,
   "L4U7flSlD3E": 1579,
   "1MOogZHRBcs": 3262,
-  "LOrRje4l7Gs": 1466,
+  "LOrRje4l7Gs": 1467,
   "zHCuZ9-PS7Y": 1531,
-  "MdmQaeovQ9k": 1083,
+  "MdmQaeovQ9k": 1084,
   "a-vvwQP_H08": 6,
   "730AYO_Wx4s": 14,
   "6TUwJzOw9xo": 1518,
@@ -589,7 +592,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 195,
+  "p-VmW5hTenM": 196,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -598,7 +601,7 @@
   "k8wR7j19Zoo": 5,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 415,
+  "rkWNpsjlNNw": 417,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
@@ -609,7 +612,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 59,
+  "lPlS7e9NScY": 60,
   "Oq6WUFqmdp0": 5,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 4,
@@ -624,6 +627,6 @@
   "BWeiIPRBsX0": 3,
   "kK_QypSUb4g": 0,
   "ZJs8vrVDNwU": 7,
-  "Sf4gElOEB1E": 7
+  "Sf4gElOEB1E": 8
  }
 }
