@@ -1,11 +1,7 @@
 {
- "generated_at": "2026-12-25T16:44:24.312895Z",
+ "generated_at": "2026-12-25T21:48:46.181055Z",
  "ps5": {
   "now": [
-   {
-    "kind": "you",
-    "text": "Title check waiting for you: “Pinned mid-firefight? Reinforcements drop, democracy wins” (posts Sat 03:00)"
-   },
    {
     "kind": "you",
     "text": "Issue: Analyst job failed on VM (needs you)"
@@ -14,42 +10,16 @@
   "today": {
    "posted": [
     {
-     "id": "83BGmGgnGDw_02",
-     "title": "Using Orbital Napalm Barrage on a bug breach in Helldivers 2",
+     "id": "TckgvttyfL4_02",
+     "title": "Calling in reinforcements during a firefight in Helldivers 2",
      "game": "Helldivers 2",
-     "at": "2026-12-24T21:30:32.900000Z",
-     "url": "https://youtube.com/shorts/tDTsQZB4TZs",
-     "views": 283,
-     "score": 63,
-     "duration": 21,
-     "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
-     "ig": true,
-     "fb_url": "https://www.facebook.com/reel/1642520797199482"
-    },
-    {
-     "id": "IlpbfVVB1gw_02",
-     "title": "Can a 3-star police blockade stop this getaway in GTA 6?",
-     "game": "GTA 6",
-     "at": "2026-12-25T07:30:12.178000Z",
-     "url": "https://youtube.com/shorts/-mn20VK8Jw8",
-     "views": 327,
-     "score": 62,
-     "duration": 8,
-     "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
-     "ig": true,
-     "fb_url": ""
-    },
-    {
-     "id": "IlpbfVVB1gw_06",
-     "title": "Losing the cops in a city chase in GTA 6",
-     "game": "GTA 6",
-     "at": "2026-12-25T14:30:54.230000Z",
-     "url": "https://youtube.com/shorts/_F6xDQViuKo",
-     "views": 100,
-     "score": 69,
-     "duration": 26,
-     "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
-     "ig": true,
+     "at": "2026-12-25T21:30:30.560000Z",
+     "url": "https://youtube.com/shorts/YRS7yZcZGl8",
+     "views": 0,
+     "score": 55,
+     "duration": 32,
+     "from": "Extraction Keeps Killing Our Whole Squad | Helldivers 2 PS5",
+     "ig": false,
      "fb_url": ""
     }
    ],
@@ -58,22 +28,6 @@
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "TckgvttyfL4_02",
-    "title": "Pinned mid-firefight? Reinforcements drop, democracy wins",
-    "game": "Helldivers 2",
-    "at": "2026-12-25T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 55,
-    "duration": 32,
-    "from": "Extraction Keeps Killing Our Whole Squad | Helldivers 2 PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
    {
     "id": "ePh0EqtZRf4_06",
     "title": "Dispatch admitting they lost the suspect in GTA 6",
@@ -153,6 +107,54 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "YiFseOnuyq4_03",
+    "title": "3 weapon requests in 20 seconds: Helldivers 2 stratagems",
+    "game": "Helldivers 2",
+    "at": "2026-12-27T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 53,
+    "duration": 20,
+    "from": "The Orbital Gatling Barrage Melts Bug Hordes | Helldivers 2 PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "CE5Rl4V_BAY_01",
+    "title": "Windsor Drop gets a maxed Stage 4 engine in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-28T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 66,
+    "duration": 17,
+    "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "IlpbfVVB1gw_04",
+    "title": "Employees Only door blown open with explosives in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-28T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 66,
+    "duration": 8,
+    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
@@ -160,12 +162,12 @@
    "G": 40
   },
   "queue": {
-   "total": 65,
+   "total": 64,
    "by_game": {
     "GTA 6": 50,
-    "Helldivers 2": 15
+    "Helldivers 2": 14
    },
-   "days_left": 21.7,
+   "days_left": 21.3,
    "per_day": 3
   },
   "videos": [
@@ -259,16 +261,12 @@
    }
   ],
   "totals": {
-   "shorts_posted": 157,
-   "shorts_views": 136934,
+   "shorts_posted": 158,
+   "shorts_views": 137116,
    "videos": 58,
-   "video_views": 992
+   "video_views": 996
   },
   "per_day": [
-   {
-    "day": "2026-12-12",
-    "posted": 4
-   },
    {
     "day": "2026-12-13",
     "posted": 4
@@ -320,23 +318,27 @@
    {
     "day": "2026-12-25",
     "posted": 3
+   },
+   {
+    "day": "2026-12-26",
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 157,
-    "views": 136934,
+    "posted": 158,
+    "views": 137116,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
     "posted": 154,
-    "waiting": 0,
+    "waiting": 1,
     "failed": 3,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 137,
-    "waiting": 12,
+    "posted": 139,
+    "waiting": 11,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -387,7 +389,7 @@
     "game": "GTA 6",
     "at": "2026-12-21T07:30:12.646000Z",
     "url": "https://youtube.com/shorts/eT83H3SxDN0",
-    "views": 1047,
+    "views": 1048,
     "score": 62,
     "duration": 8,
     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
@@ -400,7 +402,7 @@
     "game": "GTA 6",
     "at": "2026-12-24T14:30:42.340000Z",
     "url": "https://youtube.com/shorts/V-ZFdq9h_kM",
-    "views": 923,
+    "views": 939,
     "score": 74,
     "duration": 22,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -423,6 +425,7 @@
   "79_ZyoNT1jg": 924,
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
+  "YRS7yZcZGl8": 0,
   "6oNpggoXkXc": 624,
   "S1yxC6H_lnE": 572,
   "hLD165HKOws": 929,
@@ -432,11 +435,11 @@
   "qpcaqb9wPhE": 1289,
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
-  "djLzExu5U8E": 473,
+  "djLzExu5U8E": 475,
   "lfx64AWbC9s": 429,
   "8I9h6Bq48vY": 699,
   "VtgsQ0kZ-1Q": 253,
-  "Z4ffyXw-Bk4": 375,
+  "Z4ffyXw-Bk4": 384,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 665,
   "Kk_Tzm_5roU": 334,
@@ -459,9 +462,9 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1686,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26681,
+  "hFKKqp4URkA": 26683,
   "6yDBHnQN7Tw": 165,
-  "Lo4ewxWzn18": 287,
+  "Lo4ewxWzn18": 288,
   "cOlK11j-8lc": 378,
   "MC4y5ZYRO3w": 1118,
   "BBrCI5sVRUY": 335,
@@ -509,7 +512,7 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 2038,
+  "Z6EL8f1oW4w": 2046,
   "OARCDzotwvU": 1093,
   "yofz293U4d4": 791,
   "VZf0L6Ij4bU": 260,
@@ -534,30 +537,30 @@
   "rEa_Dx0Tztw": 1106,
   "p2rwGz0V3yo": 1517,
   "n1lfNN0SC6k": 817,
-  "tDTsQZB4TZs": 283,
+  "tDTsQZB4TZs": 302,
   "RURTH18j2KM": 1061,
   "IN_IvbozQnM": 302,
   "K-_BjkLDxDE": 315,
   "NX5ftUVALe8": 832,
-  "EaJuAMDoUt4": 383,
+  "EaJuAMDoUt4": 403,
   "LNcQvgERH7A": 1477,
   "6K5T6jU9QnM": 1366,
   "xCIRmOD14Zw": 1310,
   "DMNXpEA9Ong": 389,
-  "eT83H3SxDN0": 1047,
+  "eT83H3SxDN0": 1048,
   "FBclBCY39JE": 791,
   "CgVk409QV5o": 308,
   "TdqGMi3JAOo": 1094,
   "r38PQ1jw-xU": 1032,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 61,
-  "V-ZFdq9h_kM": 923,
-  "-mn20VK8Jw8": 327,
-  "_F6xDQViuKo": 100,
+  "V-ZFdq9h_kM": 939,
+  "-mn20VK8Jw8": 377,
+  "_F6xDQViuKo": 153,
   "dSeZ0vSgf_8": 1350,
   "dwkWKcqF3yQ": 80,
   "Ory7pmzz17E": 1083,
-  "e7VKgfrG92Q": 1568,
+  "e7VKgfrG92Q": 1569,
   "MDWke8GCs60": 368,
   "vP8_FvnOQnY": 1205,
   "WJAUihX7jqo": 717,
@@ -592,7 +595,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 199,
+  "p-VmW5hTenM": 200,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -612,7 +615,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 68,
+  "lPlS7e9NScY": 71,
   "Oq6WUFqmdp0": 5,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 5,
