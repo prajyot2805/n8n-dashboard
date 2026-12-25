@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T09:19:34.606209Z",
+ "generated_at": "2026-12-25T16:44:24.312895Z",
  "ps5": {
   "now": [
    {
     "kind": "you",
-    "text": "Title check waiting for you: “Getaway car loses the cops in a city chase in GTA 6” (posts Fri 20:00)"
+    "text": "Title check waiting for you: “Pinned mid-firefight? Reinforcements drop, democracy wins” (posts Sat 03:00)"
    },
    {
     "kind": "you",
@@ -19,7 +19,7 @@
      "game": "Helldivers 2",
      "at": "2026-12-24T21:30:32.900000Z",
      "url": "https://youtube.com/shorts/tDTsQZB4TZs",
-     "views": 230,
+     "views": 283,
      "score": 63,
      "duration": 21,
      "from": "Random Squad Carried Me on Helldive 9 | Helldivers 2 PS5 4K",
@@ -32,9 +32,22 @@
      "game": "GTA 6",
      "at": "2026-12-25T07:30:12.178000Z",
      "url": "https://youtube.com/shorts/-mn20VK8Jw8",
-     "views": 135,
+     "views": 327,
      "score": 62,
      "duration": 8,
+     "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": ""
+    },
+    {
+     "id": "IlpbfVVB1gw_06",
+     "title": "Losing the cops in a city chase in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-25T14:30:54.230000Z",
+     "url": "https://youtube.com/shorts/_F6xDQViuKo",
+     "views": 100,
+     "score": 69,
+     "duration": 26,
      "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
      "ig": true,
      "fb_url": ""
@@ -45,22 +58,6 @@
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "IlpbfVVB1gw_06",
-    "title": "Getaway car loses the cops in a city chase in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-25T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 69,
-    "duration": 26,
-    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
    {
     "id": "TckgvttyfL4_02",
     "title": "Pinned mid-firefight? Reinforcements drop, democracy wins",
@@ -73,9 +70,9 @@
     "from": "Extraction Keeps Killing Our Whole Squad | Helldivers 2 PS5",
     "ig": false,
     "fb_url": "",
-    "guess": true,
+    "guess": false,
     "note": "",
-    "title_state": "claude"
+    "title_state": "check_sent"
    },
    {
     "id": "ePh0EqtZRf4_06",
@@ -159,16 +156,16 @@
    }
   ],
   "test": {
-   "S": 32,
+   "S": 33,
    "G": 40
   },
   "queue": {
-   "total": 66,
+   "total": 65,
    "by_game": {
-    "GTA 6": 51,
+    "GTA 6": 50,
     "Helldivers 2": 15
    },
-   "days_left": 22.0,
+   "days_left": 21.7,
    "per_day": 3
   },
   "videos": [
@@ -249,7 +246,7 @@
     "at": "2026-12-08T12:43:03Z",
     "status": "clipped",
     "shorts_made": 6,
-    "shorts_posted": 1,
+    "shorts_posted": 2,
     "views": 1
    }
   ],
@@ -262,10 +259,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 156,
-   "shorts_views": 136356,
+   "shorts_posted": 157,
+   "shorts_views": 136934,
    "videos": 58,
-   "video_views": 985
+   "video_views": 992
   },
   "per_day": [
    {
@@ -322,24 +319,24 @@
    },
    {
     "day": "2026-12-25",
-    "posted": 2
+    "posted": 3
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 156,
-    "views": 136356,
+    "posted": 157,
+    "views": 136934,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 153,
+    "posted": 154,
     "waiting": 0,
     "failed": 3,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 137,
-    "waiting": 11,
+    "waiting": 12,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -351,7 +348,7 @@
     "game": "GTA 6",
     "at": "2026-12-22T07:30:39.219000Z",
     "url": "https://youtube.com/shorts/vP8_FvnOQnY",
-    "views": 1204,
+    "views": 1205,
     "score": 60,
     "duration": 34,
     "from": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -364,7 +361,7 @@
     "game": "Helldivers 2",
     "at": "2026-12-20T21:30:13.889000Z",
     "url": "https://youtube.com/shorts/9DuAaKvtC9k",
-    "views": 1161,
+    "views": 1160,
     "score": 46,
     "duration": 30,
     "from": "Green Bugs Are Breaking Helldivers 2 Squads | PS5 4K",
@@ -390,7 +387,7 @@
     "game": "GTA 6",
     "at": "2026-12-21T07:30:12.646000Z",
     "url": "https://youtube.com/shorts/eT83H3SxDN0",
-    "views": 1044,
+    "views": 1047,
     "score": 62,
     "duration": 8,
     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
@@ -403,7 +400,7 @@
     "game": "GTA 6",
     "at": "2026-12-24T14:30:42.340000Z",
     "url": "https://youtube.com/shorts/V-ZFdq9h_kM",
-    "views": 827,
+    "views": 923,
     "score": 74,
     "duration": 22,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -422,7 +419,7 @@
   "_bnDIO6ZOeo": 1415,
   "k3aeGtTL464": 814,
   "U8i6h36yVDY": 173,
-  "9DuAaKvtC9k": 1161,
+  "9DuAaKvtC9k": 1160,
   "79_ZyoNT1jg": 924,
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
@@ -435,11 +432,11 @@
   "qpcaqb9wPhE": 1289,
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
-  "djLzExu5U8E": 468,
+  "djLzExu5U8E": 473,
   "lfx64AWbC9s": 429,
   "8I9h6Bq48vY": 699,
   "VtgsQ0kZ-1Q": 253,
-  "Z4ffyXw-Bk4": 341,
+  "Z4ffyXw-Bk4": 375,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 665,
   "Kk_Tzm_5roU": 334,
@@ -489,7 +486,7 @@
   "mT3BqtNXmfE": 1896,
   "RTlvJk9OgUA": 1270,
   "avEK-LPYTC0": 1364,
-  "noEKF8NND5E": 285,
+  "noEKF8NND5E": 308,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
   "jFU953S7xJ8": 46,
@@ -500,7 +497,7 @@
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
   "-yH4MhCpNOc": 533,
-  "TzCv-LJp1eQ": 397,
+  "TzCv-LJp1eQ": 400,
   "0B8yz2Ka900": 133,
   "7FcgHgp2fxU": 933,
   "F5NfeWwub0E": 11,
@@ -512,7 +509,7 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 2028,
+  "Z6EL8f1oW4w": 2038,
   "OARCDzotwvU": 1093,
   "yofz293U4d4": 791,
   "VZf0L6Ij4bU": 260,
@@ -521,7 +518,7 @@
   "02bsvkWfchA": 199,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
-  "OT7MlXo1f_k": 1376,
+  "OT7MlXo1f_k": 1379,
   "1OrinF8f9Zo": 1026,
   "QOBskqEdGVM": 1057,
   "5HlOpjFfI7k": 1292,
@@ -537,32 +534,33 @@
   "rEa_Dx0Tztw": 1106,
   "p2rwGz0V3yo": 1517,
   "n1lfNN0SC6k": 817,
-  "tDTsQZB4TZs": 230,
+  "tDTsQZB4TZs": 283,
   "RURTH18j2KM": 1061,
   "IN_IvbozQnM": 302,
   "K-_BjkLDxDE": 315,
   "NX5ftUVALe8": 832,
-  "EaJuAMDoUt4": 331,
+  "EaJuAMDoUt4": 383,
   "LNcQvgERH7A": 1477,
   "6K5T6jU9QnM": 1366,
   "xCIRmOD14Zw": 1310,
-  "DMNXpEA9Ong": 387,
-  "eT83H3SxDN0": 1044,
+  "DMNXpEA9Ong": 389,
+  "eT83H3SxDN0": 1047,
   "FBclBCY39JE": 791,
   "CgVk409QV5o": 308,
   "TdqGMi3JAOo": 1094,
   "r38PQ1jw-xU": 1032,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 61,
-  "V-ZFdq9h_kM": 827,
-  "-mn20VK8Jw8": 135,
+  "V-ZFdq9h_kM": 923,
+  "-mn20VK8Jw8": 327,
+  "_F6xDQViuKo": 100,
   "dSeZ0vSgf_8": 1350,
-  "dwkWKcqF3yQ": 79,
+  "dwkWKcqF3yQ": 80,
   "Ory7pmzz17E": 1083,
   "e7VKgfrG92Q": 1568,
   "MDWke8GCs60": 368,
-  "vP8_FvnOQnY": 1204,
-  "WJAUihX7jqo": 716,
+  "vP8_FvnOQnY": 1205,
+  "WJAUihX7jqo": 717,
   "arSHqnqqJY8": 322,
   "L4U7flSlD3E": 1579,
   "1MOogZHRBcs": 3262,
@@ -594,7 +592,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 198,
+  "p-VmW5hTenM": 199,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -603,7 +601,7 @@
   "k8wR7j19Zoo": 5,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 417,
+  "rkWNpsjlNNw": 419,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
@@ -614,7 +612,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 64,
+  "lPlS7e9NScY": 68,
   "Oq6WUFqmdp0": 5,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 5,
