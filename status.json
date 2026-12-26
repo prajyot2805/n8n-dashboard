@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T08:53:54.574899Z",
+ "generated_at": "2026-12-26T15:30:37.535664Z",
  "ps5": {
   "now": [
    {
     "kind": "you",
-    "text": "Title check waiting for you: “Windsor Drop gets a maxed Stage 4 engine in GTA 6” (posts Sat 20:00)"
+    "text": "Title check waiting for you: “Air support still missing as the bugs close in” (posts Sun 03:00)"
    },
    {
     "kind": "you",
@@ -19,7 +19,7 @@
      "game": "Helldivers 2",
      "at": "2026-12-25T21:30:30.560000Z",
      "url": "https://youtube.com/shorts/YRS7yZcZGl8",
-     "views": 129,
+     "views": 151,
      "score": 55,
      "duration": 32,
      "from": "Extraction Keeps Killing Our Whole Squad | Helldivers 2 PS5",
@@ -32,11 +32,24 @@
      "game": "GTA 6",
      "at": "2026-12-26T07:30:14.091000Z",
      "url": "https://youtube.com/shorts/DdHvBAyapi4",
-     "views": 28,
+     "views": 93,
      "score": 62,
      "duration": 35,
      "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
-     "ig": false,
+     "ig": true,
+     "fb_url": ""
+    },
+    {
+     "id": "CE5Rl4V_BAY_01",
+     "title": "Upgrading the Windsor Drop to a Stage 4 engine in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-26T14:31:02.721000Z",
+     "url": "https://youtube.com/shorts/aW3qNhsIhTU",
+     "views": 32,
+     "score": 66,
+     "duration": 17,
+     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
+     "ig": true,
      "fb_url": ""
     }
    ],
@@ -45,22 +58,6 @@
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "CE5Rl4V_BAY_01",
-    "title": "Windsor Drop gets a maxed Stage 4 engine in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-26T14:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 66,
-    "duration": 17,
-    "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
    {
     "id": "ghHKWZuBD24_04",
     "title": "Air support still missing as the bugs close in",
@@ -73,9 +70,9 @@
     "from": "The Airburst Launcher Is Underrated | Helldivers 2 PS5",
     "ig": false,
     "fb_url": "",
-    "guess": true,
+    "guess": false,
     "note": "",
-    "title_state": "claude"
+    "title_state": "check_sent"
    },
    {
     "id": "ePh0EqtZRf4_06",
@@ -160,15 +157,15 @@
   ],
   "test": {
    "S": 33,
-   "G": 41
+   "G": 42
   },
   "queue": {
-   "total": 63,
+   "total": 62,
    "by_game": {
-    "GTA 6": 49,
+    "GTA 6": 48,
     "Helldivers 2": 14
    },
-   "days_left": 21.0,
+   "days_left": 20.7,
    "per_day": 3
   },
   "videos": [
@@ -262,10 +259,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 159,
-   "shorts_views": 137695,
+   "shorts_posted": 160,
+   "shorts_views": 137927,
    "videos": 58,
-   "video_views": 1000
+   "video_views": 1006
   },
   "per_day": [
    {
@@ -322,24 +319,24 @@
    },
    {
     "day": "2026-12-26",
-    "posted": 2
+    "posted": 3
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 159,
-    "views": 137695,
+    "posted": 160,
+    "views": 137927,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 155,
-    "waiting": 1,
+    "posted": 157,
+    "waiting": 0,
     "failed": 3,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 140,
-    "waiting": 11,
+    "waiting": 12,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -385,6 +382,19 @@
     "fb_url": "https://www.facebook.com/reel/2422449445168506"
    },
    {
+    "id": "CE5Rl4V_BAY_03",
+    "title": "Putting a red tow hook on the Windsor Drop rear in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-24T14:30:42.340000Z",
+    "url": "https://youtube.com/shorts/V-ZFdq9h_kM",
+    "views": 1051,
+    "score": 74,
+    "duration": 22,
+    "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1487278942832211"
+   },
+   {
     "id": "1GtJzNEr6hw_04",
     "title": "Shooting a charging guard dog with the Duke 1922 in GTA 6",
     "game": "GTA 6",
@@ -396,19 +406,6 @@
     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/1899466731469678"
-   },
-   {
-    "id": "CE5Rl4V_BAY_03",
-    "title": "Putting a red tow hook on the Windsor Drop rear in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-24T14:30:42.340000Z",
-    "url": "https://youtube.com/shorts/V-ZFdq9h_kM",
-    "views": 1047,
-    "score": 74,
-    "duration": 22,
-    "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1487278942832211"
    }
   ],
   "ok": true
@@ -426,7 +423,7 @@
   "79_ZyoNT1jg": 924,
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
-  "YRS7yZcZGl8": 129,
+  "YRS7yZcZGl8": 151,
   "6oNpggoXkXc": 624,
   "S1yxC6H_lnE": 572,
   "hLD165HKOws": 929,
@@ -436,7 +433,7 @@
   "qpcaqb9wPhE": 1289,
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
-  "djLzExu5U8E": 480,
+  "djLzExu5U8E": 496,
   "lfx64AWbC9s": 429,
   "8I9h6Bq48vY": 699,
   "VtgsQ0kZ-1Q": 253,
@@ -447,8 +444,8 @@
   "L0panz385uc": 210,
   "JDrIHIfXw1g": 118,
   "Xl5h0OnkN74": 229,
-  "2-wNg1d5mvU": 1142,
-  "JavkYpp_WSo": 485,
+  "2-wNg1d5mvU": 1143,
+  "JavkYpp_WSo": 486,
   "MfSj3tgaFpU": 0,
   "caSyk-Vxkas": 47,
   "qhqnLjrGDJs": 36,
@@ -513,8 +510,8 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 2061,
-  "DdHvBAyapi4": 28,
+  "Z6EL8f1oW4w": 2070,
+  "DdHvBAyapi4": 93,
   "OARCDzotwvU": 1093,
   "yofz293U4d4": 791,
   "VZf0L6Ij4bU": 260,
@@ -523,12 +520,12 @@
   "02bsvkWfchA": 199,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
-  "OT7MlXo1f_k": 1379,
+  "OT7MlXo1f_k": 1380,
   "1OrinF8f9Zo": 1026,
   "QOBskqEdGVM": 1057,
   "5HlOpjFfI7k": 1292,
   "dNyHcRIoze8": 619,
-  "FSGaZmL3Xtk": 975,
+  "FSGaZmL3Xtk": 976,
   "sbtLsV8C7oA": 109,
   "fSQC8WcUPt0": 1021,
   "9XUMRuh26s4": 1179,
@@ -539,33 +536,34 @@
   "rEa_Dx0Tztw": 1106,
   "p2rwGz0V3yo": 1517,
   "n1lfNN0SC6k": 817,
-  "tDTsQZB4TZs": 329,
+  "tDTsQZB4TZs": 344,
   "RURTH18j2KM": 1064,
   "IN_IvbozQnM": 302,
   "K-_BjkLDxDE": 315,
   "NX5ftUVALe8": 832,
-  "EaJuAMDoUt4": 450,
+  "EaJuAMDoUt4": 453,
   "LNcQvgERH7A": 1477,
   "6K5T6jU9QnM": 1366,
   "xCIRmOD14Zw": 1312,
   "DMNXpEA9Ong": 389,
   "eT83H3SxDN0": 1050,
-  "FBclBCY39JE": 791,
+  "FBclBCY39JE": 792,
   "CgVk409QV5o": 309,
   "TdqGMi3JAOo": 1094,
   "r38PQ1jw-xU": 1032,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 62,
-  "V-ZFdq9h_kM": 1047,
-  "-mn20VK8Jw8": 446,
-  "_F6xDQViuKo": 255,
+  "aW3qNhsIhTU": 32,
+  "V-ZFdq9h_kM": 1051,
+  "-mn20VK8Jw8": 460,
+  "_F6xDQViuKo": 301,
   "dSeZ0vSgf_8": 1351,
   "dwkWKcqF3yQ": 83,
   "Ory7pmzz17E": 1083,
   "e7VKgfrG92Q": 1569,
   "MDWke8GCs60": 369,
   "vP8_FvnOQnY": 1204,
-  "WJAUihX7jqo": 719,
+  "WJAUihX7jqo": 720,
   "arSHqnqqJY8": 322,
   "L4U7flSlD3E": 1579,
   "1MOogZHRBcs": 3264,
@@ -597,7 +595,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 202,
+  "p-VmW5hTenM": 204,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -606,7 +604,7 @@
   "k8wR7j19Zoo": 5,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 419,
+  "rkWNpsjlNNw": 423,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
