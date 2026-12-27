@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-27T09:48:45.094515Z",
+ "generated_at": "2026-12-27T16:47:27.557585Z",
  "ps5": {
   "now": [
    {
     "kind": "you",
-    "text": "Title check waiting for you: “GTA 6: Finished lowrider leaves Lowballers Customs in GTA 6” (posts Sun 20:00)"
+    "text": "Title check waiting for you: “1 minute left, still calling sentries in Helldivers 2” (posts Mon 03:00)"
    },
    {
     "kind": "you",
@@ -19,7 +19,7 @@
      "game": "Helldivers 2",
      "at": "2026-12-26T21:30:36.184000Z",
      "url": "https://youtube.com/shorts/kovbgxQa3V4",
-     "views": 222,
+     "views": 272,
      "score": 55,
      "duration": 28,
      "from": "The Airburst Launcher Is Underrated | Helldivers 2 PS5",
@@ -32,10 +32,23 @@
      "game": "GTA 6",
      "at": "2026-12-27T07:30:23.537000Z",
      "url": "https://youtube.com/shorts/d6KdGwMYLsc",
-     "views": 168,
+     "views": 188,
      "score": 66,
      "duration": 8,
      "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": ""
+    },
+    {
+     "id": "lPlS7e9NScY_02",
+     "title": "Driving a lowrider out of Lowballers Customs in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-27T14:30:44.194000Z",
+     "url": "https://youtube.com/shorts/cxArV6xQjjg",
+     "views": 166,
+     "score": 63,
+     "duration": 6,
+     "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
      "ig": true,
      "fb_url": ""
     }
@@ -46,36 +59,20 @@
   },
   "up_next": [
    {
-    "id": "lPlS7e9NScY_02",
-    "title": "GTA 6: Finished lowrider leaves Lowballers Customs in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-27T14:30:00Z",
+    "id": "TckgvttyfL4_03",
+    "title": "1 minute left, still calling sentries in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-27T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 63,
-    "duration": 6,
-    "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
+    "score": 47,
+    "duration": 20,
+    "from": "Extraction Keeps Killing Our Whole Squad | Helldivers 2 PS5",
     "ig": false,
     "fb_url": "",
     "guess": false,
     "note": "",
     "title_state": "check_sent"
-   },
-   {
-    "id": "YiFseOnuyq4_03",
-    "title": "3 weapon requests in 20 seconds: Helldivers 2 stratagems",
-    "game": "Helldivers 2",
-    "at": "2026-12-27T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 53,
-    "duration": 20,
-    "from": "The Orbital Gatling Barrage Melts Bug Hordes | Helldivers 2 PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
    },
    {
     "id": "ePh0EqtZRf4_06",
@@ -110,15 +107,15 @@
     "title_state": "claude"
    },
    {
-    "id": "qIsrqx0nCrg_04",
-    "title": "One second to extraction: Freedom forever in Helldivers 2",
+    "id": "YiFseOnuyq4_03",
+    "title": "3 weapon requests in 20 seconds: Helldivers 2 stratagems",
     "game": "Helldivers 2",
     "at": "2026-12-28T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 52,
-    "duration": 21,
-    "from": "The Airburst Rocket Launcher Is Overpowered | Helldivers 2 PS5",
+    "score": 53,
+    "duration": 20,
+    "from": "The Orbital Gatling Barrage Melts Bug Hordes | Helldivers 2 PS5",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -160,15 +157,15 @@
   ],
   "test": {
    "S": 33,
-   "G": 43
+   "G": 44
   },
   "queue": {
-   "total": 60,
+   "total": 59,
    "by_game": {
-    "GTA 6": 47,
+    "GTA 6": 46,
     "Helldivers 2": 13
    },
-   "days_left": 20.0,
+   "days_left": 19.7,
    "per_day": 3
   },
   "videos": [
@@ -262,10 +259,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 162,
-   "shorts_views": 139478,
+   "shorts_posted": 163,
+   "shorts_views": 139807,
    "videos": 58,
-   "video_views": 1014
+   "video_views": 1017
   },
   "per_day": [
    {
@@ -322,24 +319,24 @@
    },
    {
     "day": "2026-12-27",
-    "posted": 2
+    "posted": 3
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 162,
-    "views": 139478,
+    "posted": 163,
+    "views": 139807,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 159,
+    "posted": 160,
     "waiting": 0,
     "failed": 3,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 143,
-    "waiting": 11,
+    "waiting": 12,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -372,6 +369,19 @@
     "fb_url": "https://www.facebook.com/reel/4535546563330596"
    },
    {
+    "id": "1GtJzNEr6hw_04",
+    "title": "Shooting a charging guard dog with the Duke 1922 in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-21T07:30:12.646000Z",
+    "url": "https://youtube.com/shorts/eT83H3SxDN0",
+    "views": 1065,
+    "score": 62,
+    "duration": 8,
+    "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1899466731469678"
+   },
+   {
     "id": "CE5Rl4V_BAY_03",
     "title": "Putting a red tow hook on the Windsor Drop rear in GTA 6",
     "game": "GTA 6",
@@ -385,25 +395,12 @@
     "fb_url": "https://www.facebook.com/reel/1487278942832211"
    },
    {
-    "id": "1GtJzNEr6hw_04",
-    "title": "Shooting a charging guard dog with the Duke 1922 in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-21T07:30:12.646000Z",
-    "url": "https://youtube.com/shorts/eT83H3SxDN0",
-    "views": 1058,
-    "score": 62,
-    "duration": 8,
-    "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1899466731469678"
-   },
-   {
     "id": "CE5Rl4V_BAY_01",
     "title": "Upgrading the Windsor Drop to a Stage 4 engine in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-26T14:31:02.721000Z",
     "url": "https://youtube.com/shorts/aW3qNhsIhTU",
-    "views": 867,
+    "views": 875,
     "score": 66,
     "duration": 17,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -426,14 +423,14 @@
   "79_ZyoNT1jg": 924,
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
-  "YRS7yZcZGl8": 201,
+  "YRS7yZcZGl8": 207,
   "6oNpggoXkXc": 624,
   "S1yxC6H_lnE": 572,
   "hLD165HKOws": 929,
   "Gt-k2NPMMQA": 353,
   "6fQH2crY_UE": 272,
   "YM7R8U3VR9o": 813,
-  "kovbgxQa3V4": 222,
+  "kovbgxQa3V4": 272,
   "qpcaqb9wPhE": 1290,
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
@@ -502,11 +499,11 @@
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
   "-yH4MhCpNOc": 533,
-  "TzCv-LJp1eQ": 401,
+  "TzCv-LJp1eQ": 402,
   "0B8yz2Ka900": 132,
   "7FcgHgp2fxU": 933,
   "F5NfeWwub0E": 11,
-  "KNAcM9F2tUI": 160,
+  "KNAcM9F2tUI": 161,
   "ytX9zD08n-Q": 1128,
   "ec6hZrtXKmY": 972,
   "vgMIRXE26O4": 1036,
@@ -514,8 +511,8 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 2094,
-  "DdHvBAyapi4": 121,
+  "Z6EL8f1oW4w": 2113,
+  "DdHvBAyapi4": 132,
   "OARCDzotwvU": 1093,
   "yofz293U4d4": 792,
   "VZf0L6Ij4bU": 260,
@@ -541,38 +538,39 @@
   "p2rwGz0V3yo": 1517,
   "n1lfNN0SC6k": 817,
   "tDTsQZB4TZs": 360,
-  "RURTH18j2KM": 1064,
+  "RURTH18j2KM": 1065,
   "IN_IvbozQnM": 302,
   "K-_BjkLDxDE": 315,
   "NX5ftUVALe8": 832,
   "EaJuAMDoUt4": 454,
+  "cxArV6xQjjg": 166,
   "LNcQvgERH7A": 1477,
   "6K5T6jU9QnM": 1366,
   "xCIRmOD14Zw": 1314,
   "DMNXpEA9Ong": 393,
-  "eT83H3SxDN0": 1058,
+  "eT83H3SxDN0": 1065,
   "FBclBCY39JE": 792,
   "CgVk409QV5o": 311,
   "TdqGMi3JAOo": 1094,
   "r38PQ1jw-xU": 1032,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 62,
-  "aW3qNhsIhTU": 867,
+  "aW3qNhsIhTU": 875,
   "V-ZFdq9h_kM": 1059,
   "-mn20VK8Jw8": 534,
-  "d6KdGwMYLsc": 168,
-  "_F6xDQViuKo": 379,
+  "d6KdGwMYLsc": 188,
+  "_F6xDQViuKo": 408,
   "dSeZ0vSgf_8": 1351,
   "dwkWKcqF3yQ": 83,
   "Ory7pmzz17E": 1084,
-  "e7VKgfrG92Q": 1570,
+  "e7VKgfrG92Q": 1574,
   "MDWke8GCs60": 369,
   "vP8_FvnOQnY": 1204,
   "WJAUihX7jqo": 720,
   "arSHqnqqJY8": 322,
   "L4U7flSlD3E": 1579,
-  "1MOogZHRBcs": 3265,
-  "LOrRje4l7Gs": 1469,
+  "1MOogZHRBcs": 3269,
+  "LOrRje4l7Gs": 1471,
   "zHCuZ9-PS7Y": 1531,
   "MdmQaeovQ9k": 1084,
   "a-vvwQP_H08": 6,
@@ -600,7 +598,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 205,
+  "p-VmW5hTenM": 207,
   "RshFk8YiAug": 5,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -620,7 +618,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 76,
+  "lPlS7e9NScY": 77,
   "Oq6WUFqmdp0": 5,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 5,
