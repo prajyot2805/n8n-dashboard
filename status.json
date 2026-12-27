@@ -1,7 +1,11 @@
 {
- "generated_at": "2026-12-27T02:42:49.029587Z",
+ "generated_at": "2026-12-27T09:48:45.094515Z",
  "ps5": {
   "now": [
+   {
+    "kind": "you",
+    "text": "Title check waiting for you: “GTA 6: Finished lowrider leaves Lowballers Customs in GTA 6” (posts Sun 20:00)"
+   },
    {
     "kind": "you",
     "text": "Issue: Analyst job failed on VM (needs you)"
@@ -15,12 +19,25 @@
      "game": "Helldivers 2",
      "at": "2026-12-26T21:30:36.184000Z",
      "url": "https://youtube.com/shorts/kovbgxQa3V4",
-     "views": 155,
+     "views": 222,
      "score": 55,
      "duration": 28,
      "from": "The Airburst Launcher Is Underrated | Helldivers 2 PS5",
      "ig": true,
      "fb_url": "https://www.facebook.com/reel/1510392647731291"
+    },
+    {
+     "id": "IlpbfVVB1gw_04",
+     "title": "Blowing open an Employees Only door with explosives in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-27T07:30:23.537000Z",
+     "url": "https://youtube.com/shorts/d6KdGwMYLsc",
+     "views": 168,
+     "score": 66,
+     "duration": 8,
+     "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+     "ig": true,
+     "fb_url": ""
     }
    ],
    "uploads": [],
@@ -29,36 +46,20 @@
   },
   "up_next": [
    {
-    "id": "ePh0EqtZRf4_06",
-    "title": "Dispatch admitting they lost the suspect in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-27T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 74,
-    "duration": 22,
-    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
-   {
-    "id": "Q24sdQY1_Tk_05",
-    "title": "Planning a hard drive handoff back at VICE in GTA 6",
+    "id": "lPlS7e9NScY_02",
+    "title": "GTA 6: Finished lowrider leaves Lowballers Customs in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-27T14:30:00Z",
     "url": "",
     "views": null,
-    "score": 73,
-    "duration": 26,
-    "from": "Kyle Went Full Hulk and Wiped the Robbery | GTA 6 PS5 4K",
+    "score": 63,
+    "duration": 6,
+    "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
     "ig": false,
     "fb_url": "",
-    "guess": true,
+    "guess": false,
     "note": "",
-    "title_state": "claude"
+    "title_state": "check_sent"
    },
    {
     "id": "YiFseOnuyq4_03",
@@ -77,15 +78,15 @@
     "title_state": "claude"
    },
    {
-    "id": "3OAzMSdZzg8_07",
-    "title": "Why is nobody depositing this cash in GTA 6?",
+    "id": "ePh0EqtZRf4_06",
+    "title": "Dispatch admitting they lost the suspect in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-28T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 73,
-    "duration": 34,
-    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+    "score": 74,
+    "duration": 22,
+    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -93,15 +94,15 @@
     "title_state": "claude"
    },
    {
-    "id": "xDW0dL14BXo_03",
-    "title": "GTA 6: Lucia inside vs Mom on the front yard",
+    "id": "Q24sdQY1_Tk_05",
+    "title": "Planning a hard drive handoff back at VICE in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-28T14:30:00Z",
     "url": "",
     "views": null,
-    "score": 66,
-    "duration": 28,
-    "from": "The San Andreas House Is a Chore Simulator | GTA 6 PS5 4K",
+    "score": 73,
+    "duration": 26,
+    "from": "Kyle Went Full Hulk and Wiped the Robbery | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -125,15 +126,15 @@
     "title_state": "claude"
    },
    {
-    "id": "IlpbfVVB1gw_04",
-    "title": "Employees Only door blown open with explosives in GTA 6",
+    "id": "3OAzMSdZzg8_07",
+    "title": "Why is nobody depositing this cash in GTA 6?",
     "game": "GTA 6",
     "at": "2026-12-29T07:30:00Z",
     "url": "",
     "views": null,
-    "score": 66,
-    "duration": 8,
-    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+    "score": 73,
+    "duration": 34,
+    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -141,15 +142,15 @@
     "title_state": "claude"
    },
    {
-    "id": "QG0axa1AAx8_02",
-    "title": "Police spotting a car thief at a parking lot in GTA 6",
+    "id": "xDW0dL14BXo_03",
+    "title": "GTA 6: Lucia inside vs Mom on the front yard",
     "game": "GTA 6",
     "at": "2026-12-29T14:30:00Z",
     "url": "",
     "views": null,
-    "score": 64,
-    "duration": 24,
-    "from": "Stealing a Police Car Is Almost Impossible | GTA 6 PS5 4K",
+    "score": 66,
+    "duration": 28,
+    "from": "The San Andreas House Is a Chore Simulator | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -159,15 +160,15 @@
   ],
   "test": {
    "S": 33,
-   "G": 42
+   "G": 43
   },
   "queue": {
-   "total": 61,
+   "total": 60,
    "by_game": {
-    "GTA 6": 48,
+    "GTA 6": 47,
     "Helldivers 2": 13
    },
-   "days_left": 20.3,
+   "days_left": 20.0,
    "per_day": 3
   },
   "videos": [
@@ -248,7 +249,7 @@
     "at": "2026-12-08T12:43:03Z",
     "status": "clipped",
     "shorts_made": 6,
-    "shorts_posted": 2,
+    "shorts_posted": 3,
     "views": 1
    }
   ],
@@ -261,10 +262,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 161,
-   "shorts_views": 139180,
+   "shorts_posted": 162,
+   "shorts_views": 139478,
    "videos": 58,
-   "video_views": 1012
+   "video_views": 1014
   },
   "per_day": [
    {
@@ -321,24 +322,24 @@
    },
    {
     "day": "2026-12-27",
-    "posted": 1
+    "posted": 2
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 161,
-    "views": 139180,
+    "posted": 162,
+    "views": 139478,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 158,
+    "posted": 159,
     "waiting": 0,
     "failed": 3,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 143,
-    "waiting": 10,
+    "waiting": 11,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -371,19 +372,6 @@
     "fb_url": "https://www.facebook.com/reel/4535546563330596"
    },
    {
-    "id": "cQrHJVNURAs_04",
-    "title": "Hearing a don't give up now pep talk in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-20T07:30:17.066000Z",
-    "url": "https://youtube.com/shorts/OARCDzotwvU",
-    "views": 1093,
-    "score": 76,
-    "duration": 19,
-    "from": "Hitting the Gym with Lu Feels Too Real | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/2422449445168506"
-   },
-   {
     "id": "CE5Rl4V_BAY_03",
     "title": "Putting a red tow hook on the Windsor Drop rear in GTA 6",
     "game": "GTA 6",
@@ -402,12 +390,25 @@
     "game": "GTA 6",
     "at": "2026-12-21T07:30:12.646000Z",
     "url": "https://youtube.com/shorts/eT83H3SxDN0",
-    "views": 1056,
+    "views": 1058,
     "score": 62,
     "duration": 8,
     "from": "One Unsuppressed Shot Ruins the Gang Raid | GTA 6 PS5",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/1899466731469678"
+   },
+   {
+    "id": "CE5Rl4V_BAY_01",
+    "title": "Upgrading the Windsor Drop to a Stage 4 engine in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-26T14:31:02.721000Z",
+    "url": "https://youtube.com/shorts/aW3qNhsIhTU",
+    "views": 867,
+    "score": 66,
+    "duration": 17,
+    "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1502714887851610"
    }
   ],
   "ok": true
@@ -425,14 +426,14 @@
   "79_ZyoNT1jg": 924,
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
-  "YRS7yZcZGl8": 192,
+  "YRS7yZcZGl8": 201,
   "6oNpggoXkXc": 624,
   "S1yxC6H_lnE": 572,
   "hLD165HKOws": 929,
   "Gt-k2NPMMQA": 353,
   "6fQH2crY_UE": 272,
   "YM7R8U3VR9o": 813,
-  "kovbgxQa3V4": 155,
+  "kovbgxQa3V4": 222,
   "qpcaqb9wPhE": 1290,
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
@@ -459,7 +460,7 @@
   "7muW9nuzBqM": 324,
   "G-lFBOoijAE": 37,
   "zgX33pMgAF0": 603,
-  "6_EZFFO1cc0": 668,
+  "6_EZFFO1cc0": 669,
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1686,
   "FzJCVEwQA0g": 50,
@@ -479,7 +480,7 @@
   "QfSO1UXKkwU": 479,
   "qMA1R4vHCWs": 13,
   "-irOEWAmzaA": 1364,
-  "zTLAoLn6blo": 1480,
+  "zTLAoLn6blo": 1482,
   "25MVUMhaLEc": 1751,
   "i8kqIJiEwe4": 1527,
   "UYnx9kufBvE": 344,
@@ -497,7 +498,7 @@
   "Imw0ApNXlCY": 20,
   "6Q4v1WNrlFA": 160,
   "hFHgg8WgA78": 83,
-  "z4xVd8EoXw8": 39,
+  "z4xVd8EoXw8": 40,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
   "-yH4MhCpNOc": 533,
@@ -508,15 +509,15 @@
   "KNAcM9F2tUI": 160,
   "ytX9zD08n-Q": 1128,
   "ec6hZrtXKmY": 972,
-  "vgMIRXE26O4": 1031,
+  "vgMIRXE26O4": 1036,
   "HzYEELZ4aNU": 498,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 2083,
-  "DdHvBAyapi4": 115,
+  "Z6EL8f1oW4w": 2094,
+  "DdHvBAyapi4": 121,
   "OARCDzotwvU": 1093,
-  "yofz293U4d4": 791,
+  "yofz293U4d4": 792,
   "VZf0L6Ij4bU": 260,
   "0I-vt39VkeA": 45,
   "cbZhpFzSUxQ": 222,
@@ -525,7 +526,7 @@
   "ydWLSGs5KcU": 55,
   "OT7MlXo1f_k": 1381,
   "1OrinF8f9Zo": 1026,
-  "QOBskqEdGVM": 1057,
+  "QOBskqEdGVM": 1058,
   "5HlOpjFfI7k": 1294,
   "dNyHcRIoze8": 620,
   "FSGaZmL3Xtk": 976,
@@ -549,17 +550,18 @@
   "6K5T6jU9QnM": 1366,
   "xCIRmOD14Zw": 1314,
   "DMNXpEA9Ong": 393,
-  "eT83H3SxDN0": 1056,
+  "eT83H3SxDN0": 1058,
   "FBclBCY39JE": 792,
   "CgVk409QV5o": 311,
   "TdqGMi3JAOo": 1094,
   "r38PQ1jw-xU": 1032,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 62,
-  "aW3qNhsIhTU": 857,
+  "aW3qNhsIhTU": 867,
   "V-ZFdq9h_kM": 1059,
-  "-mn20VK8Jw8": 528,
-  "_F6xDQViuKo": 371,
+  "-mn20VK8Jw8": 534,
+  "d6KdGwMYLsc": 168,
+  "_F6xDQViuKo": 379,
   "dSeZ0vSgf_8": 1351,
   "dwkWKcqF3yQ": 83,
   "Ory7pmzz17E": 1084,
@@ -618,7 +620,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 74,
+  "lPlS7e9NScY": 76,
   "Oq6WUFqmdp0": 5,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 5,
