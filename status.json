@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T08:43:19.477531Z",
+ "generated_at": "2026-12-28T19:44:33.966441Z",
  "ps5": {
   "now": [
    {
     "kind": "you",
-    "text": "Title check waiting for you: “Fleeca Bank alarm trips during Jason's robbery in GTA 6” (posts Mon 20:00)"
+    "text": "Title check waiting for you: “One missed shot and the squad is overrun in Helldivers 2” (posts Tue 03:00)"
    },
    {
     "kind": "you",
@@ -12,70 +12,27 @@
    }
   ],
   "today": {
-   "posted": [
-    {
-     "id": "TckgvttyfL4_03",
-     "title": "Calling sentries with 1 minute left in Helldivers 2",
-     "game": "Helldivers 2",
-     "at": "2026-12-27T21:30:25.416000Z",
-     "url": "https://youtube.com/shorts/ShhQ8mxhUGE",
-     "views": 222,
-     "score": 47,
-     "duration": 20,
-     "from": "Extraction Keeps Killing Our Whole Squad | Helldivers 2 PS5",
-     "ig": true,
-     "fb_url": "https://www.facebook.com/reel/1719513733087360"
-    },
-    {
-     "id": "kK_QypSUb4g_04",
-     "title": "Does Dr Merle get in the toxic flush chamber in GTA 6?",
-     "game": "GTA 6",
-     "at": "2026-12-28T07:30:46.012000Z",
-     "url": "https://youtube.com/shorts/HFGwx97L9TA",
-     "views": 25,
-     "score": 91,
-     "duration": 58,
-     "from": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
-     "ig": false,
-     "fb_url": ""
-    }
-   ],
+   "posted": [],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
    {
-    "id": "IlpbfVVB1gw_03",
-    "title": "Fleeca Bank alarm trips during Jason's robbery in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-28T14:30:00Z",
+    "id": "y0DrBXmTtlg_06",
+    "title": "One missed shot and the squad is overrun in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-28T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 62,
-    "duration": 18,
-    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+    "score": 52,
+    "duration": 21,
+    "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": false,
     "note": "",
     "title_state": "check_sent"
-   },
-   {
-    "id": "YiFseOnuyq4_03",
-    "title": "3 weapon requests in 20 seconds: Helldivers 2 stratagems",
-    "game": "Helldivers 2",
-    "at": "2026-12-28T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 53,
-    "duration": 20,
-    "from": "The Orbital Gatling Barrage Melts Bug Hordes | Helldivers 2 PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
    },
    {
     "id": "ePh0EqtZRf4_06",
@@ -110,15 +67,15 @@
     "title_state": "claude"
    },
    {
-    "id": "qIsrqx0nCrg_04",
-    "title": "One second to extraction: Freedom forever in Helldivers 2",
+    "id": "YiFseOnuyq4_03",
+    "title": "3 weapon requests in 20 seconds: Helldivers 2 stratagems",
     "game": "Helldivers 2",
     "at": "2026-12-29T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 52,
-    "duration": 21,
-    "from": "The Airburst Rocket Launcher Is Overpowered | Helldivers 2 PS5",
+    "score": 53,
+    "duration": 20,
+    "from": "The Orbital Gatling Barrage Melts Bug Hordes | Helldivers 2 PS5",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -156,19 +113,67 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "qIsrqx0nCrg_04",
+    "title": "One second to extraction: Freedom forever in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-30T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 52,
+    "duration": 21,
+    "from": "The Airburst Rocket Launcher Is Overpowered | Helldivers 2 PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "QG0axa1AAx8_02",
+    "title": "Police spotting a car thief at a parking lot in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-31T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 64,
+    "duration": 24,
+    "from": "Stealing a Police Car Is Almost Impossible | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "kq3YwzxkAu0_04",
+    "title": "Blowing a heavy office safe open with C4 in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-31T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 62,
+    "duration": 12,
+    "from": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
-   "S": 34,
+   "S": 35,
    "G": 44
   },
   "queue": {
-   "total": 57,
+   "total": 56,
    "by_game": {
-    "GTA 6": 45,
+    "GTA 6": 44,
     "Helldivers 2": 12
    },
-   "days_left": 19.0,
+   "days_left": 18.7,
    "per_day": 3
   },
   "videos": [
@@ -249,7 +254,7 @@
     "at": "2026-12-08T12:43:03Z",
     "status": "clipped",
     "shorts_made": 6,
-    "shorts_posted": 3,
+    "shorts_posted": 4,
     "views": 1
    }
   ],
@@ -262,16 +267,12 @@
    }
   ],
   "totals": {
-   "shorts_posted": 165,
-   "shorts_views": 140650,
+   "shorts_posted": 166,
+   "shorts_views": 142494,
    "videos": 58,
-   "video_views": 1025
+   "video_views": 1027
   },
   "per_day": [
-   {
-    "day": "2026-12-15",
-    "posted": 3
-   },
    {
     "day": "2026-12-16",
     "posted": 3
@@ -322,23 +323,27 @@
    },
    {
     "day": "2026-12-28",
-    "posted": 2
+    "posted": 3
+   },
+   {
+    "day": "2026-12-29",
+    "posted": 0
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 165,
-    "views": 140650,
+    "posted": 166,
+    "views": 142494,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 161,
-    "waiting": 1,
-    "failed": 3,
+    "posted": 162,
+    "waiting": 0,
+    "failed": 4,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 146,
+    "posted": 147,
     "waiting": 11,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
@@ -359,12 +364,25 @@
     "fb_url": "https://www.facebook.com/reel/1896638081516680"
    },
    {
+    "id": "IlpbfVVB1gw_03",
+    "title": "Racing the Fleeca Bank alarm in Jason's robbery in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-28T14:30:39.726000Z",
+    "url": "https://youtube.com/shorts/08yb6w31bBs",
+    "views": 1086,
+    "score": 62,
+    "duration": 18,
+    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1205580121963344"
+   },
+   {
     "id": "CE5Rl4V_BAY_03",
     "title": "Putting a red tow hook on the Windsor Drop rear in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-24T14:30:42.340000Z",
     "url": "https://youtube.com/shorts/V-ZFdq9h_kM",
-    "views": 1066,
+    "views": 1070,
     "score": 74,
     "duration": 22,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -377,7 +395,7 @@
     "game": "GTA 6",
     "at": "2026-12-26T14:31:02.721000Z",
     "url": "https://youtube.com/shorts/aW3qNhsIhTU",
-    "views": 894,
+    "views": 1014,
     "score": 66,
     "duration": 17,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -385,30 +403,17 @@
     "fb_url": "https://www.facebook.com/reel/1502714887851610"
    },
    {
-    "id": "IlpbfVVB1gw_02",
-    "title": "Can a 3-star police blockade stop this getaway in GTA 6?",
+    "id": "lPlS7e9NScY_02",
+    "title": "Driving a lowrider out of Lowballers Customs in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-25T07:30:12.178000Z",
-    "url": "https://youtube.com/shorts/-mn20VK8Jw8",
-    "views": 535,
-    "score": 62,
-    "duration": 8,
-    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+    "at": "2026-12-27T14:30:44.194000Z",
+    "url": "https://youtube.com/shorts/cxArV6xQjjg",
+    "views": 572,
+    "score": 63,
+    "duration": 6,
+    "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
     "ig": true,
-    "fb_url": "https://www.facebook.com/reel/4126828637613617"
-   },
-   {
-    "id": "9fAiHB6V3pw_04",
-    "title": "Is 'Hail divers, never die' a war cry in Helldivers 2?",
-    "game": "Helldivers 2",
-    "at": "2026-12-22T21:30:34.545000Z",
-    "url": "https://youtube.com/shorts/djLzExu5U8E",
-    "views": 502,
-    "score": 52,
-    "duration": 20,
-    "from": "Extraction Plane Jumping Is the Worst Bug Yet | Helldivers 2 PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1502642495299410"
+    "fb_url": "https://www.facebook.com/reel/1518019394735227"
    }
   ],
   "ok": true
@@ -427,14 +432,14 @@
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
   "YRS7yZcZGl8": 211,
-  "ShhQ8mxhUGE": 222,
+  "ShhQ8mxhUGE": 308,
   "6oNpggoXkXc": 624,
   "S1yxC6H_lnE": 572,
   "hLD165HKOws": 929,
   "Gt-k2NPMMQA": 353,
   "6fQH2crY_UE": 272,
   "YM7R8U3VR9o": 813,
-  "kovbgxQa3V4": 329,
+  "kovbgxQa3V4": 364,
   "qpcaqb9wPhE": 1290,
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
@@ -489,7 +494,7 @@
   "4bPgsO2Zt-M": 1159,
   "zCz5rpqrQTE": 27,
   "DJu2psXa-Qo": 1036,
-  "mT3BqtNXmfE": 1896,
+  "mT3BqtNXmfE": 1900,
   "RTlvJk9OgUA": 1270,
   "avEK-LPYTC0": 1364,
   "noEKF8NND5E": 307,
@@ -499,7 +504,7 @@
   "Imw0ApNXlCY": 20,
   "6Q4v1WNrlFA": 160,
   "hFHgg8WgA78": 83,
-  "z4xVd8EoXw8": 40,
+  "z4xVd8EoXw8": 41,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
   "-yH4MhCpNOc": 533,
@@ -507,7 +512,7 @@
   "0B8yz2Ka900": 133,
   "7FcgHgp2fxU": 933,
   "F5NfeWwub0E": 11,
-  "KNAcM9F2tUI": 163,
+  "KNAcM9F2tUI": 165,
   "ytX9zD08n-Q": 1129,
   "ec6hZrtXKmY": 972,
   "vgMIRXE26O4": 1038,
@@ -515,8 +520,8 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 2149,
-  "DdHvBAyapi4": 143,
+  "Z6EL8f1oW4w": 2158,
+  "DdHvBAyapi4": 145,
   "OARCDzotwvU": 1095,
   "yofz293U4d4": 792,
   "VZf0L6Ij4bU": 260,
@@ -530,7 +535,7 @@
   "QOBskqEdGVM": 1059,
   "5HlOpjFfI7k": 1294,
   "dNyHcRIoze8": 620,
-  "FSGaZmL3Xtk": 976,
+  "FSGaZmL3Xtk": 977,
   "sbtLsV8C7oA": 109,
   "fSQC8WcUPt0": 1021,
   "9XUMRuh26s4": 1179,
@@ -538,44 +543,45 @@
   "lT135MrV5Ok": 1479,
   "u216DqIol1s": 1919,
   "dJk4606s6t0": 1375,
-  "rEa_Dx0Tztw": 1106,
+  "rEa_Dx0Tztw": 1108,
   "p2rwGz0V3yo": 1517,
   "n1lfNN0SC6k": 817,
   "tDTsQZB4TZs": 361,
-  "RURTH18j2KM": 1065,
+  "RURTH18j2KM": 1066,
   "IN_IvbozQnM": 302,
   "K-_BjkLDxDE": 315,
-  "NX5ftUVALe8": 836,
+  "NX5ftUVALe8": 837,
   "EaJuAMDoUt4": 459,
-  "cxArV6xQjjg": 463,
+  "cxArV6xQjjg": 572,
   "LNcQvgERH7A": 1477,
   "6K5T6jU9QnM": 1366,
   "xCIRmOD14Zw": 1314,
-  "DMNXpEA9Ong": 394,
-  "eT83H3SxDN0": 1071,
+  "DMNXpEA9Ong": 398,
+  "eT83H3SxDN0": 1072,
   "FBclBCY39JE": 792,
   "CgVk409QV5o": 315,
   "TdqGMi3JAOo": 1094,
-  "r38PQ1jw-xU": 1032,
+  "r38PQ1jw-xU": 1033,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 62,
-  "aW3qNhsIhTU": 894,
-  "V-ZFdq9h_kM": 1066,
-  "-mn20VK8Jw8": 535,
-  "d6KdGwMYLsc": 304,
+  "aW3qNhsIhTU": 1014,
+  "V-ZFdq9h_kM": 1070,
+  "-mn20VK8Jw8": 536,
+  "08yb6w31bBs": 1086,
+  "d6KdGwMYLsc": 410,
   "_F6xDQViuKo": 408,
   "dSeZ0vSgf_8": 1351,
   "dwkWKcqF3yQ": 84,
-  "Ory7pmzz17E": 1085,
-  "e7VKgfrG92Q": 1575,
+  "Ory7pmzz17E": 1086,
+  "e7VKgfrG92Q": 1576,
   "MDWke8GCs60": 369,
   "vP8_FvnOQnY": 1204,
   "WJAUihX7jqo": 725,
   "arSHqnqqJY8": 322,
   "L4U7flSlD3E": 1579,
   "1MOogZHRBcs": 3269,
-  "LOrRje4l7Gs": 1471,
-  "HFGwx97L9TA": 25,
+  "LOrRje4l7Gs": 1472,
+  "HFGwx97L9TA": 290,
   "zHCuZ9-PS7Y": 1531,
   "MdmQaeovQ9k": 1085,
   "a-vvwQP_H08": 6,
@@ -623,7 +629,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 79,
+  "lPlS7e9NScY": 81,
   "Oq6WUFqmdp0": 7,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 5,
