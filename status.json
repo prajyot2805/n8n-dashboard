@@ -1,14 +1,22 @@
 {
- "generated_at": "2026-12-29T10:25:14.995455Z",
+ "generated_at": "2026-12-29T18:13:09.046032Z",
  "ps5": {
   "now": [
    {
     "kind": "you",
-    "text": "Title check waiting for you: “Police spotting a car thief at a parking lot in GTA 6” (posts Tue 20:00)"
+    "text": "Title check waiting for you: “Helldivers 2: Will air support reach the freighter?” (posts Wed 03:00)"
    },
    {
     "kind": "you",
     "text": "Issue: Analyst job failed on VM (needs you)"
+   },
+   {
+    "kind": "work",
+    "text": "Issue: Haiku Comments (retry wait)"
+   },
+   {
+    "kind": "work",
+    "text": "Issue: Haiku Metadata Text (new)"
    }
   ],
   "today": {
@@ -19,7 +27,7 @@
      "game": "Helldivers 2",
      "at": "2026-12-28T21:30:29.556000Z",
      "url": "https://youtube.com/shorts/liXvUAA2Tbc",
-     "views": 131,
+     "views": 176,
      "score": 52,
      "duration": 21,
      "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
@@ -32,10 +40,23 @@
      "game": "GTA 6",
      "at": "2026-12-29T07:30:30.296000Z",
      "url": "https://youtube.com/shorts/GW775TcRbAo",
-     "views": 37,
+     "views": 203,
      "score": 60,
      "duration": 26,
      "from": "GTA 6's Chapter 2 Ending Hits Hard | PS5",
+     "ig": true,
+     "fb_url": ""
+    },
+    {
+     "id": "QG0axa1AAx8_02",
+     "title": "Trying to steal a car from a police parking lot in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-29T14:30:39.329000Z",
+     "url": "https://youtube.com/shorts/F--RhZfPsmE",
+     "views": 121,
+     "score": 64,
+     "duration": 24,
+     "from": "Stealing a Police Car Is Almost Impossible | GTA 6 PS5 4K",
      "ig": true,
      "fb_url": ""
     }
@@ -46,36 +67,20 @@
   },
   "up_next": [
    {
-    "id": "QG0axa1AAx8_02",
-    "title": "Police spotting a car thief at a parking lot in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-29T14:30:00Z",
+    "id": "y0DrBXmTtlg_07",
+    "title": "Helldivers 2: Will air support reach the freighter?",
+    "game": "Helldivers 2",
+    "at": "2026-12-29T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 64,
-    "duration": 24,
-    "from": "Stealing a Police Car Is Almost Impossible | GTA 6 PS5 4K",
+    "score": 44,
+    "duration": 23,
+    "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
     "ig": false,
     "fb_url": "",
     "guess": false,
     "note": "",
     "title_state": "check_sent"
-   },
-   {
-    "id": "YiFseOnuyq4_03",
-    "title": "3 weapon requests in 20 seconds: Helldivers 2 stratagems",
-    "game": "Helldivers 2",
-    "at": "2026-12-29T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 53,
-    "duration": 20,
-    "from": "The Orbital Gatling Barrage Melts Bug Hordes | Helldivers 2 PS5",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
    },
    {
     "id": "ePh0EqtZRf4_06",
@@ -110,15 +115,15 @@
     "title_state": "claude"
    },
    {
-    "id": "qIsrqx0nCrg_04",
-    "title": "One second to extraction: Freedom forever in Helldivers 2",
+    "id": "YiFseOnuyq4_03",
+    "title": "3 weapon requests in 20 seconds: Helldivers 2 stratagems",
     "game": "Helldivers 2",
     "at": "2026-12-30T21:30:00Z",
     "url": "",
     "views": null,
-    "score": 52,
-    "duration": 21,
-    "from": "The Airburst Rocket Launcher Is Overpowered | Helldivers 2 PS5",
+    "score": 53,
+    "duration": 20,
+    "from": "The Orbital Gatling Barrage Melts Bug Hordes | Helldivers 2 PS5",
     "ig": false,
     "fb_url": "",
     "guess": true,
@@ -159,16 +164,16 @@
    }
   ],
   "test": {
-   "S": 35,
+   "S": 36,
    "G": 44
   },
   "queue": {
-   "total": 54,
+   "total": 53,
    "by_game": {
-    "GTA 6": 43,
+    "GTA 6": 42,
     "Helldivers 2": 11
    },
-   "days_left": 18.0,
+   "days_left": 17.7,
    "per_day": 3
   },
   "videos": [
@@ -259,13 +264,25 @@
     "title": "Analyst job failed on VM",
     "status": "needs_you",
     "at": "2026-12-21T20:37:01.533Z"
+   },
+   {
+    "id": "ISS-261229173717-0a3",
+    "title": "Haiku Comments",
+    "status": "retry_wait",
+    "at": "2026-12-29T17:37:17.297Z"
+   },
+   {
+    "id": "ISS-261229181125-lli",
+    "title": "Haiku Metadata Text",
+    "status": "new",
+    "at": "2026-12-29T18:11:25.485Z"
    }
   ],
   "totals": {
-   "shorts_posted": 168,
-   "shorts_views": 143141,
+   "shorts_posted": 169,
+   "shorts_views": 143579,
    "videos": 58,
-   "video_views": 1033
+   "video_views": 1040
   },
   "per_day": [
    {
@@ -322,24 +339,24 @@
    },
    {
     "day": "2026-12-29",
-    "posted": 2
+    "posted": 3
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 168,
-    "views": 143141,
+    "posted": 169,
+    "views": 143579,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 164,
+    "posted": 165,
     "waiting": 0,
     "failed": 4,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 149,
-    "waiting": 11,
+    "waiting": 12,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -351,7 +368,7 @@
     "game": "GTA 6",
     "at": "2026-12-28T14:30:39.726000Z",
     "url": "https://youtube.com/shorts/08yb6w31bBs",
-    "views": 1252,
+    "views": 1303,
     "score": 62,
     "duration": 18,
     "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
@@ -364,7 +381,7 @@
     "game": "GTA 6",
     "at": "2026-12-24T14:30:42.340000Z",
     "url": "https://youtube.com/shorts/V-ZFdq9h_kM",
-    "views": 1090,
+    "views": 1091,
     "score": 74,
     "duration": 22,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -377,7 +394,7 @@
     "game": "GTA 6",
     "at": "2026-12-26T14:31:02.721000Z",
     "url": "https://youtube.com/shorts/aW3qNhsIhTU",
-    "views": 1033,
+    "views": 1034,
     "score": 66,
     "duration": 17,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -390,7 +407,7 @@
     "game": "GTA 6",
     "at": "2026-12-27T14:30:44.194000Z",
     "url": "https://youtube.com/shorts/cxArV6xQjjg",
-    "views": 628,
+    "views": 646,
     "score": 63,
     "duration": 6,
     "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
@@ -427,14 +444,14 @@
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
   "YRS7yZcZGl8": 211,
-  "ShhQ8mxhUGE": 377,
+  "ShhQ8mxhUGE": 378,
   "6oNpggoXkXc": 624,
   "S1yxC6H_lnE": 572,
   "hLD165HKOws": 929,
   "Gt-k2NPMMQA": 353,
   "6fQH2crY_UE": 272,
   "YM7R8U3VR9o": 813,
-  "kovbgxQa3V4": 378,
+  "kovbgxQa3V4": 379,
   "qpcaqb9wPhE": 1290,
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
@@ -443,7 +460,7 @@
   "8I9h6Bq48vY": 699,
   "VtgsQ0kZ-1Q": 254,
   "Z4ffyXw-Bk4": 395,
-  "liXvUAA2Tbc": 131,
+  "liXvUAA2Tbc": 176,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 665,
   "Kk_Tzm_5roU": 334,
@@ -466,7 +483,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1686,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26699,
+  "hFKKqp4URkA": 26702,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 288,
   "cOlK11j-8lc": 378,
@@ -485,7 +502,7 @@
   "zTLAoLn6blo": 1482,
   "25MVUMhaLEc": 1753,
   "i8kqIJiEwe4": 1527,
-  "GW775TcRbAo": 37,
+  "GW775TcRbAo": 203,
   "UYnx9kufBvE": 344,
   "f-xZGpy8EkE": 620,
   "4bPgsO2Zt-M": 1159,
@@ -493,8 +510,8 @@
   "DJu2psXa-Qo": 1036,
   "mT3BqtNXmfE": 1900,
   "RTlvJk9OgUA": 1270,
-  "avEK-LPYTC0": 1364,
-  "noEKF8NND5E": 308,
+  "avEK-LPYTC0": 1365,
+  "noEKF8NND5E": 309,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
   "jFU953S7xJ8": 46,
@@ -512,12 +529,13 @@
   "KNAcM9F2tUI": 165,
   "ytX9zD08n-Q": 1129,
   "ec6hZrtXKmY": 972,
+  "F--RhZfPsmE": 121,
   "vgMIRXE26O4": 1038,
   "HzYEELZ4aNU": 498,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 2175,
+  "Z6EL8f1oW4w": 2187,
   "DdHvBAyapi4": 145,
   "OARCDzotwvU": 1095,
   "yofz293U4d4": 792,
@@ -541,36 +559,36 @@
   "u216DqIol1s": 1919,
   "dJk4606s6t0": 1375,
   "rEa_Dx0Tztw": 1110,
-  "p2rwGz0V3yo": 1517,
+  "p2rwGz0V3yo": 1518,
   "n1lfNN0SC6k": 817,
-  "tDTsQZB4TZs": 364,
+  "tDTsQZB4TZs": 367,
   "RURTH18j2KM": 1066,
   "IN_IvbozQnM": 302,
   "K-_BjkLDxDE": 315,
   "NX5ftUVALe8": 840,
-  "EaJuAMDoUt4": 465,
-  "cxArV6xQjjg": 628,
+  "EaJuAMDoUt4": 466,
+  "cxArV6xQjjg": 646,
   "LNcQvgERH7A": 1481,
   "6K5T6jU9QnM": 1366,
-  "xCIRmOD14Zw": 1314,
+  "xCIRmOD14Zw": 1316,
   "DMNXpEA9Ong": 400,
   "eT83H3SxDN0": 1075,
   "FBclBCY39JE": 792,
-  "CgVk409QV5o": 315,
+  "CgVk409QV5o": 316,
   "TdqGMi3JAOo": 1094,
   "r38PQ1jw-xU": 1033,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 63,
-  "aW3qNhsIhTU": 1033,
-  "V-ZFdq9h_kM": 1090,
+  "aW3qNhsIhTU": 1034,
+  "V-ZFdq9h_kM": 1091,
   "-mn20VK8Jw8": 536,
-  "08yb6w31bBs": 1252,
-  "d6KdGwMYLsc": 474,
+  "08yb6w31bBs": 1303,
+  "d6KdGwMYLsc": 475,
   "_F6xDQViuKo": 411,
   "dSeZ0vSgf_8": 1351,
   "dwkWKcqF3yQ": 84,
   "Ory7pmzz17E": 1088,
-  "e7VKgfrG92Q": 1576,
+  "e7VKgfrG92Q": 1577,
   "MDWke8GCs60": 369,
   "vP8_FvnOQnY": 1204,
   "WJAUihX7jqo": 727,
@@ -578,12 +596,12 @@
   "L4U7flSlD3E": 1579,
   "1MOogZHRBcs": 3270,
   "LOrRje4l7Gs": 1473,
-  "HFGwx97L9TA": 298,
+  "HFGwx97L9TA": 303,
   "zHCuZ9-PS7Y": 1531,
   "MdmQaeovQ9k": 1085,
   "a-vvwQP_H08": 6,
   "730AYO_Wx4s": 14,
-  "6TUwJzOw9xo": 1518,
+  "6TUwJzOw9xo": 1519,
   "Ud4gfBsuolI": 275,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
@@ -606,7 +624,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 209,
+  "p-VmW5hTenM": 212,
   "RshFk8YiAug": 6,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -626,14 +644,14 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 83,
+  "lPlS7e9NScY": 86,
   "Oq6WUFqmdp0": 7,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 5,
   "uTLh6sSOSFk": 2,
   "RvWOInQz4NE": 3,
   "CE5Rl4V_BAY": 4,
-  "seXIa5UwWT4": 6,
+  "seXIa5UwWT4": 7,
   "IlpbfVVB1gw": 1,
   "JLYPY4fLg3I": 0,
   "IveXmflX5oM": 4,
