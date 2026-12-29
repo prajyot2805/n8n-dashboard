@@ -1,39 +1,33 @@
 {
- "generated_at": "2026-12-28T19:44:33.966441Z",
+ "generated_at": "2026-12-29T02:45:19.909660Z",
  "ps5": {
   "now": [
-   {
-    "kind": "you",
-    "text": "Title check waiting for you: “One missed shot and the squad is overrun in Helldivers 2” (posts Tue 03:00)"
-   },
    {
     "kind": "you",
     "text": "Issue: Analyst job failed on VM (needs you)"
    }
   ],
   "today": {
-   "posted": [],
+   "posted": [
+    {
+     "id": "y0DrBXmTtlg_06",
+     "title": "Is the squad overrun after one missed shot in Helldivers 2?",
+     "game": "Helldivers 2",
+     "at": "2026-12-28T21:30:29.556000Z",
+     "url": "https://youtube.com/shorts/liXvUAA2Tbc",
+     "views": 96,
+     "score": 52,
+     "duration": 21,
+     "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
+     "ig": true,
+     "fb_url": "https://www.facebook.com/reel/1696889642473130"
+    }
+   ],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "y0DrBXmTtlg_06",
-    "title": "One missed shot and the squad is overrun in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2026-12-28T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 52,
-    "duration": 21,
-    "from": "Splitting Up in Pairs Beats Staying Together | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
    {
     "id": "ePh0EqtZRf4_06",
     "title": "Dispatch admitting they lost the suspect in GTA 6",
@@ -168,12 +162,12 @@
    "G": 44
   },
   "queue": {
-   "total": 56,
+   "total": 55,
    "by_game": {
     "GTA 6": 44,
-    "Helldivers 2": 12
+    "Helldivers 2": 11
    },
-   "days_left": 18.7,
+   "days_left": 18.3,
    "per_day": 3
   },
   "videos": [
@@ -185,7 +179,7 @@
     "status": "clipped",
     "shorts_made": 5,
     "shorts_posted": 3,
-    "views": 8
+    "views": 9
    },
    {
     "title": "GTA 6: The prettiest bird in the game",
@@ -267,10 +261,10 @@
    }
   ],
   "totals": {
-   "shorts_posted": 166,
-   "shorts_views": 142494,
+   "shorts_posted": 167,
+   "shorts_views": 142939,
    "videos": 58,
-   "video_views": 1027
+   "video_views": 1030
   },
   "per_day": [
    {
@@ -327,29 +321,42 @@
    },
    {
     "day": "2026-12-29",
-    "posted": 0
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 166,
-    "views": 142494,
+    "posted": 167,
+    "views": 142939,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 162,
+    "posted": 163,
     "waiting": 0,
     "failed": 4,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 147,
-    "waiting": 11,
+    "posted": 149,
+    "waiting": 10,
     "failed": 8,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
   },
   "top_week": [
+   {
+    "id": "IlpbfVVB1gw_03",
+    "title": "Racing the Fleeca Bank alarm in Jason's robbery in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-28T14:30:39.726000Z",
+    "url": "https://youtube.com/shorts/08yb6w31bBs",
+    "views": 1213,
+    "score": 62,
+    "duration": 18,
+    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1205580121963344"
+   },
    {
     "id": "BWeiIPRBsX0_07",
     "title": "Can Lucia flip an overturned muscle car with SHOVE in GTA 6?",
@@ -364,25 +371,12 @@
     "fb_url": "https://www.facebook.com/reel/1896638081516680"
    },
    {
-    "id": "IlpbfVVB1gw_03",
-    "title": "Racing the Fleeca Bank alarm in Jason's robbery in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-28T14:30:39.726000Z",
-    "url": "https://youtube.com/shorts/08yb6w31bBs",
-    "views": 1086,
-    "score": 62,
-    "duration": 18,
-    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1205580121963344"
-   },
-   {
     "id": "CE5Rl4V_BAY_03",
     "title": "Putting a red tow hook on the Windsor Drop rear in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-24T14:30:42.340000Z",
     "url": "https://youtube.com/shorts/V-ZFdq9h_kM",
-    "views": 1070,
+    "views": 1079,
     "score": 74,
     "duration": 22,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -395,7 +389,7 @@
     "game": "GTA 6",
     "at": "2026-12-26T14:31:02.721000Z",
     "url": "https://youtube.com/shorts/aW3qNhsIhTU",
-    "views": 1014,
+    "views": 1020,
     "score": 66,
     "duration": 17,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -408,7 +402,7 @@
     "game": "GTA 6",
     "at": "2026-12-27T14:30:44.194000Z",
     "url": "https://youtube.com/shorts/cxArV6xQjjg",
-    "views": 572,
+    "views": 606,
     "score": 63,
     "duration": 6,
     "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
@@ -432,14 +426,14 @@
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
   "YRS7yZcZGl8": 211,
-  "ShhQ8mxhUGE": 308,
+  "ShhQ8mxhUGE": 370,
   "6oNpggoXkXc": 624,
   "S1yxC6H_lnE": 572,
   "hLD165HKOws": 929,
   "Gt-k2NPMMQA": 353,
   "6fQH2crY_UE": 272,
   "YM7R8U3VR9o": 813,
-  "kovbgxQa3V4": 364,
+  "kovbgxQa3V4": 378,
   "qpcaqb9wPhE": 1290,
   "0fm5Jqik_gU": 328,
   "YTVhAYM3Ftg": 1298,
@@ -448,6 +442,7 @@
   "8I9h6Bq48vY": 699,
   "VtgsQ0kZ-1Q": 254,
   "Z4ffyXw-Bk4": 394,
+  "liXvUAA2Tbc": 96,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 665,
   "Kk_Tzm_5roU": 334,
@@ -497,18 +492,18 @@
   "mT3BqtNXmfE": 1900,
   "RTlvJk9OgUA": 1270,
   "avEK-LPYTC0": 1364,
-  "noEKF8NND5E": 307,
+  "noEKF8NND5E": 308,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
   "jFU953S7xJ8": 46,
   "Imw0ApNXlCY": 20,
   "6Q4v1WNrlFA": 160,
   "hFHgg8WgA78": 83,
-  "z4xVd8EoXw8": 41,
+  "z4xVd8EoXw8": 42,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
   "-yH4MhCpNOc": 533,
-  "TzCv-LJp1eQ": 402,
+  "TzCv-LJp1eQ": 405,
   "0B8yz2Ka900": 133,
   "7FcgHgp2fxU": 933,
   "F5NfeWwub0E": 11,
@@ -520,7 +515,7 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "Z6EL8f1oW4w": 2158,
+  "Z6EL8f1oW4w": 2169,
   "DdHvBAyapi4": 145,
   "OARCDzotwvU": 1095,
   "yofz293U4d4": 792,
@@ -543,45 +538,45 @@
   "lT135MrV5Ok": 1479,
   "u216DqIol1s": 1919,
   "dJk4606s6t0": 1375,
-  "rEa_Dx0Tztw": 1108,
+  "rEa_Dx0Tztw": 1110,
   "p2rwGz0V3yo": 1517,
   "n1lfNN0SC6k": 817,
-  "tDTsQZB4TZs": 361,
+  "tDTsQZB4TZs": 363,
   "RURTH18j2KM": 1066,
   "IN_IvbozQnM": 302,
   "K-_BjkLDxDE": 315,
-  "NX5ftUVALe8": 837,
-  "EaJuAMDoUt4": 459,
-  "cxArV6xQjjg": 572,
-  "LNcQvgERH7A": 1477,
+  "NX5ftUVALe8": 840,
+  "EaJuAMDoUt4": 463,
+  "cxArV6xQjjg": 606,
+  "LNcQvgERH7A": 1481,
   "6K5T6jU9QnM": 1366,
   "xCIRmOD14Zw": 1314,
-  "DMNXpEA9Ong": 398,
-  "eT83H3SxDN0": 1072,
+  "DMNXpEA9Ong": 400,
+  "eT83H3SxDN0": 1074,
   "FBclBCY39JE": 792,
   "CgVk409QV5o": 315,
   "TdqGMi3JAOo": 1094,
   "r38PQ1jw-xU": 1033,
   "4DhYTNm7syA": 825,
-  "WdhRkS2rK3M": 62,
-  "aW3qNhsIhTU": 1014,
-  "V-ZFdq9h_kM": 1070,
+  "WdhRkS2rK3M": 63,
+  "aW3qNhsIhTU": 1020,
+  "V-ZFdq9h_kM": 1079,
   "-mn20VK8Jw8": 536,
-  "08yb6w31bBs": 1086,
-  "d6KdGwMYLsc": 410,
-  "_F6xDQViuKo": 408,
+  "08yb6w31bBs": 1213,
+  "d6KdGwMYLsc": 460,
+  "_F6xDQViuKo": 411,
   "dSeZ0vSgf_8": 1351,
   "dwkWKcqF3yQ": 84,
-  "Ory7pmzz17E": 1086,
+  "Ory7pmzz17E": 1087,
   "e7VKgfrG92Q": 1576,
   "MDWke8GCs60": 369,
   "vP8_FvnOQnY": 1204,
-  "WJAUihX7jqo": 725,
+  "WJAUihX7jqo": 727,
   "arSHqnqqJY8": 322,
   "L4U7flSlD3E": 1579,
   "1MOogZHRBcs": 3269,
-  "LOrRje4l7Gs": 1472,
-  "HFGwx97L9TA": 290,
+  "LOrRje4l7Gs": 1473,
+  "HFGwx97L9TA": 294,
   "zHCuZ9-PS7Y": 1531,
   "MdmQaeovQ9k": 1085,
   "a-vvwQP_H08": 6,
@@ -618,7 +613,7 @@
   "k8wR7j19Zoo": 5,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 425,
+  "rkWNpsjlNNw": 426,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
@@ -629,7 +624,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 81,
+  "lPlS7e9NScY": 82,
   "Oq6WUFqmdp0": 7,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 5,
@@ -644,6 +639,6 @@
   "BWeiIPRBsX0": 3,
   "kK_QypSUb4g": 1,
   "ZJs8vrVDNwU": 7,
-  "Sf4gElOEB1E": 8
+  "Sf4gElOEB1E": 9
  }
 }
