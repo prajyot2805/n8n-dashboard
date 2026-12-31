@@ -1,52 +1,26 @@
 {
- "generated_at": "2026-12-31T16:37:53.378364Z",
+ "generated_at": "2026-12-31T22:28:07.419696Z",
  "ps5": {
   "now": [
    {
-    "kind": "you",
-    "text": "Title check waiting for you: “Planning a hard drive handoff back at VICE in GTA 6” (posts Fri 03:00)"
+    "kind": "work",
+    "text": "Issue: Daily Analyst VM job failed twice (retry wait)"
    }
   ],
   "today": {
    "posted": [
     {
-     "id": "kq3YwzxkAu0_04",
-     "title": "Blowing a heavy office safe open with C4 in GTA 6",
+     "id": "Q24sdQY1_Tk_05",
+     "title": "Planning a hard drive handoff back at VICE in GTA 6",
      "game": "GTA 6",
-     "at": "2026-12-30T21:30:21.782000Z",
-     "url": "https://youtube.com/shorts/xHw6dfXcjGg",
-     "views": 165,
-     "score": 62,
-     "duration": 12,
-     "from": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
+     "at": "2026-12-31T21:30:22.031000Z",
+     "url": "https://youtube.com/shorts/ZIszpmg9tio",
+     "views": 2,
+     "score": 73,
+     "duration": 26,
+     "from": "Kyle Went Full Hulk and Wiped the Robbery | GTA 6 PS5 4K",
      "ig": false,
-     "fb_url": "https://www.facebook.com/reel/2423322911812360"
-    },
-    {
-     "id": "XSZ_snheYjE_01",
-     "title": "Holding the extraction pad against bugs in Helldivers 2",
-     "game": "Helldivers 2",
-     "at": "2026-12-31T07:30:34.126000Z",
-     "url": "https://youtube.com/shorts/APRR5sXYuLQ",
-     "views": 183,
-     "score": 96,
-     "duration": 28,
-     "from": "Should You Borrow Squad's Flame Shotgun? | Helldivers 2 PS5 4K",
-     "ig": false,
-     "fb_url": "https://www.facebook.com/reel/1495908692034822"
-    },
-    {
-     "id": "ePh0EqtZRf4_06",
-     "title": "Has dispatch lost the suspect in GTA 6?",
-     "game": "GTA 6",
-     "at": "2026-12-31T14:30:43.647000Z",
-     "url": "https://youtube.com/shorts/GBfu_VzJgoU",
-     "views": 24,
-     "score": 74,
-     "duration": 22,
-     "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
-     "ig": false,
-     "fb_url": "https://www.facebook.com/reel/1809639170122052"
+     "fb_url": ""
     }
    ],
    "uploads": [],
@@ -54,22 +28,6 @@
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "Q24sdQY1_Tk_05",
-    "title": "Planning a hard drive handoff back at VICE in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-31T21:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 73,
-    "duration": 26,
-    "from": "Kyle Went Full Hulk and Wiped the Robbery | GTA 6 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": false,
-    "note": "",
-    "title_state": "check_sent"
-   },
    {
     "id": "XSZ_snheYjE_02",
     "title": "Sending a napalm barrage into a bug breach in Helldivers 2",
@@ -149,19 +107,67 @@
     "guess": true,
     "note": "",
     "title_state": "claude"
+   },
+   {
+    "id": "D9IwOx0XqNM_10",
+    "title": "GTA 6: Is this the right spot for the job?",
+    "game": "GTA 6",
+    "at": "2027-01-02T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 26,
+    "duration": 18,
+    "from": "GTA 6's Chapter 2 Ending Hits Hard | PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "XSZ_snheYjE_07",
+    "title": "Defending the Pelican 1 extraction in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2027-01-03T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 94,
+    "duration": 36,
+    "from": "Should You Borrow Squad's Flame Shotgun? | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "xDW0dL14BXo_02",
+    "title": "GTA 6: Family fight at the house, then food run",
+    "game": "GTA 6",
+    "at": "2027-01-03T14:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 72,
+    "duration": 34,
+    "from": "The San Andreas House Is a Chore Simulator | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
-   "S": 37,
+   "S": 38,
    "G": 45
   },
   "queue": {
-   "total": 60,
+   "total": 59,
    "by_game": {
-    "GTA 6": 38,
+    "GTA 6": 37,
     "Helldivers 2": 22
    },
-   "days_left": 20.0,
+   "days_left": 19.7,
    "per_day": 3
   },
   "videos": [
@@ -173,7 +179,7 @@
     "status": "clipped",
     "shorts_made": 13,
     "shorts_posted": 1,
-    "views": null
+    "views": 2
    },
    {
     "title": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
@@ -183,7 +189,7 @@
     "status": "clipped",
     "shorts_made": 5,
     "shorts_posted": 3,
-    "views": null
+    "views": 9
    },
    {
     "title": "GTA 6: The prettiest bird in the game",
@@ -193,7 +199,7 @@
     "status": "clipped",
     "shorts_made": 2,
     "shorts_posted": 1,
-    "views": null
+    "views": 7
    },
    {
     "title": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
@@ -203,7 +209,7 @@
     "status": "clipped",
     "shorts_made": 5,
     "shorts_posted": 2,
-    "views": null
+    "views": 1
    },
    {
     "title": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
@@ -213,7 +219,7 @@
     "status": "clipped",
     "shorts_made": 8,
     "shorts_posted": 4,
-    "views": null
+    "views": 3
    },
    {
     "title": "GTA 6: How long can a car last with no front wheel?",
@@ -223,7 +229,7 @@
     "status": "clipped",
     "shorts_made": 1,
     "shorts_posted": "",
-    "views": null
+    "views": 3
    },
    {
     "title": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
@@ -233,7 +239,7 @@
     "status": "clipped",
     "shorts_made": 6,
     "shorts_posted": 2,
-    "views": null
+    "views": 4
    },
    {
     "title": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
@@ -243,21 +249,24 @@
     "status": "clipped",
     "shorts_made": 3,
     "shorts_posted": "",
-    "views": null
+    "views": 0
    }
   ],
-  "issues": [],
+  "issues": [
+   {
+    "id": "ISS-261231203045-mmr",
+    "title": "Daily Analyst VM job failed twice",
+    "status": "retry_wait",
+    "at": "2026-12-31T20:30:45.456Z"
+   }
+  ],
   "totals": {
-   "shorts_posted": 175,
-   "shorts_views": 145072,
+   "shorts_posted": 176,
+   "shorts_views": 145223,
    "videos": 59,
-   "video_views": 0
+   "video_views": 1064
   },
   "per_day": [
-   {
-    "day": "2026-12-18",
-    "posted": 3
-   },
    {
     "day": "2026-12-19",
     "posted": 3
@@ -309,23 +318,27 @@
    {
     "day": "2026-12-31",
     "posted": 3
+   },
+   {
+    "day": "2027-01-01",
+    "posted": 1
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 175,
-    "views": 145072,
+    "posted": 176,
+    "views": 145223,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
     "posted": 168,
     "waiting": 2,
-    "failed": 5,
+    "failed": 6,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
     "posted": 158,
-    "waiting": 1,
+    "waiting": 2,
     "failed": 0,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
@@ -363,7 +376,7 @@
     "game": "GTA 6",
     "at": "2026-12-27T14:30:44.194000Z",
     "url": "https://youtube.com/shorts/cxArV6xQjjg",
-    "views": 657,
+    "views": 662,
     "score": 63,
     "duration": 6,
     "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
@@ -389,7 +402,7 @@
     "game": "GTA 6",
     "at": "2026-12-27T07:30:23.537000Z",
     "url": "https://youtube.com/shorts/d6KdGwMYLsc",
-    "views": 487,
+    "views": 488,
     "score": 66,
     "duration": 8,
     "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
@@ -605,7 +618,7 @@
   "VtgsQ0kZ-1Q": 255,
   "Z4ffyXw-Bk4": 395,
   "liXvUAA2Tbc": 209,
-  "6bKgwg0DaCQ": 220,
+  "6bKgwg0DaCQ": 237,
   "VNBRgawVmE8": 994,
   "JY5Gays_MfQ": 665,
   "Kk_Tzm_5roU": 334,
@@ -636,7 +649,7 @@
   "BBrCI5sVRUY": 335,
   "zh9x3Jg0Uxs": 561,
   "HDrn8iS6MyU": 242,
-  "j3sOjC-CNLo": 47,
+  "j3sOjC-CNLo": 49,
   "OsI_r7G_WsI": 1206,
   "-UhIaH95dhs": 98,
   "Ea_2u5g1NQA": 1085,
@@ -648,7 +661,7 @@
   "zTLAoLn6blo": 1482,
   "25MVUMhaLEc": 1753,
   "i8kqIJiEwe4": 1527,
-  "o58QmWfSx0s": 447,
+  "o58QmWfSx0s": 454,
   "GW775TcRbAo": 236,
   "UYnx9kufBvE": 344,
   "f-xZGpy8EkE": 621,
@@ -668,13 +681,14 @@
   "z4xVd8EoXw8": 44,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
+  "ZIszpmg9tio": 2,
   "-yH4MhCpNOc": 534,
   "TzCv-LJp1eQ": 408,
   "0B8yz2Ka900": 133,
   "7FcgHgp2fxU": 933,
   "F5NfeWwub0E": 11,
   "KNAcM9F2tUI": 167,
-  "ytX9zD08n-Q": 1131,
+  "ytX9zD08n-Q": 1132,
   "ec6hZrtXKmY": 972,
   "F--RhZfPsmE": 159,
   "vgMIRXE26O4": 1038,
@@ -682,8 +696,8 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "GBfu_VzJgoU": 24,
-  "Z6EL8f1oW4w": 2276,
+  "GBfu_VzJgoU": 75,
+  "Z6EL8f1oW4w": 2280,
   "DdHvBAyapi4": 145,
   "OARCDzotwvU": 1095,
   "yofz293U4d4": 792,
@@ -693,7 +707,7 @@
   "02bsvkWfchA": 199,
   "N60lR8pEwhg": 1021,
   "ydWLSGs5KcU": 55,
-  "OT7MlXo1f_k": 1383,
+  "OT7MlXo1f_k": 1384,
   "1OrinF8f9Zo": 1026,
   "QOBskqEdGVM": 1061,
   "5HlOpjFfI7k": 1294,
@@ -703,36 +717,36 @@
   "fSQC8WcUPt0": 1021,
   "9XUMRuh26s4": 1179,
   "Dpsjthja3_U": 7,
-  "xHw6dfXcjGg": 165,
+  "xHw6dfXcjGg": 177,
   "lT135MrV5Ok": 1480,
   "u216DqIol1s": 1920,
   "dJk4606s6t0": 1375,
   "rEa_Dx0Tztw": 1110,
   "p2rwGz0V3yo": 1518,
   "n1lfNN0SC6k": 817,
-  "tDTsQZB4TZs": 367,
+  "tDTsQZB4TZs": 368,
   "RURTH18j2KM": 1066,
   "IN_IvbozQnM": 302,
   "K-_BjkLDxDE": 315,
-  "NX5ftUVALe8": 843,
+  "NX5ftUVALe8": 845,
   "EaJuAMDoUt4": 472,
-  "cxArV6xQjjg": 657,
+  "cxArV6xQjjg": 662,
   "LNcQvgERH7A": 1481,
   "6K5T6jU9QnM": 1366,
   "xCIRmOD14Zw": 1316,
-  "DMNXpEA9Ong": 404,
+  "DMNXpEA9Ong": 405,
   "eT83H3SxDN0": 1082,
   "FBclBCY39JE": 792,
   "CgVk409QV5o": 317,
   "TdqGMi3JAOo": 1094,
-  "r38PQ1jw-xU": 1033,
+  "r38PQ1jw-xU": 1034,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 64,
   "aW3qNhsIhTU": 1038,
-  "V-ZFdq9h_kM": 1126,
+  "V-ZFdq9h_kM": 1127,
   "-mn20VK8Jw8": 536,
   "08yb6w31bBs": 1350,
-  "d6KdGwMYLsc": 487,
+  "d6KdGwMYLsc": 488,
   "_F6xDQViuKo": 411,
   "dSeZ0vSgf_8": 1351,
   "dwkWKcqF3yQ": 85,
@@ -740,18 +754,76 @@
   "e7VKgfrG92Q": 1578,
   "MDWke8GCs60": 369,
   "vP8_FvnOQnY": 1204,
-  "WJAUihX7jqo": 736,
+  "WJAUihX7jqo": 740,
   "arSHqnqqJY8": 323,
   "L4U7flSlD3E": 1580,
   "1MOogZHRBcs": 3278,
   "LOrRje4l7Gs": 1473,
-  "HFGwx97L9TA": 313,
+  "HFGwx97L9TA": 314,
   "zHCuZ9-PS7Y": 1531,
   "MdmQaeovQ9k": 1088,
   "a-vvwQP_H08": 6,
   "730AYO_Wx4s": 14,
   "6TUwJzOw9xo": 1519,
   "Ud4gfBsuolI": 275,
-  "APRR5sXYuLQ": 183
+  "APRR5sXYuLQ": 220,
+  "7OeDe1RP5LE": 5,
+  "GULKBJ4BwHM": 4,
+  "YiFseOnuyq4": 6,
+  "TckgvttyfL4": 8,
+  "qIsrqx0nCrg": 12,
+  "ghHKWZuBD24": 3,
+  "onO8PXEPUSw": 9,
+  "9fAiHB6V3pw": 7,
+  "y0DrBXmTtlg": 3,
+  "XR8hMT8dmuQ": 5,
+  "iQcVhO4fyH0": 6,
+  "NxiTPVTcvY0": 5,
+  "gTX0z2q4rXw": 10,
+  "LB8-bROhsBA": 9,
+  "0U7r2RVi1TI": 8,
+  "Kpe0srbAOZc": 17,
+  "x6tnvdd_BCg": 47,
+  "AqVZGcqdjoI": 4,
+  "-3izYF6h_z8": 20,
+  "D9IwOx0XqNM": 4,
+  "xDW0dL14BXo": 5,
+  "p-VmW5hTenM": 215,
+  "RshFk8YiAug": 6,
+  "0aKodCItm7M": 3,
+  "TBCnWiMPW8w": 2,
+  "lJFbQ-MwiN0": 2,
+  "2nHYkY6wCog": 0,
+  "k8wR7j19Zoo": 5,
+  "Q24sdQY1_Tk": 1,
+  "6o5GZ3asbBE": 3,
+  "rkWNpsjlNNw": 431,
+  "boGdpefjrVE": 8,
+  "QG0axa1AAx8": 2,
+  "ePh0EqtZRf4": 11,
+  "cQrHJVNURAs": 4,
+  "3OAzMSdZzg8": 3,
+  "PcrODRe1Tig": 4,
+  "9Ly23rGrqTw": 1,
+  "83BGmGgnGDw": 3,
+  "tP-Y6jHL640": 0,
+  "kq3YwzxkAu0": 4,
+  "lPlS7e9NScY": 94,
+  "Oq6WUFqmdp0": 8,
+  "1GtJzNEr6hw": 1,
+  "rdvINRSf6G8": 5,
+  "uTLh6sSOSFk": 2,
+  "RvWOInQz4NE": 3,
+  "CE5Rl4V_BAY": 5,
+  "seXIa5UwWT4": 11,
+  "IlpbfVVB1gw": 1,
+  "JLYPY4fLg3I": 0,
+  "IveXmflX5oM": 4,
+  "Z1u5VRmEuF0": 3,
+  "BWeiIPRBsX0": 3,
+  "kK_QypSUb4g": 1,
+  "ZJs8vrVDNwU": 7,
+  "Sf4gElOEB1E": 9,
+  "XSZ_snheYjE": 2
  }
 }
