@@ -1,127 +1,759 @@
 {
- "generated_at": "2026-12-31T01:13:29.402271Z",
+ "generated_at": "2026-12-31T08:18:58.910761Z",
  "ps5": {
-  "now": [],
+  "now": [
+   {
+    "kind": "you",
+    "text": "Title check waiting for you: “Dispatch admitting they lost the suspect in GTA 6” (posts Thu 20:00)"
+   }
+  ],
   "today": {
-   "posted": [],
+   "posted": [
+    {
+     "id": "kq3YwzxkAu0_04",
+     "title": "Blowing a heavy office safe open with C4 in GTA 6",
+     "game": "GTA 6",
+     "at": "2026-12-30T21:30:21.782000Z",
+     "url": "https://youtube.com/shorts/xHw6dfXcjGg",
+     "views": 156,
+     "score": 62,
+     "duration": 12,
+     "from": "GTA 6 Stealth Mission: Silent Takedowns Clear the Whole Base | PS5",
+     "ig": false,
+     "fb_url": "https://www.facebook.com/reel/2423322911812360"
+    },
+    {
+     "id": "XSZ_snheYjE_01",
+     "title": "Holding the extraction pad against bugs in Helldivers 2",
+     "game": "Helldivers 2",
+     "at": "2026-12-31T07:30:34.126000Z",
+     "url": "https://youtube.com/shorts/APRR5sXYuLQ",
+     "views": 0,
+     "score": 96,
+     "duration": 28,
+     "from": "Should You Borrow Squad's Flame Shotgun? | Helldivers 2 PS5 4K",
+     "ig": false,
+     "fb_url": ""
+    }
+   ],
    "uploads": [],
    "shorts_made": 0,
    "clipped": []
   },
   "up_next": [
    {
+    "id": "ePh0EqtZRf4_06",
+    "title": "Dispatch admitting they lost the suspect in GTA 6",
+    "game": "GTA 6",
     "at": "2026-12-31T14:30:00Z",
-    "empty": true
+    "url": "",
+    "views": null,
+    "score": 74,
+    "duration": 22,
+    "from": "Losing Cops in GTA 6 Is Way Too Easy | PS5",
+    "ig": false,
+    "fb_url": "",
+    "guess": false,
+    "note": "",
+    "title_state": "check_sent"
    },
    {
+    "id": "Q24sdQY1_Tk_05",
+    "title": "Planning a hard drive handoff back at VICE in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-31T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 73,
+    "duration": 26,
+    "from": "Kyle Went Full Hulk and Wiped the Robbery | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "XSZ_snheYjE_02",
+    "title": "Sending a napalm barrage into a bug breach in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2027-01-01T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 95,
+    "duration": 22,
+    "from": "Should You Borrow Squad's Flame Shotgun? | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "3OAzMSdZzg8_07",
+    "title": "Why is nobody depositing this cash in GTA 6?",
+    "game": "GTA 6",
     "at": "2027-01-01T14:30:00Z",
-    "empty": true
+    "url": "",
+    "views": null,
+    "score": 73,
+    "duration": 34,
+    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    },
    {
+    "id": "xDW0dL14BXo_03",
+    "title": "GTA 6: Lucia inside vs Mom on the front yard",
+    "game": "GTA 6",
+    "at": "2027-01-01T21:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 66,
+    "duration": 28,
+    "from": "The San Andreas House Is a Chore Simulator | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "XSZ_snheYjE_03",
+    "title": "Burning down a bug breach in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2027-01-02T07:30:00Z",
+    "url": "",
+    "views": null,
+    "score": 94,
+    "duration": 23,
+    "from": "Should You Borrow Squad's Flame Shotgun? | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
+   },
+   {
+    "id": "3OAzMSdZzg8_06",
+    "title": "Planning a drug sale and cash deposit in GTA 6",
+    "game": "GTA 6",
     "at": "2027-01-02T14:30:00Z",
-    "empty": true
+    "url": "",
+    "views": null,
+    "score": 61,
+    "duration": 34,
+    "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
+    "ig": false,
+    "fb_url": "",
+    "guess": true,
+    "note": "",
+    "title_state": "claude"
    }
   ],
   "test": {
-   "S": 0,
-   "G": 0
+   "S": 36,
+   "G": 45
   },
   "queue": {
-   "total": 0,
-   "by_game": {},
-   "days_left": 0.0,
-   "per_day": 1
+   "total": 61,
+   "by_game": {
+    "GTA 6": 39,
+    "Helldivers 2": 22
+   },
+   "days_left": 20.3,
+   "per_day": 3
   },
-  "videos": [],
+  "videos": [
+   {
+    "title": "Should You Borrow Squad's Flame Shotgun? | Helldivers 2 PS5 4K",
+    "game": "Helldivers 2",
+    "url": "https://youtu.be/XSZ_snheYjE",
+    "at": "2026-12-29T18:02:10Z",
+    "status": "clipped",
+    "shorts_made": 13,
+    "shorts_posted": 1,
+    "views": null
+   },
+   {
+    "title": "Saving the Fox Suit Got Me Hunted by Cops | GTA 6 PS5 4K",
+    "game": "GTA 6",
+    "url": "https://youtu.be/Sf4gElOEB1E",
+    "at": "2026-12-11T11:52:13Z",
+    "status": "clipped",
+    "shorts_made": 5,
+    "shorts_posted": 3,
+    "views": null
+   },
+   {
+    "title": "GTA 6: The prettiest bird in the game",
+    "game": "GTA 6",
+    "url": "https://youtu.be/ZJs8vrVDNwU",
+    "at": "2026-12-11T08:10:34Z",
+    "status": "clipped",
+    "shorts_made": 2,
+    "shorts_posted": 1,
+    "views": null
+   },
+   {
+    "title": "Flushing Dr. Merle Gets You Permanent Max Stamina in GTA 6 | PS5 4K",
+    "game": "GTA 6",
+    "url": "https://youtu.be/kK_QypSUb4g",
+    "at": "2026-12-11T07:33:22Z",
+    "status": "clipped",
+    "shorts_made": 5,
+    "shorts_posted": 2,
+    "views": null
+   },
+   {
+    "title": "Jake Nails a Near-Perfect John Wick Look | GTA 6 PS5 4K",
+    "game": "GTA 6",
+    "url": "https://youtu.be/BWeiIPRBsX0",
+    "at": "2026-12-10T07:50:58Z",
+    "status": "clipped",
+    "shorts_made": 8,
+    "shorts_posted": 4,
+    "views": null
+   },
+   {
+    "title": "GTA 6: How long can a car last with no front wheel?",
+    "game": "GTA 6",
+    "url": "https://youtu.be/Z1u5VRmEuF0",
+    "at": "2026-12-09T17:36:29Z",
+    "status": "clipped",
+    "shorts_made": 1,
+    "shorts_posted": "",
+    "views": null
+   },
+   {
+    "title": "Billy's Dirt Bikes Beat the Cops in a Mall | GTA 6 PS5 4K",
+    "game": "GTA 6",
+    "url": "https://youtu.be/IveXmflX5oM",
+    "at": "2026-12-09T11:21:01Z",
+    "status": "clipped",
+    "shorts_made": 6,
+    "shorts_posted": 2,
+    "views": null
+   },
+   {
+    "title": "The Freed Polar Bear Never Turned on Me | GTA 6 PS5 4K",
+    "game": "GTA 6",
+    "url": "https://youtu.be/JLYPY4fLg3I",
+    "at": "2026-12-09T11:03:46Z",
+    "status": "clipped",
+    "shorts_made": 3,
+    "shorts_posted": "",
+    "views": null
+   }
+  ],
   "issues": [],
   "totals": {
-   "shorts_posted": 0,
-   "shorts_views": 0,
-   "videos": 0,
+   "shorts_posted": 174,
+   "shorts_views": 144818,
+   "videos": 59,
    "video_views": 0
   },
   "per_day": [
    {
     "day": "2026-12-18",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-19",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-20",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-21",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-22",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-23",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-24",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-25",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-26",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-27",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-28",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-29",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-30",
-    "posted": 0
+    "posted": 3
    },
    {
     "day": "2026-12-31",
-    "posted": 0
+    "posted": 2
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 0,
-    "views": 0,
+    "posted": 174,
+    "views": 144818,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
-    "posted": 0,
-    "waiting": 0,
-    "failed": 0,
+    "posted": 168,
+    "waiting": 1,
+    "failed": 5,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 0,
-    "waiting": 0,
+    "posted": 156,
+    "waiting": 2,
     "failed": 0,
     "url": "https://www.facebook.com/ps5gamesonly"
    }
   },
-  "top_week": [],
-  "ok": false
+  "top_week": [
+   {
+    "id": "IlpbfVVB1gw_03",
+    "title": "Racing the Fleeca Bank alarm in Jason's robbery in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-28T14:30:39.726000Z",
+    "url": "https://youtube.com/shorts/08yb6w31bBs",
+    "views": 1348,
+    "score": 62,
+    "duration": 18,
+    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1205580121963344"
+   },
+   {
+    "id": "CE5Rl4V_BAY_03",
+    "title": "Putting a red tow hook on the Windsor Drop rear in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-24T14:30:42.340000Z",
+    "url": "https://youtube.com/shorts/V-ZFdq9h_kM",
+    "views": 1124,
+    "score": 74,
+    "duration": 22,
+    "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1487278942832211"
+   },
+   {
+    "id": "CE5Rl4V_BAY_01",
+    "title": "Upgrading the Windsor Drop to a Stage 4 engine in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-26T14:31:02.721000Z",
+    "url": "https://youtube.com/shorts/aW3qNhsIhTU",
+    "views": 1038,
+    "score": 66,
+    "duration": 17,
+    "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1502714887851610"
+   },
+   {
+    "id": "lPlS7e9NScY_02",
+    "title": "Driving a lowrider out of Lowballers Customs in GTA 6",
+    "game": "GTA 6",
+    "at": "2026-12-27T14:30:44.194000Z",
+    "url": "https://youtube.com/shorts/cxArV6xQjjg",
+    "views": 655,
+    "score": 63,
+    "duration": 6,
+    "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1518019394735227"
+   },
+   {
+    "id": "IlpbfVVB1gw_02",
+    "title": "Can a 3-star police blockade stop this getaway in GTA 6?",
+    "game": "GTA 6",
+    "at": "2026-12-25T07:30:12.178000Z",
+    "url": "https://youtube.com/shorts/-mn20VK8Jw8",
+    "views": 536,
+    "score": 62,
+    "duration": 8,
+    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/4126828637613617"
+   }
+  ],
+  "ok": true
  },
  "sl": {
-  "ok": false
+  "ok": true,
+  "now": [
+   {
+    "kind": "you",
+    "text": "Reel #11 is due Thu 31 Dec, 18:00: turn on the laptop (SL → Turn ON)"
+   }
+  ],
+  "today": [],
+  "up_next": [
+   {
+    "at": "2026-12-31T12:30:00Z",
+    "title": "THE WEAKEST HUNTER · Part 6/8: The Gatekeepers",
+    "state": "pending",
+    "stage": "moved"
+   },
+   {
+    "at": "2027-01-01T04:30:00Z",
+    "title": "THE WEAKEST HUNTER · Part 7/8: The Soul That Resisted",
+    "state": "planned"
+   },
+   {
+    "at": "2027-01-04T04:30:00Z",
+    "title": "THE WEAKEST HUNTER · Part 8/8: Toward Sovereign",
+    "state": "planned"
+   },
+   {
+    "at": "2027-01-05T12:30:00Z",
+    "title": "HUNTER'S MANUAL · Part 1/8: One Thumb Each",
+    "state": "planned"
+   },
+   {
+    "at": "2027-01-06T04:30:00Z",
+    "title": "HUNTER'S MANUAL · Part 2/8: Unlock the Dead",
+    "state": "planned"
+   }
+  ],
+  "budget": {
+   "used": 0,
+   "limit": 20,
+   "from": "2026-12-14",
+   "to": "2027-01-13"
+  },
+  "reels": [
+   {
+    "id": "r09",
+    "title": "THE WEAKEST HUNTER · Part 5/8: The Dead Rise (story-first, live mass-rise cold open, army counter 3/5/8)",
+    "at": "2026-11-24T12:30:00Z",
+    "status": "posted",
+    "url": "https://www.instagram.com/reel/DgH9nuGDBt3/",
+    "views": 114.0,
+    "reach": 104.0,
+    "likes": 3.0,
+    "comments": 1.0,
+    "shares": 0.0,
+    "skip_rate": 58.7,
+    "avg_watch": 5.787,
+    "score": 48.1
+   },
+   {
+    "id": "r08",
+    "title": "THE WEAKEST HUNTER · Part 4/8: Six Kills (story-first, live kill-counter cold open)",
+    "at": "2026-11-23T04:30:00Z",
+    "status": "posted",
+    "url": "https://www.instagram.com/reel/DgEhrzlFexQ/",
+    "views": 172.0,
+    "reach": 148.0,
+    "likes": 5.0,
+    "comments": 1.0,
+    "shares": 0.0,
+    "skip_rate": 49.7,
+    "avg_watch": 11.339,
+    "score": 60.8
+   },
+   {
+    "id": "r07",
+    "title": "THE WEAKEST HUNTER · Part 3/8: Left for Dead (story-first, live-action low-HP cold open)",
+    "at": "2026-11-20T04:30:00Z",
+    "status": "posted",
+    "url": "https://www.instagram.com/reel/Df8zS8TD1RF/",
+    "views": 132.0,
+    "reach": 112.0,
+    "likes": 3.0,
+    "comments": 1.0,
+    "shares": 0.0,
+    "skip_rate": 50.4,
+    "avg_watch": 5.759,
+    "score": 44.6
+   },
+   {
+    "id": "r06",
+    "title": "THE WEAKEST HUNTER · Part 2/8: Rank Is Destiny (story-first, live-action cold open)",
+    "at": "2026-11-19T12:30:00Z",
+    "status": "posted",
+    "url": "https://www.instagram.com/reel/Df7Fh9XEiVE/",
+    "views": 172.0,
+    "reach": 137.0,
+    "likes": 5.0,
+    "comments": 2.0,
+    "shares": 0.0,
+    "skip_rate": 48.6,
+    "avg_watch": 7.676,
+    "score": 65.7
+   },
+   {
+    "id": "r05",
+    "title": "THE WEAKEST HUNTER · Part 1/8: The Gates Opened (story-first, illustrated)",
+    "at": "2026-11-18T04:30:00Z",
+    "status": "posted",
+    "url": "https://www.instagram.com/reel/Df3ptbLAkuV/",
+    "views": 330.0,
+    "reach": 250.0,
+    "likes": 4.0,
+    "comments": 1.0,
+    "shares": 1.0,
+    "skip_rate": 69.0,
+    "avg_watch": 7.081,
+    "score": 36.0
+   },
+   {
+    "id": "r03",
+    "title": "Ladder: Lv 10 / 20 / 30 bosses, one attack each, then the Lv 34 return and raise",
+    "at": "2026-11-17T12:30:00Z",
+    "status": "posted",
+    "url": "https://www.instagram.com/reel/Df1767qjtpl/",
+    "views": 146.0,
+    "reach": 135.0,
+    "likes": 2.0,
+    "comments": 1.0,
+    "shares": 0.0,
+    "skip_rate": 52.2,
+    "avg_watch": 4.997,
+    "score": 29.6
+   },
+   {
+    "id": "r02",
+    "title": "Problem → idea → solution → gameplay: one tap, no install (v2 launch)",
+    "at": "2026-11-16T04:30:00Z",
+    "status": "posted",
+    "url": "https://www.instagram.com/reel/DfygIIYDtCD/",
+    "views": 135.0,
+    "reach": 115.0,
+    "likes": 4.0,
+    "comments": 1.0,
+    "shares": 0.0,
+    "skip_rate": 64.2,
+    "avg_watch": 4.271,
+    "score": 52.2
+   },
+   {
+    "id": "r01",
+    "title": "Rise close-up",
+    "at": "2026-11-15T14:00:00Z",
+    "status": "posted",
+    "url": "https://www.instagram.com/reel/Dfw87JDEZXG/",
+    "views": 160.0,
+    "reach": 138.0,
+    "likes": 6.0,
+    "comments": 1.0,
+    "shares": 0.0,
+    "skip_rate": 56.8,
+    "avg_watch": 4.914,
+    "score": 58.0
+   }
+  ],
+  "totals": {
+   "posted": 8,
+   "views": 1361.0,
+   "reach": 1139.0,
+   "likes": 32.0
+  },
+  "episodes_left": 10,
+  "lessons": [
+   "Reach: r05 (Part 1) 250, r06 137, r07 112, r08 148, r09 104. Later parts reach mostly new viewers; say who he is in one short line early.",
+   "Hour: 10:00 scored 36.0-60.8 (r02, r05, r07, r08: 4 reels), 18:00 scored 29.6-65.7 (r03, r06, r09: 3 reels). Averages are close; no clear winner yet.",
+   "Maker story: the user's own non-campaign reels hold 10.0 s and 10.5 s; a first-person maker beat may fit a later single reel, not this series."
+  ]
  },
- "views": {}
+ "views": {
+  "VZkMukyJZh4": 1438,
+  "j10vRhfmPiI": 1241,
+  "_bnDIO6ZOeo": 1415,
+  "k3aeGtTL464": 814,
+  "U8i6h36yVDY": 173,
+  "9DuAaKvtC9k": 1161,
+  "79_ZyoNT1jg": 924,
+  "CrveKG32kqA": 613,
+  "wJ5ODZSqqQ4": 297,
+  "YRS7yZcZGl8": 211,
+  "ShhQ8mxhUGE": 383,
+  "6oNpggoXkXc": 624,
+  "S1yxC6H_lnE": 572,
+  "hLD165HKOws": 929,
+  "Gt-k2NPMMQA": 353,
+  "6fQH2crY_UE": 272,
+  "YM7R8U3VR9o": 813,
+  "kovbgxQa3V4": 379,
+  "qpcaqb9wPhE": 1290,
+  "0fm5Jqik_gU": 328,
+  "YTVhAYM3Ftg": 1298,
+  "djLzExu5U8E": 502,
+  "lfx64AWbC9s": 431,
+  "8I9h6Bq48vY": 699,
+  "VtgsQ0kZ-1Q": 255,
+  "Z4ffyXw-Bk4": 395,
+  "liXvUAA2Tbc": 209,
+  "6bKgwg0DaCQ": 211,
+  "VNBRgawVmE8": 994,
+  "JY5Gays_MfQ": 665,
+  "Kk_Tzm_5roU": 334,
+  "L0panz385uc": 210,
+  "JDrIHIfXw1g": 118,
+  "Xl5h0OnkN74": 229,
+  "2-wNg1d5mvU": 1143,
+  "JavkYpp_WSo": 486,
+  "MfSj3tgaFpU": 0,
+  "caSyk-Vxkas": 47,
+  "qhqnLjrGDJs": 36,
+  "d2dqCcDgHDo": 1048,
+  "CdoYaivQ-6g": 290,
+  "TMISUcXKju0": 282,
+  "ZUnaB_uRHbw": 268,
+  "7muW9nuzBqM": 326,
+  "G-lFBOoijAE": 38,
+  "zgX33pMgAF0": 603,
+  "6_EZFFO1cc0": 670,
+  "xm3TQqlVM2c": 69,
+  "DS9wb5_E3Cc": 1686,
+  "FzJCVEwQA0g": 50,
+  "hFKKqp4URkA": 26708,
+  "6yDBHnQN7Tw": 165,
+  "Lo4ewxWzn18": 288,
+  "cOlK11j-8lc": 378,
+  "MC4y5ZYRO3w": 1118,
+  "BBrCI5sVRUY": 335,
+  "zh9x3Jg0Uxs": 561,
+  "HDrn8iS6MyU": 242,
+  "j3sOjC-CNLo": 45,
+  "OsI_r7G_WsI": 1206,
+  "-UhIaH95dhs": 98,
+  "Ea_2u5g1NQA": 1085,
+  "08S4R_4k-s4": 96,
+  "1AcbgLBQeCw": 1230,
+  "QfSO1UXKkwU": 479,
+  "qMA1R4vHCWs": 13,
+  "-irOEWAmzaA": 1366,
+  "zTLAoLn6blo": 1482,
+  "25MVUMhaLEc": 1753,
+  "i8kqIJiEwe4": 1527,
+  "o58QmWfSx0s": 444,
+  "GW775TcRbAo": 232,
+  "UYnx9kufBvE": 344,
+  "f-xZGpy8EkE": 621,
+  "4bPgsO2Zt-M": 1159,
+  "zCz5rpqrQTE": 27,
+  "DJu2psXa-Qo": 1039,
+  "mT3BqtNXmfE": 1902,
+  "RTlvJk9OgUA": 1270,
+  "avEK-LPYTC0": 1365,
+  "noEKF8NND5E": 313,
+  "iha4C0HZ4Nk": 401,
+  "YUWzqqjZJgM": 1,
+  "jFU953S7xJ8": 47,
+  "Imw0ApNXlCY": 20,
+  "6Q4v1WNrlFA": 162,
+  "hFHgg8WgA78": 83,
+  "z4xVd8EoXw8": 44,
+  "wJIiPD2TsEw": 463,
+  "7nSocWH7sz0": 45,
+  "-yH4MhCpNOc": 534,
+  "TzCv-LJp1eQ": 408,
+  "0B8yz2Ka900": 133,
+  "7FcgHgp2fxU": 933,
+  "F5NfeWwub0E": 11,
+  "KNAcM9F2tUI": 167,
+  "ytX9zD08n-Q": 1131,
+  "ec6hZrtXKmY": 972,
+  "F--RhZfPsmE": 159,
+  "vgMIRXE26O4": 1038,
+  "HzYEELZ4aNU": 498,
+  "MPNIexeIdw0": 53,
+  "fImGGJrCEP0": 1061,
+  "XfgaSwbNONE": 39,
+  "Z6EL8f1oW4w": 2267,
+  "DdHvBAyapi4": 145,
+  "OARCDzotwvU": 1095,
+  "yofz293U4d4": 792,
+  "VZf0L6Ij4bU": 260,
+  "0I-vt39VkeA": 45,
+  "cbZhpFzSUxQ": 222,
+  "02bsvkWfchA": 199,
+  "N60lR8pEwhg": 1021,
+  "ydWLSGs5KcU": 55,
+  "OT7MlXo1f_k": 1383,
+  "1OrinF8f9Zo": 1026,
+  "QOBskqEdGVM": 1061,
+  "5HlOpjFfI7k": 1294,
+  "dNyHcRIoze8": 621,
+  "FSGaZmL3Xtk": 977,
+  "sbtLsV8C7oA": 109,
+  "fSQC8WcUPt0": 1021,
+  "9XUMRuh26s4": 1179,
+  "Dpsjthja3_U": 7,
+  "xHw6dfXcjGg": 156,
+  "lT135MrV5Ok": 1480,
+  "u216DqIol1s": 1920,
+  "dJk4606s6t0": 1375,
+  "rEa_Dx0Tztw": 1110,
+  "p2rwGz0V3yo": 1518,
+  "n1lfNN0SC6k": 817,
+  "tDTsQZB4TZs": 367,
+  "RURTH18j2KM": 1066,
+  "IN_IvbozQnM": 302,
+  "K-_BjkLDxDE": 315,
+  "NX5ftUVALe8": 843,
+  "EaJuAMDoUt4": 472,
+  "cxArV6xQjjg": 655,
+  "LNcQvgERH7A": 1481,
+  "6K5T6jU9QnM": 1366,
+  "xCIRmOD14Zw": 1316,
+  "DMNXpEA9Ong": 403,
+  "eT83H3SxDN0": 1082,
+  "FBclBCY39JE": 792,
+  "CgVk409QV5o": 317,
+  "TdqGMi3JAOo": 1094,
+  "r38PQ1jw-xU": 1033,
+  "4DhYTNm7syA": 825,
+  "WdhRkS2rK3M": 63,
+  "aW3qNhsIhTU": 1038,
+  "V-ZFdq9h_kM": 1124,
+  "-mn20VK8Jw8": 536,
+  "08yb6w31bBs": 1348,
+  "d6KdGwMYLsc": 486,
+  "_F6xDQViuKo": 411,
+  "dSeZ0vSgf_8": 1351,
+  "dwkWKcqF3yQ": 85,
+  "Ory7pmzz17E": 1090,
+  "e7VKgfrG92Q": 1578,
+  "MDWke8GCs60": 369,
+  "vP8_FvnOQnY": 1204,
+  "WJAUihX7jqo": 735,
+  "arSHqnqqJY8": 323,
+  "L4U7flSlD3E": 1580,
+  "1MOogZHRBcs": 3278,
+  "LOrRje4l7Gs": 1473,
+  "HFGwx97L9TA": 313,
+  "zHCuZ9-PS7Y": 1531,
+  "MdmQaeovQ9k": 1088,
+  "a-vvwQP_H08": 6,
+  "730AYO_Wx4s": 14,
+  "6TUwJzOw9xo": 1519,
+  "Ud4gfBsuolI": 275,
+  "APRR5sXYuLQ": 0
+ }
 }
