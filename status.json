@@ -1,10 +1,22 @@
 {
- "generated_at": "2027-01-01T03:04:21.701369Z",
+ "generated_at": "2027-01-01T11:37:57.106904Z",
  "ps5": {
   "now": [
    {
     "kind": "you",
+    "text": "Title check waiting for you: “Why is nobody depositing this cash in GTA 6?” (posts Fri 20:00)"
+   },
+   {
+    "kind": "you",
     "text": "Issue: Daily analyst job failed three times (needs you)"
+   },
+   {
+    "kind": "you",
+    "text": "Issue: Instagram is not keeping up with YouTube (needs you)"
+   },
+   {
+    "kind": "you",
+    "text": "Issue: Facebook is not keeping up with YouTube (needs claude)"
    }
   ],
   "today": {
@@ -15,12 +27,25 @@
      "game": "GTA 6",
      "at": "2026-12-31T21:30:22.031000Z",
      "url": "https://youtube.com/shorts/ZIszpmg9tio",
-     "views": 50,
+     "views": 99,
      "score": 73,
      "duration": 26,
      "from": "Kyle Went Full Hulk and Wiped the Robbery | GTA 6 PS5 4K",
      "ig": false,
      "fb_url": "https://www.facebook.com/reel/1696207168661420"
+    },
+    {
+     "id": "XSZ_snheYjE_02",
+     "title": "Sending a napalm barrage into a bug breach in Helldivers 2",
+     "game": "Helldivers 2",
+     "at": "2027-01-01T07:30:27.607000Z",
+     "url": "https://youtube.com/shorts/fDUBOOePZ1c",
+     "views": 106,
+     "score": 95,
+     "duration": 22,
+     "from": "Should You Borrow Squad's Flame Shotgun? | Helldivers 2 PS5 4K",
+     "ig": false,
+     "fb_url": "https://www.facebook.com/reel/2319636645267923"
     }
    ],
    "uploads": [],
@@ -28,22 +53,6 @@
    "clipped": []
   },
   "up_next": [
-   {
-    "id": "XSZ_snheYjE_02",
-    "title": "Sending a napalm barrage into a bug breach in Helldivers 2",
-    "game": "Helldivers 2",
-    "at": "2027-01-01T07:30:00Z",
-    "url": "",
-    "views": null,
-    "score": 95,
-    "duration": 22,
-    "from": "Should You Borrow Squad's Flame Shotgun? | Helldivers 2 PS5 4K",
-    "ig": false,
-    "fb_url": "",
-    "guess": true,
-    "note": "",
-    "title_state": "claude"
-   },
    {
     "id": "3OAzMSdZzg8_07",
     "title": "Why is nobody depositing this cash in GTA 6?",
@@ -56,9 +65,9 @@
     "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
     "ig": false,
     "fb_url": "",
-    "guess": true,
+    "guess": false,
     "note": "",
-    "title_state": "claude"
+    "title_state": "check_sent"
    },
    {
     "id": "xDW0dL14BXo_03",
@@ -162,12 +171,12 @@
    "G": 45
   },
   "queue": {
-   "total": 59,
+   "total": 58,
    "by_game": {
     "GTA 6": 37,
-    "Helldivers 2": 22
+    "Helldivers 2": 21
    },
-   "days_left": 19.7,
+   "days_left": 19.3,
    "per_day": 3
   },
   "videos": [
@@ -178,7 +187,7 @@
     "at": "2026-12-29T18:02:10Z",
     "status": "clipped",
     "shorts_made": 13,
-    "shorts_posted": 1,
+    "shorts_posted": 2,
     "views": 2
    },
    {
@@ -258,13 +267,25 @@
     "title": "Daily analyst job failed three times",
     "status": "needs_you",
     "at": "2026-12-31T20:30:45.456Z"
+   },
+   {
+    "id": "ISS-270101045402-7ch",
+    "title": "Instagram is not keeping up with YouTube",
+    "status": "needs_you",
+    "at": "2027-01-01T04:54:02.591Z"
+   },
+   {
+    "id": "ISS-270101045404-n04",
+    "title": "Facebook is not keeping up with YouTube",
+    "status": "needs_claude",
+    "at": "2027-01-01T04:54:04.248Z"
    }
   ],
   "totals": {
-   "shorts_posted": 176,
-   "shorts_views": 145426,
+   "shorts_posted": 177,
+   "shorts_views": 145759,
    "videos": 59,
-   "video_views": 1064
+   "video_views": 1068
   },
   "per_day": [
    {
@@ -321,23 +342,23 @@
    },
    {
     "day": "2027-01-01",
-    "posted": 1
+    "posted": 2
    }
   ],
   "platforms": {
    "youtube": {
-    "posted": 176,
-    "views": 145426,
+    "posted": 177,
+    "views": 145759,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
     "posted": 168,
     "waiting": 1,
-    "failed": 7,
+    "failed": 8,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
-    "posted": 159,
+    "posted": 160,
     "waiting": 1,
     "failed": 0,
     "url": "https://www.facebook.com/ps5gamesonly"
@@ -363,7 +384,7 @@
     "game": "GTA 6",
     "at": "2026-12-26T14:31:02.721000Z",
     "url": "https://youtube.com/shorts/aW3qNhsIhTU",
-    "views": 1040,
+    "views": 1042,
     "score": 66,
     "duration": 17,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -376,7 +397,7 @@
     "game": "GTA 6",
     "at": "2026-12-27T14:30:44.194000Z",
     "url": "https://youtube.com/shorts/cxArV6xQjjg",
-    "views": 664,
+    "views": 665,
     "score": 63,
     "duration": 6,
     "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
@@ -384,30 +405,30 @@
     "fb_url": "https://www.facebook.com/reel/1518019394735227"
    },
    {
-    "id": "IlpbfVVB1gw_02",
-    "title": "Can a 3-star police blockade stop this getaway in GTA 6?",
-    "game": "GTA 6",
-    "at": "2026-12-25T07:30:12.178000Z",
-    "url": "https://youtube.com/shorts/-mn20VK8Jw8",
-    "views": 536,
-    "score": 62,
-    "duration": 8,
-    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/4126828637613617"
-   },
-   {
     "id": "IlpbfVVB1gw_04",
     "title": "Blowing open an Employees Only door with explosives in GTA 6",
     "game": "GTA 6",
     "at": "2026-12-27T07:30:23.537000Z",
     "url": "https://youtube.com/shorts/d6KdGwMYLsc",
-    "views": 491,
+    "views": 492,
     "score": 66,
     "duration": 8,
     "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
     "ig": true,
     "fb_url": "https://www.facebook.com/reel/1874259513789356"
+   },
+   {
+    "id": "D9IwOx0XqNM_01",
+    "title": "GTA 6: Can the crew pull off an armored car grab?",
+    "game": "GTA 6",
+    "at": "2026-12-30T00:30:25.354000Z",
+    "url": "https://youtube.com/shorts/o58QmWfSx0s",
+    "views": 464,
+    "score": 85,
+    "duration": 26,
+    "from": "GTA 6's Chapter 2 Ending Hits Hard | PS5",
+    "ig": true,
+    "fb_url": "https://www.facebook.com/reel/1692660112359494"
    }
   ],
   "ok": true
@@ -417,34 +438,34 @@
   "now": [
    {
     "kind": "you",
-    "text": "Reel #11 is due Fri 01 Jan, 10:00: turn on the laptop (SL → Turn ON)"
+    "text": "Reel #11 is due Mon 04 Jan, 10:00: turn on the laptop (SL → Turn ON)"
    }
   ],
   "today": [],
   "up_next": [
    {
-    "at": "2027-01-01T04:30:00Z",
+    "at": "2027-01-04T04:30:00Z",
     "title": "THE WEAKEST HUNTER · Part 6/8: The Gatekeepers",
     "state": "pending",
-    "stage": "reminder_sent"
+    "stage": "moved"
    },
    {
-    "at": "2027-01-04T04:30:00Z",
+    "at": "2027-01-05T12:30:00Z",
     "title": "THE WEAKEST HUNTER · Part 7/8: The Soul That Resisted",
     "state": "planned"
    },
    {
-    "at": "2027-01-05T12:30:00Z",
+    "at": "2027-01-06T04:30:00Z",
     "title": "THE WEAKEST HUNTER · Part 8/8: Toward Sovereign",
     "state": "planned"
    },
    {
-    "at": "2027-01-06T04:30:00Z",
+    "at": "2027-01-07T12:30:00Z",
     "title": "HUNTER'S MANUAL · Part 1/8: One Thumb Each",
     "state": "planned"
    },
    {
-    "at": "2027-01-07T12:30:00Z",
+    "at": "2027-01-08T04:30:00Z",
     "title": "HUNTER'S MANUAL · Part 2/8: Unlock the Dead",
     "state": "planned"
    }
@@ -600,7 +621,7 @@
   "79_ZyoNT1jg": 924,
   "CrveKG32kqA": 613,
   "wJ5ODZSqqQ4": 297,
-  "YRS7yZcZGl8": 211,
+  "YRS7yZcZGl8": 212,
   "ShhQ8mxhUGE": 383,
   "6oNpggoXkXc": 624,
   "S1yxC6H_lnE": 572,
@@ -620,7 +641,7 @@
   "liXvUAA2Tbc": 209,
   "6bKgwg0DaCQ": 238,
   "VNBRgawVmE8": 994,
-  "JY5Gays_MfQ": 665,
+  "JY5Gays_MfQ": 667,
   "Kk_Tzm_5roU": 334,
   "L0panz385uc": 210,
   "JDrIHIfXw1g": 118,
@@ -641,7 +662,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1686,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26708,
+  "hFKKqp4URkA": 26711,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 288,
   "cOlK11j-8lc": 378,
@@ -658,19 +679,19 @@
   "QfSO1UXKkwU": 479,
   "qMA1R4vHCWs": 13,
   "-irOEWAmzaA": 1366,
-  "zTLAoLn6blo": 1482,
+  "zTLAoLn6blo": 1483,
   "25MVUMhaLEc": 1753,
   "i8kqIJiEwe4": 1527,
   "o58QmWfSx0s": 464,
   "GW775TcRbAo": 236,
-  "UYnx9kufBvE": 344,
+  "UYnx9kufBvE": 346,
   "f-xZGpy8EkE": 622,
   "4bPgsO2Zt-M": 1159,
   "zCz5rpqrQTE": 27,
   "DJu2psXa-Qo": 1040,
   "mT3BqtNXmfE": 1902,
   "RTlvJk9OgUA": 1270,
-  "avEK-LPYTC0": 1365,
+  "avEK-LPYTC0": 1367,
   "noEKF8NND5E": 313,
   "iha4C0HZ4Nk": 401,
   "YUWzqqjZJgM": 1,
@@ -681,7 +702,7 @@
   "z4xVd8EoXw8": 44,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
-  "ZIszpmg9tio": 50,
+  "ZIszpmg9tio": 99,
   "-yH4MhCpNOc": 534,
   "TzCv-LJp1eQ": 408,
   "0B8yz2Ka900": 133,
@@ -691,82 +712,83 @@
   "ytX9zD08n-Q": 1132,
   "ec6hZrtXKmY": 972,
   "F--RhZfPsmE": 161,
-  "vgMIRXE26O4": 1038,
-  "HzYEELZ4aNU": 498,
+  "vgMIRXE26O4": 1039,
+  "HzYEELZ4aNU": 499,
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "GBfu_VzJgoU": 114,
-  "Z6EL8f1oW4w": 2290,
-  "DdHvBAyapi4": 148,
+  "GBfu_VzJgoU": 124,
+  "Z6EL8f1oW4w": 2297,
+  "DdHvBAyapi4": 151,
   "OARCDzotwvU": 1095,
   "yofz293U4d4": 792,
   "VZf0L6Ij4bU": 260,
   "0I-vt39VkeA": 45,
   "cbZhpFzSUxQ": 222,
   "02bsvkWfchA": 199,
-  "N60lR8pEwhg": 1021,
+  "N60lR8pEwhg": 1023,
   "ydWLSGs5KcU": 55,
-  "OT7MlXo1f_k": 1384,
-  "1OrinF8f9Zo": 1026,
-  "QOBskqEdGVM": 1061,
+  "OT7MlXo1f_k": 1386,
+  "1OrinF8f9Zo": 1027,
+  "QOBskqEdGVM": 1062,
   "5HlOpjFfI7k": 1294,
   "dNyHcRIoze8": 621,
   "FSGaZmL3Xtk": 977,
-  "sbtLsV8C7oA": 109,
+  "sbtLsV8C7oA": 110,
   "fSQC8WcUPt0": 1021,
   "9XUMRuh26s4": 1179,
   "Dpsjthja3_U": 7,
-  "xHw6dfXcjGg": 181,
+  "xHw6dfXcjGg": 183,
   "lT135MrV5Ok": 1480,
   "u216DqIol1s": 1920,
-  "dJk4606s6t0": 1375,
+  "dJk4606s6t0": 1376,
   "rEa_Dx0Tztw": 1110,
   "p2rwGz0V3yo": 1518,
   "n1lfNN0SC6k": 817,
-  "tDTsQZB4TZs": 368,
+  "tDTsQZB4TZs": 369,
   "RURTH18j2KM": 1066,
   "IN_IvbozQnM": 302,
   "K-_BjkLDxDE": 315,
   "NX5ftUVALe8": 845,
   "EaJuAMDoUt4": 472,
-  "cxArV6xQjjg": 664,
+  "cxArV6xQjjg": 665,
   "LNcQvgERH7A": 1481,
   "6K5T6jU9QnM": 1366,
-  "xCIRmOD14Zw": 1318,
+  "xCIRmOD14Zw": 1320,
   "DMNXpEA9Ong": 407,
-  "eT83H3SxDN0": 1082,
+  "eT83H3SxDN0": 1083,
   "FBclBCY39JE": 792,
   "CgVk409QV5o": 317,
   "TdqGMi3JAOo": 1094,
   "r38PQ1jw-xU": 1034,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 64,
-  "aW3qNhsIhTU": 1040,
+  "aW3qNhsIhTU": 1042,
   "V-ZFdq9h_kM": 1129,
-  "-mn20VK8Jw8": 536,
+  "-mn20VK8Jw8": 537,
   "08yb6w31bBs": 1353,
-  "d6KdGwMYLsc": 491,
-  "_F6xDQViuKo": 411,
-  "dSeZ0vSgf_8": 1351,
+  "d6KdGwMYLsc": 492,
+  "_F6xDQViuKo": 412,
+  "dSeZ0vSgf_8": 1352,
   "dwkWKcqF3yQ": 85,
   "Ory7pmzz17E": 1090,
   "e7VKgfrG92Q": 1580,
   "MDWke8GCs60": 369,
   "vP8_FvnOQnY": 1204,
-  "WJAUihX7jqo": 743,
-  "arSHqnqqJY8": 323,
-  "L4U7flSlD3E": 1580,
-  "1MOogZHRBcs": 3278,
-  "LOrRje4l7Gs": 1475,
+  "WJAUihX7jqo": 750,
+  "arSHqnqqJY8": 324,
+  "L4U7flSlD3E": 1581,
+  "1MOogZHRBcs": 3280,
+  "LOrRje4l7Gs": 1478,
   "HFGwx97L9TA": 314,
-  "zHCuZ9-PS7Y": 1531,
-  "MdmQaeovQ9k": 1088,
+  "zHCuZ9-PS7Y": 1532,
+  "MdmQaeovQ9k": 1091,
   "a-vvwQP_H08": 6,
   "730AYO_Wx4s": 14,
-  "6TUwJzOw9xo": 1519,
+  "6TUwJzOw9xo": 1520,
   "Ud4gfBsuolI": 275,
-  "APRR5sXYuLQ": 280,
+  "APRR5sXYuLQ": 385,
+  "fDUBOOePZ1c": 106,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -808,7 +830,7 @@
   "83BGmGgnGDw": 3,
   "tP-Y6jHL640": 0,
   "kq3YwzxkAu0": 4,
-  "lPlS7e9NScY": 94,
+  "lPlS7e9NScY": 98,
   "Oq6WUFqmdp0": 8,
   "1GtJzNEr6hw": 1,
   "rdvINRSf6G8": 5,
