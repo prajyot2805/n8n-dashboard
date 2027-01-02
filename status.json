@@ -1,7 +1,11 @@
 {
- "generated_at": "2027-01-02T00:53:05.598505Z",
+ "generated_at": "2027-01-02T07:29:08.738469Z",
  "ps5": {
   "now": [
+   {
+    "kind": "you",
+    "text": "Title check waiting for you: “Getting eliminated mid bug breach in Helldivers 2” (posts Sat 13:00)"
+   },
    {
     "kind": "you",
     "text": "Issue: Daily analyst job failed three times (needs you)"
@@ -12,7 +16,7 @@
    },
    {
     "kind": "you",
-    "text": "Issue: Facebook is not keeping up with YouTube (needs claude)"
+    "text": "Issue: Facebook is not keeping up with YouTube (needs you)"
    },
    {
     "kind": "you",
@@ -27,7 +31,7 @@
      "game": "GTA 6",
      "at": "2027-01-01T21:30:43.130000Z",
      "url": "https://youtube.com/shorts/HCGfY90N8BQ",
-     "views": 54,
+     "views": 65,
      "score": 66,
      "duration": 28,
      "from": "The San Andreas House Is a Chore Simulator | GTA 6 PS5 4K",
@@ -52,9 +56,9 @@
     "from": "Should You Borrow Squad's Flame Shotgun? | Helldivers 2 PS5 4K",
     "ig": false,
     "fb_url": "",
-    "guess": true,
+    "guess": false,
     "note": "",
-    "title_state": "claude"
+    "title_state": "check_sent"
    },
    {
     "id": "kK_QypSUb4g_03",
@@ -280,7 +284,7 @@
    {
     "id": "ISS-270101045404-n04",
     "title": "Facebook is not keeping up with YouTube",
-    "status": "needs_claude",
+    "status": "needs_you",
     "at": "2027-01-01T04:54:04.248Z"
    },
    {
@@ -292,9 +296,9 @@
   ],
   "totals": {
    "shorts_posted": 179,
-   "shorts_views": 146975,
+   "shorts_views": 147259,
    "videos": 59,
-   "video_views": 1085
+   "video_views": 1087
   },
   "per_day": [
    {
@@ -357,13 +361,13 @@
   "platforms": {
    "youtube": {
     "posted": 179,
-    "views": 146975,
+    "views": 147259,
     "url": "https://www.youtube.com/@ps5gamesonly95"
    },
    "instagram": {
     "posted": 168,
-    "waiting": 2,
-    "failed": 9,
+    "waiting": 0,
+    "failed": 11,
     "url": "https://www.instagram.com/ps5games_only/"
    },
    "facebook": {
@@ -393,7 +397,7 @@
     "game": "GTA 6",
     "at": "2026-12-26T14:31:02.721000Z",
     "url": "https://youtube.com/shorts/aW3qNhsIhTU",
-    "views": 1045,
+    "views": 1049,
     "score": 66,
     "duration": 17,
     "from": "Can a Stage 4 Windsor Drop Make Yellow Backfire Flames? | GTA 6 PS5 4K",
@@ -401,25 +405,12 @@
     "fb_url": "https://www.facebook.com/reel/1502714887851610"
    },
    {
-    "id": "lPlS7e9NScY_02",
-    "title": "Driving a lowrider out of Lowballers Customs in GTA 6",
-    "game": "GTA 6",
-    "at": "2026-12-27T14:30:44.194000Z",
-    "url": "https://youtube.com/shorts/cxArV6xQjjg",
-    "views": 675,
-    "score": 63,
-    "duration": 6,
-    "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
-    "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1518019394735227"
-   },
-   {
     "id": "3OAzMSdZzg8_07",
     "title": "Why is nobody depositing this cash in GTA 6?",
     "game": "GTA 6",
     "at": "2027-01-01T14:30:28.404000Z",
     "url": "https://youtube.com/shorts/jEJP89RFwSc",
-    "views": 636,
+    "views": 721,
     "score": 73,
     "duration": 34,
     "from": "The Cops Locked Down the Whole Area | GTA 6 PS5 4K",
@@ -427,17 +418,30 @@
     "fb_url": "https://www.facebook.com/reel/1783178206698704"
    },
    {
-    "id": "IlpbfVVB1gw_04",
-    "title": "Blowing open an Employees Only door with explosives in GTA 6",
+    "id": "lPlS7e9NScY_02",
+    "title": "Driving a lowrider out of Lowballers Customs in GTA 6",
     "game": "GTA 6",
-    "at": "2026-12-27T07:30:23.537000Z",
-    "url": "https://youtube.com/shorts/d6KdGwMYLsc",
-    "views": 492,
-    "score": 66,
-    "duration": 8,
-    "from": "Jason and Lucia Pull Off Three Banks Clean | GTA 6 PS5 4K",
+    "at": "2026-12-27T14:30:44.194000Z",
+    "url": "https://youtube.com/shorts/cxArV6xQjjg",
+    "views": 679,
+    "score": 63,
+    "duration": 6,
+    "from": "Lowballers Customs Lowrider Build Guide GTA 6 | PS5 4K",
     "ig": true,
-    "fb_url": "https://www.facebook.com/reel/1874259513789356"
+    "fb_url": "https://www.facebook.com/reel/1518019394735227"
+   },
+   {
+    "id": "XSZ_snheYjE_01",
+    "title": "Holding the extraction pad against bugs in Helldivers 2",
+    "game": "Helldivers 2",
+    "at": "2026-12-31T07:30:34.126000Z",
+    "url": "https://youtube.com/shorts/APRR5sXYuLQ",
+    "views": 493,
+    "score": 96,
+    "duration": 28,
+    "from": "Should You Borrow Squad's Flame Shotgun? | Helldivers 2 PS5 4K",
+    "ig": false,
+    "fb_url": "https://www.facebook.com/reel/1495908692034822"
    }
   ],
   "ok": true
@@ -671,7 +675,7 @@
   "xm3TQqlVM2c": 69,
   "DS9wb5_E3Cc": 1686,
   "FzJCVEwQA0g": 50,
-  "hFKKqp4URkA": 26711,
+  "hFKKqp4URkA": 26712,
   "6yDBHnQN7Tw": 165,
   "Lo4ewxWzn18": 288,
   "cOlK11j-8lc": 378,
@@ -694,7 +698,7 @@
   "o58QmWfSx0s": 464,
   "GW775TcRbAo": 236,
   "UYnx9kufBvE": 346,
-  "HCGfY90N8BQ": 54,
+  "HCGfY90N8BQ": 65,
   "f-xZGpy8EkE": 622,
   "4bPgsO2Zt-M": 1159,
   "zCz5rpqrQTE": 27,
@@ -712,13 +716,13 @@
   "z4xVd8EoXw8": 47,
   "wJIiPD2TsEw": 463,
   "7nSocWH7sz0": 45,
-  "ZIszpmg9tio": 255,
+  "ZIszpmg9tio": 314,
   "-yH4MhCpNOc": 534,
   "TzCv-LJp1eQ": 409,
   "0B8yz2Ka900": 133,
   "7FcgHgp2fxU": 933,
   "F5NfeWwub0E": 11,
-  "KNAcM9F2tUI": 168,
+  "KNAcM9F2tUI": 169,
   "ytX9zD08n-Q": 1132,
   "ec6hZrtXKmY": 972,
   "F--RhZfPsmE": 161,
@@ -727,19 +731,19 @@
   "MPNIexeIdw0": 53,
   "fImGGJrCEP0": 1061,
   "XfgaSwbNONE": 39,
-  "GBfu_VzJgoU": 154,
-  "Z6EL8f1oW4w": 2321,
+  "GBfu_VzJgoU": 158,
+  "Z6EL8f1oW4w": 2343,
   "DdHvBAyapi4": 151,
   "OARCDzotwvU": 1095,
   "yofz293U4d4": 792,
   "VZf0L6Ij4bU": 260,
   "0I-vt39VkeA": 45,
-  "jEJP89RFwSc": 636,
+  "jEJP89RFwSc": 721,
   "cbZhpFzSUxQ": 222,
   "02bsvkWfchA": 199,
   "N60lR8pEwhg": 1023,
   "ydWLSGs5KcU": 55,
-  "OT7MlXo1f_k": 1386,
+  "OT7MlXo1f_k": 1388,
   "1OrinF8f9Zo": 1027,
   "QOBskqEdGVM": 1062,
   "5HlOpjFfI7k": 1294,
@@ -749,7 +753,7 @@
   "fSQC8WcUPt0": 1021,
   "9XUMRuh26s4": 1179,
   "Dpsjthja3_U": 7,
-  "xHw6dfXcjGg": 194,
+  "xHw6dfXcjGg": 199,
   "lT135MrV5Ok": 1480,
   "u216DqIol1s": 1920,
   "dJk4606s6t0": 1376,
@@ -762,34 +766,34 @@
   "K-_BjkLDxDE": 315,
   "NX5ftUVALe8": 848,
   "EaJuAMDoUt4": 473,
-  "cxArV6xQjjg": 675,
+  "cxArV6xQjjg": 679,
   "LNcQvgERH7A": 1481,
   "6K5T6jU9QnM": 1366,
   "xCIRmOD14Zw": 1320,
   "DMNXpEA9Ong": 409,
-  "eT83H3SxDN0": 1083,
+  "eT83H3SxDN0": 1085,
   "FBclBCY39JE": 792,
   "CgVk409QV5o": 317,
   "TdqGMi3JAOo": 1094,
   "r38PQ1jw-xU": 1034,
   "4DhYTNm7syA": 825,
   "WdhRkS2rK3M": 64,
-  "aW3qNhsIhTU": 1045,
+  "aW3qNhsIhTU": 1049,
   "V-ZFdq9h_kM": 1134,
   "-mn20VK8Jw8": 537,
   "08yb6w31bBs": 1353,
   "d6KdGwMYLsc": 492,
   "_F6xDQViuKo": 412,
   "dSeZ0vSgf_8": 1352,
-  "dwkWKcqF3yQ": 85,
+  "dwkWKcqF3yQ": 86,
   "Ory7pmzz17E": 1090,
-  "e7VKgfrG92Q": 1582,
+  "e7VKgfrG92Q": 1584,
   "MDWke8GCs60": 369,
   "vP8_FvnOQnY": 1204,
   "WJAUihX7jqo": 750,
   "arSHqnqqJY8": 324,
   "L4U7flSlD3E": 1581,
-  "1MOogZHRBcs": 3280,
+  "1MOogZHRBcs": 3281,
   "LOrRje4l7Gs": 1478,
   "HFGwx97L9TA": 315,
   "zHCuZ9-PS7Y": 1532,
@@ -798,8 +802,8 @@
   "730AYO_Wx4s": 14,
   "6TUwJzOw9xo": 1520,
   "Ud4gfBsuolI": 275,
-  "APRR5sXYuLQ": 471,
-  "fDUBOOePZ1c": 288,
+  "APRR5sXYuLQ": 493,
+  "fDUBOOePZ1c": 346,
   "7OeDe1RP5LE": 5,
   "GULKBJ4BwHM": 4,
   "YiFseOnuyq4": 6,
@@ -821,7 +825,7 @@
   "-3izYF6h_z8": 20,
   "D9IwOx0XqNM": 4,
   "xDW0dL14BXo": 5,
-  "p-VmW5hTenM": 221,
+  "p-VmW5hTenM": 222,
   "RshFk8YiAug": 6,
   "0aKodCItm7M": 3,
   "TBCnWiMPW8w": 2,
@@ -830,7 +834,7 @@
   "k8wR7j19Zoo": 5,
   "Q24sdQY1_Tk": 1,
   "6o5GZ3asbBE": 3,
-  "rkWNpsjlNNw": 434,
+  "rkWNpsjlNNw": 435,
   "boGdpefjrVE": 8,
   "QG0axa1AAx8": 2,
   "ePh0EqtZRf4": 11,
